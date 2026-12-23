@@ -52,6 +52,24 @@ Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (A
 
 Verlängern prüft den Buchstaben am Wortende (b/p, d/t, g/k), Ableiten prüft ä/e und äu/eu. Man wählt die Probe je nach Lücke.
 
+## Groß oder klein, das oder dass
+
+### Das brauchst du hier
+
+Wiederholung: Nomen haben einen Artikel. Pronomen (ich, du, er, sie, es) stehen für Nomen. Konjunktionen (und, weil, dass) verbinden Sätze.
+
+### Was schreibst du groß?
+
+Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang.
+
+### Die Artikelprobe
+
+Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Verben und Adjektive nach Artikel oder beim, zum, vom, nichts werden als Nomen groß geschrieben (das Lachen, beim Essen, nichts Neues).
+
+### das oder dass?
+
+„das“ ist Artikel oder Pronomen: Man kann „dieses“, „jenes“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“.
+
 ## Gehört nicht dazu
 
 - Kommasetzung

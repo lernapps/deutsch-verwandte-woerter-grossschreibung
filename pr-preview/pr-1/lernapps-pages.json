@@ -75,6 +75,36 @@
       "competencies": [
         "verlaengern-und-ableiten"
       ]
+    },
+    {
+      "path": "gross-klein/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nomen-und-artikel",
+        "deutsch/pronomen",
+        "deutsch/konjunktionen"
+      ]
+    },
+    {
+      "path": "gross-klein/grossschreiben/",
+      "title": "Was schreibst du groß?",
+      "competencies": [
+        "grossschreibung"
+      ]
+    },
+    {
+      "path": "gross-klein/artikelprobe/",
+      "title": "Die Artikelprobe",
+      "competencies": [
+        "grossschreibung"
+      ]
+    },
+    {
+      "path": "gross-klein/das-oder-dass/",
+      "title": "das oder dass?",
+      "competencies": [
+        "das-und-dass"
+      ]
     }
   ]
 }
