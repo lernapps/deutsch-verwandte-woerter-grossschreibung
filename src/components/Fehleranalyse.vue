@@ -1,8 +1,8 @@
 <script setup lang="ts">
-// Fehlertext: Fehler im Text finden, berichtigen, Fehlerart und Probe wählen. Logik: Fehlertext.ts.
+// Fehleranalyse: Fehler im Text finden, berichtigen, Fehlerart und Probe wählen. Logik: Fehleranalyse.ts.
 import { computed, ref, useId, watch } from "vue";
 import Wahl from "./Wahl.vue";
-import { ARTEN, generate, PROBEN, type Answer } from "./Fehlertext.ts";
+import { ARTEN, generate, PROBEN, type Answer } from "./Fehleranalyse.ts";
 
 const props = defineProps<{
   /** Die Texte mit Fehlern (src/data/fehlertexte.yaml). */

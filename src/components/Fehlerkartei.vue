@@ -4,7 +4,7 @@
 import { createStorage } from "@lernapps/tooling/storage";
 import { onMounted, ref, useId } from "vue";
 import Wahl from "./Wahl.vue";
-import { ARTEN } from "./Fehlertext.ts";
+import { ARTEN } from "./Fehleranalyse.ts";
 
 const props = defineProps<{
   /** Die Texte der App (src/data/meldungen.yaml). */

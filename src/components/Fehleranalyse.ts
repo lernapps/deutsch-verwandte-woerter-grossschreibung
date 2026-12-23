@@ -1,4 +1,5 @@
-// Fehlertext: in einem kurzen Text Fehler finden, berichtigen, die Fehlerart und die Probe wählen. Neu in
+// Fehleranalyse: in einem kurzen Text Fehler finden, berichtigen, die Fehlerart und die Probe wählen. Neu in
+// Eigener Name, weil die Komponente „Fehlertext“ aus lernapps/deutsch-zeitformen (e76c7f9) eine andere Antwort hat.
 // lernapps/deutsch-verwandte-woerter-grossschreibung. Daten: src/data/fehlertexte.yaml, Fehler als {richtig~falsch~art}.
 // Antwort: je angetipptem Wort "index|Berichtigung|art|probe".
 import { text, zufall } from "./Zufall.ts";
@@ -41,7 +42,7 @@ export type Answer = string[];
 export function lies(t: string): Wort[] {
   return t.split(" ").map((w) => {
     const m = /^(?:\{([^~}]+)~([^~}]+)~([a-z]+)\}|([^.,!?:{}]+))([.,!?:]*)$/u.exec(w);
-    if (!m) throw new Error(`Fehlertext: „${w}“ ist nicht lesbar`);
+    if (!m) throw new Error(`Fehleranalyse: „${w}“ ist nicht lesbar`);
     return m[1]
       ? { richtig: m[1], zeigt: m[2] as string, art: m[3] as string, nach: m[5] ?? "" }
       : { richtig: "", zeigt: m[4] as string, art: "", nach: m[5] ?? "" };

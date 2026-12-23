@@ -52,7 +52,7 @@ blocks:
     blocks:
       - type: vue-component
         id: fehlertext
-        component: Fehlertext
+        component: Fehleranalyse
         props:
           saetze: { data: fehlertexte }
           texte: { data: meldungen }

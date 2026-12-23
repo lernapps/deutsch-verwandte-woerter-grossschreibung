@@ -50,7 +50,7 @@ Probe, Leitwort. Ein Ding heißt auf allen Seiten gleich.
   `wortfamilien.yaml`), `Wortbau` (stamm, zerlegen, zusammensetzen, vorsilbe, nachsilbe; `zusammensetzungen.yaml`,
   `vorsilben.yaml`, `ableitungen.yaml`), `WortProbe` (K-03; verlaengern, ableiten, ersetzen-das; `proben.yaml`),
   `Lueckensatz` (`luecken.yaml`, `dassaetze.yaml`), `Grossschreibung` (`gross.yaml`), `Woerterbuchseite`
-  (ordnen, grundform, seite, hilfe; `woerterbuch.yaml`), `Fehlertext` (`fehlertexte.yaml`), `Fehlerkartei`
+  (ordnen, grundform, seite, hilfe; `woerterbuch.yaml`), `Fehleranalyse` (`fehlertexte.yaml`), `Fehlerkartei`
   (speichert nur auf dem Gerät).
 - Ein Generator lehnt nie eine richtige Lösung ab; ein Test prüft viele Seeds. Nichts Gesuchtes ist vormarkiert.
 

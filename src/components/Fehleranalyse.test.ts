@@ -1,9 +1,9 @@
-// Fehlertext: jeder Text hat 2 bis 5 Fehler; Lösung besteht, andere passende Probe auch, Fehler nicht.
+// Fehleranalyse: jeder Text hat 2 bis 5 Fehler; Lösung besteht, andere passende Probe auch, Fehler nicht.
 import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import roh from "../data/fehlertexte.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
-import { check, fehler, generate, PASST, reason, solution, wrong, type Props } from "./Fehlertext.ts";
+import { check, fehler, generate, PASST, reason, solution, wrong, type Props } from "./Fehleranalyse.ts";
 
 const p: Props = { saetze: parse(roh), texte: parse(meldungen) };
 
