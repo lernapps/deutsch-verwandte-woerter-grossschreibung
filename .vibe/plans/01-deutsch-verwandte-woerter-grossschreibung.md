@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -85,9 +85,10 @@ Quellen (geöffnet 2026-12-23):
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: 1. Ja, bau verlaengern, ableiten, ersetzen-das als neue Proben. 2. Ja, vom Stand work, Commit d3db694. 3. Du baust K-14 Wortnetz: verbinden, Wortfamilie, bauen. 4. Einverstanden: Wortfamilien ist die einzige Quelle.
 
 ### Answers
 
@@ -131,8 +132,25 @@ Quellen (geöffnet 2026-12-23):
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+Seiten (Kapitel → Seite: Baustein, Übung). Jede Seite: erste Aufgabe vor der Erklärung, Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Übungen von leicht zu schwer; jedes Kapitel endet mit `open-task` (Checkliste und Musterlösung).
+1. Wortfamilie und Ableitung (`sprache`): recap `silben-und-wortbausteine` · stamm (`wortfamilie`: Stamm antippen, Wortnetz) · familie (`wortfamilie`: Wortnetz mit verändertem Vokal und falschen Verwandten) · vorsilben (`ableitung`: Wortnetz bauen) · nachsilben (`ableitung`: bauen, Wortart und Großschreibung).
+2. Zusammensetzung (`sprache`): recap `nomen-und-artikel` · zerlegen (Grund-/Bestimmungswort, Artikel) · zusammensetzen (Fuge, drei Wörter, Kaktuskissen/Kissenkaktus).
+3. Verlängern und Ableiten (`schreiben`): verlaengern (WortProbe `verlaengern`) · ableiten (WortProbe `ableiten`) · lueckensaetze (gemischt). Kein recap: `wortfamilie` übt die App selbst.
+4. Groß oder klein, das oder dass (`schreiben`): recap `nomen-und-artikel`, `pronomen`, `konjunktionen` · grossschreiben (Satzanfang, Namen, Nomen; Buchstaben antippen) · artikelprobe (auch ohne Artikel, Verb als Nomen) · das-oder-dass (WortProbe `ersetzen-das`, dann Sätze mit beiden).
+5. Nachschlagen (`schreiben`): recap `verb-konjugieren` · alphabet (ordnen bis 3. Buchstabe) · grundform · woerterbuch (Leitwörter, Eintrag lesen) · rechtschreibhilfe.
+6. Fehleranalyse (`schreiben`): recap Proben und Nachschlagen · fehler-finden (berichtigen, Fach, Probe) · kartei.
+
+Komponenten (kein Block der Runtime prüft diese Eingaben; `generated` kann keine TS-Module laden):
+- `Wortnetz` (K-14, neu hier, E07 kopiert): Modi `verbinden`, `bauen`.
+- `WortProbe` (Kopie deutsch-wortarten d3db694) + `WortProbeVerlaengern`, `WortProbeAbleiten`, `WortProbeErsetzenDas`.
+- `Satzbaukasten` (Kopie, d3db694) + eigene Baupläne in `bauplaene.yaml`.
+- `Wortfamilien.ts` mit `src/data/wortfamilien.yaml`, `zusammensetzungen.yaml`, `rechtschreibwoerter.yaml`.
+- `Wortbau` (neu): Zusammensetzungen zerlegen, Artikel, zusammensetzen.
+- `Grossschreibung` (neu): im kleingeschriebenen Satz die großen Anfangsbuchstaben antippen.
+- `Woerterbuchseite` (Issue): Modi ordnen, grundform, seite, hilfe.
+- `Fehlerkartei` (Issue): Fehler berichtigen, Fach und Probe wählen; Fächer bleiben mit `@lernapps/tooling/storage` auf dem Gerät.
+- Pflichtübung je Seite: feste `single-choice`, gleich viele Optionen, richtige Stelle wechselt; ein Test zählt die Verteilung.
+- Neue Kapitel: Daten in YAML ergänzen, Seite nach demselben Muster.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
