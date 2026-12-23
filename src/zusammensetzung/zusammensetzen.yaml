@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörter zusammensetzen
+description: "Aus zwei oder drei Wörtern Zusammensetzungen bilden, mit Fugenzeichen und Artikel."
+competencies: [zusammensetzung]
+scope: "Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: -n-, -s-, -e-, -en- oder keins. Man schreibt alles in einem Wort."
+blocks:
+  - type: section
+    id: einstieg
+    title: Kaktus und Kissen
+    blocks:
+      - type: single-choice
+        id: kaktus
+        text: "Du willst ein weiches Kissen haben, das wie ein Kaktus aussieht. Wie heißt es?"
+        options:
+          - text: Kissenkaktus
+            correct: false
+            info: "Ein Kissenkaktus ist ein Kaktus. Er sticht! Das Grundwort steht hinten."
+          - text: Kaktuskissen
+            correct: true
+            info: "Das Grundwort „Kissen“ steht hinten. Es ist ein Kissen."
+          - text: Kaktus Kissen
+            correct: false
+            info: "Eine Zusammensetzung schreibst du in einem Wort, ohne Abstand."
+        explanation: "Die Reihenfolge entscheidet, was das Ding ist."
+  - type: section
+    id: regel
+    title: So baust du
+    blocks:
+      - type: text
+        text: "Frag zuerst: **Was ist das Ding?** Das ist das Grundwort und kommt nach hinten. Dann: **Was beschreibt es?** Das ist das Bestimmungswort und kommt nach vorn."
+      - type: table
+        caption: Welche Fugenzeichen gibt es?
+        header: [Fugenzeichen, Beispiel]
+        rows:
+          - ["keins", "der Apfelbaum"]
+          - ["-n-", "die Taschenlampe"]
+          - ["-s-", "das Lieblingsessen"]
+          - ["-e-", "die Hundehütte"]
+          - ["-en-", "die Bärenhöhle"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es keine Regel. Schlag im Zweifel im Wörterbuch nach."
+      - type: example
+        title: Drei Wörter
+        blocks:
+          - type: text
+            text: "**Beispiel:** die Haustür + der Schlüssel = der Haustürschlüssel: drei Wörter, ein Grundwort (Schlüssel).\n\n**Gegenbeispiel:** „das große Haus“ sind zwei Wörter: „groß“ beschreibt nur, es wird nicht Teil eines neuen Wortes.\n\n**Typischer Fehler:** getrennt schreiben: *Haus Tür*."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bauen
+        component: Wortbau
+        props:
+          modus: zusammensetzen
+          zusammensetzungen: { data: zusammensetzungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["blume", "topf", "n", "der"]
+              seed: 1
+          rejected:
+            - answer: ["", "", "", ""]
+              seed: 1
+      - type: single-choice
+        id: drei
+        text: "Welches Wort ist „ein Regal für Bücher im Zimmer eines Kindes“?"
+        options:
+          - text: das Kinderzimmerbücherregal
+            correct: true
+            info: "Grundwort „Regal“ hinten, davor wofür (Bücher) und wo (Kinderzimmer)."
+          - text: das Bücherregalkinderzimmer
+            correct: false
+            info: "Hier steht „Zimmer“ hinten. Das wäre ein Zimmer und kein Regal."
+          - text: der Regalbücherkinderzimmer
+            correct: false
+            info: "Die Teile stehen durcheinander, und auch der Artikel passt nicht zum letzten Wort."
+        explanation: "Beim Aufbau zählt das Ende: Das Grundwort sagt, was es ist."
+      - type: open-task
+        id: erfinden
+        task: "Erfinde drei Zusammensetzungen aus Tieren und Dingen, zum Beispiel ein „Giraffenkissen“. Schreib Artikel und Teile dazu und erkläre in einem Satz, was eines deiner Wörter ist."
+        points:
+          - { text: "Jedes Wort ist in einem Wort und groß geschrieben.", source: /zusammensetzung/zerlegen/#regel }
+          - { text: "Der Artikel passt zum Grundwort.", source: /zusammensetzung/zerlegen/#regel }
+          - {
+              text: "Deine Erklärung sagt, was das Grundwort ist und was das Bestimmungswort dazu sagt.",
+              source: /zusammensetzung/zusammensetzen/#regel,
+            }
+        solution: "Zum Beispiel: **das Giraffenkissen** (die Giraffe + n + das Kissen): ein Kissen für eine Giraffe, oder ein Kissen, das so lang ist wie ein Giraffenhals.\n\n**der Löffelfisch** (der Löffel + der Fisch): ein Fisch mit einem Maul wie ein Löffel.\n\n**die Froschbrille** (der Frosch + die Brille): eine Brille für Frösche."

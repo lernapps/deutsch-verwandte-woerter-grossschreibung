@@ -40,3 +40,77 @@
     text: "„{wort}“ gibt es, aber es ist ein {art}. Welche Nachsilbe bildet die verlangte Wortart?",
   }
 - { id: netz.bauen.nackt, text: "Das ist nur der Stamm. Nimm einen Baustein dazu." }
+# Wortbau
+- {
+    id: bau.auftrag.stamm,
+    text: "Tipp alle Buchstaben an, die zum Stamm von „{wort}“ gehören. Das Wort gehört zur Familie von „{kern}“.",
+  }
+- { id: bau.buchstabe, text: "Buchstabe {n}: {b}" }
+- { id: bau.stamm.luecke, text: "Der Stamm steht an einem Stück, ohne Lücke." }
+- { id: bau.stamm.vor, text: "Vorne ist zu viel dabei: Eine Vorsilbe wie ge-, ab- oder ver- gehört nicht zum Stamm." }
+- {
+    id: bau.stamm.nach,
+    text: "Hinten ist zu viel dabei: Eine Nachsilbe oder Endung wie -er, -lich oder -en gehört nicht zum Stamm.",
+  }
+- {
+    id: bau.stamm.fehlt,
+    text: "Da fehlt noch etwas. Vergleiche mit „{kern}“: Welche Buchstaben kommen dort auch vor (vielleicht mit Umlaut)?",
+  }
+- { id: bau.fehlt.stamm, text: "Tipp die Buchstaben des Stamms an." }
+- {
+    id: bau.auftrag.zerlegen,
+    text: "Zerlege „{wort}“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel.",
+  }
+- { id: bau.trennen, text: "Trennen zwischen {a} und {b}, nach {n} Buchstaben" }
+- { id: bau.zerlegen.fuge, text: "Ein Fugenzeichen gehört noch zum ersten Teil. Trenn erst dahinter." }
+- { id: bau.zerlegen.schnitt, text: "Hier entstehen nicht die richtigen Wörter. Such zwei Wörter, die du kennst." }
+- {
+    id: bau.zerlegen.bestimmungswort,
+    text: "Das ist der Artikel des ersten Wortes. Den Artikel bestimmt immer das letzte Wort, das Grundwort.",
+  }
+- { id: bau.zerlegen.artikel, text: "Prüfe den Artikel: Welchen Artikel hat das letzte Wort allein?" }
+- { id: bau.fehlt.zerlegen, text: "Wähl die Trennstelle und den Artikel." }
+- { id: bau.auftrag.zusammensetzen, text: "Baue das Wort: {bedeutung}." }
+- { id: bau.erst, text: "Erstes Wort (Bestimmungswort)" }
+- { id: bau.grund, text: "Letztes Wort (Grundwort)" }
+- { id: bau.fuge, text: "Fugenzeichen" }
+- { id: bau.keine, text: "keins" }
+- { id: bau.artikel, text: "Artikel" }
+- {
+    id: bau.zusammen.reihenfolge,
+    text: "Die Reihenfolge stimmt nicht. Das Grundwort steht hinten und sagt, was das Ding ist.",
+  }
+- { id: bau.zusammen.woerter, text: "Mindestens ein Wort passt nicht zur Beschreibung. Welche Dinge kommen darin vor?" }
+- {
+    id: bau.zusammen.fuge,
+    text: "Die Wörter stimmen. Sprich das ganze Wort laut: Braucht es ein Fugenzeichen dazwischen?",
+  }
+- { id: bau.zusammen.artikel, text: "Fast geschafft: Der Artikel kommt vom Grundwort, dem letzten Wort." }
+- { id: bau.fehlt.zusammensetzen, text: "Wähl beide Wörter, das Fugenzeichen und den Artikel." }
+- { id: bau.auftrag.vorsilbe, text: "Welche Vorsilbe passt? „___{grund}“ heißt: {bedeutung}." }
+- { id: bau.vorsilbe, text: "Vorsilbe" }
+- { id: bau.vorsilbe.andere, text: "„{wort}“ heißt: {bedeutung}. Das ist eine andere Bedeutung." }
+- {
+    id: bau.vorsilbe.passtnicht,
+    text: "„{wort}“ hat nicht diese Bedeutung. Setz die Vorsilbe vor das Verb, sprich das Wort und prüfe, was es heißt.",
+  }
+- { id: bau.fehlt.vorsilbe, text: "Wähl eine Vorsilbe." }
+- {
+    id: bau.auftrag.nachsilbe,
+    text: "Das Wort „{wort}“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es?",
+  }
+- { id: bau.wortart, text: "Wortart" }
+- { id: bau.schreibung, text: "So schreibe ich es" }
+- { id: bau.nach.keit, text: "Die Nachsilbe -keit macht aus einem Wort ein Nomen." }
+- { id: bau.nach.heit, text: "Die Nachsilbe -heit macht aus einem Wort ein Nomen." }
+- { id: bau.nach.ung, text: "Die Nachsilbe -ung macht aus einem Wort ein Nomen." }
+- { id: bau.nach.schaft, text: "Die Nachsilbe -schaft macht aus einem Wort ein Nomen." }
+- { id: bau.nach.nis, text: "Die Nachsilbe -nis macht aus einem Wort ein Nomen." }
+- { id: bau.nach.lich, text: "Die Nachsilbe -lich macht aus einem Wort ein Adjektiv." }
+- { id: bau.nach.ig, text: "Die Nachsilbe -ig macht aus einem Wort ein Adjektiv." }
+- { id: bau.nach.isch, text: "Die Nachsilbe -isch macht aus einem Wort ein Adjektiv." }
+- { id: bau.nach.bar, text: "Die Nachsilbe -bar macht aus einem Wort ein Adjektiv." }
+- { id: bau.nach.los, text: "Die Nachsilbe -los macht aus einem Wort ein Adjektiv." }
+- { id: bau.nach.gross, text: "Die Wortart stimmt. Ein Nomen schreibst du groß." }
+- { id: bau.nach.klein, text: "Die Wortart stimmt. Ein Adjektiv schreibst du klein." }
+- { id: bau.fehlt.nachsilbe, text: "Wähl die Wortart und die Schreibung." }

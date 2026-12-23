@@ -1,0 +1,181 @@
+# Zusammensetzungen: erst = Bestimmungswort, grund = Grundwort, fuge = Fugenzeichen ("-" = keines).
+- {
+    id: sonnenblume,
+    wort: "Sonnenblume",
+    artikel: "die",
+    erst: "Sonne",
+    erstArtikel: "die",
+    grund: "blume",
+    fuge: "n",
+    bedeutung: "eine Blume, die wie eine Sonne aussieht",
+  }
+- {
+    id: haustuer,
+    wort: "Haustür",
+    artikel: "die",
+    erst: "Haus",
+    erstArtikel: "das",
+    grund: "tür",
+    fuge: "-",
+    bedeutung: "die Tür von einem Haus",
+  }
+- {
+    id: baumhaus,
+    wort: "Baumhaus",
+    artikel: "das",
+    erst: "Baum",
+    erstArtikel: "der",
+    grund: "haus",
+    fuge: "-",
+    bedeutung: "ein Haus oben in einem Baum",
+  }
+- {
+    id: hausboot,
+    wort: "Hausboot",
+    artikel: "das",
+    erst: "Haus",
+    erstArtikel: "das",
+    grund: "boot",
+    fuge: "-",
+    bedeutung: "ein Boot, in dem man wohnt",
+  }
+- {
+    id: bootshaus,
+    wort: "Bootshaus",
+    artikel: "das",
+    erst: "Boot",
+    erstArtikel: "das",
+    grund: "haus",
+    fuge: "s",
+    bedeutung: "ein Haus, in dem Boote stehen",
+  }
+- {
+    id: kaktuskissen,
+    wort: "Kaktuskissen",
+    artikel: "das",
+    erst: "Kaktus",
+    erstArtikel: "der",
+    grund: "kissen",
+    fuge: "-",
+    bedeutung: "ein Kissen, das wie ein Kaktus aussieht",
+  }
+- {
+    id: kissenkaktus,
+    wort: "Kissenkaktus",
+    artikel: "der",
+    erst: "Kissen",
+    erstArtikel: "das",
+    grund: "kaktus",
+    fuge: "-",
+    bedeutung: "ein Kaktus, der rund und weich aussieht wie ein Kissen",
+  }
+- {
+    id: geburtstag,
+    wort: "Geburtstag",
+    artikel: "der",
+    erst: "Geburt",
+    erstArtikel: "die",
+    grund: "tag",
+    fuge: "s",
+    bedeutung: "der Tag, an dem jemand geboren wurde",
+  }
+- {
+    id: lieblingsessen,
+    wort: "Lieblingsessen",
+    artikel: "das",
+    erst: "Liebling",
+    erstArtikel: "der",
+    grund: "essen",
+    fuge: "s",
+    bedeutung: "das Essen, das jemand am liebsten mag",
+  }
+- {
+    id: taschenlampe,
+    wort: "Taschenlampe",
+    artikel: "die",
+    erst: "Tasche",
+    erstArtikel: "die",
+    grund: "lampe",
+    fuge: "n",
+    bedeutung: "eine Lampe, die in die Tasche passt",
+  }
+- {
+    id: hundehuette,
+    wort: "Hundehütte",
+    artikel: "die",
+    erst: "Hund",
+    erstArtikel: "der",
+    grund: "hütte",
+    fuge: "e",
+    bedeutung: "eine Hütte für einen Hund",
+  }
+- {
+    id: schweinestall,
+    wort: "Schweinestall",
+    artikel: "der",
+    erst: "Schwein",
+    erstArtikel: "das",
+    grund: "stall",
+    fuge: "e",
+    bedeutung: "ein Stall für Schweine",
+  }
+- {
+    id: baerenhoehle,
+    wort: "Bärenhöhle",
+    artikel: "die",
+    erst: "Bär",
+    erstArtikel: "der",
+    grund: "höhle",
+    fuge: "en",
+    bedeutung: "eine Höhle, in der ein Bär wohnt",
+  }
+- {
+    id: apfelbaum,
+    wort: "Apfelbaum",
+    artikel: "der",
+    erst: "Apfel",
+    erstArtikel: "der",
+    grund: "baum",
+    fuge: "-",
+    bedeutung: "ein Baum, an dem Äpfel wachsen",
+  }
+- {
+    id: blumentopf,
+    wort: "Blumentopf",
+    artikel: "der",
+    erst: "Blume",
+    erstArtikel: "die",
+    grund: "topf",
+    fuge: "n",
+    bedeutung: "ein Topf, in dem Blumen wachsen",
+  }
+- {
+    id: milchzahn,
+    wort: "Milchzahn",
+    artikel: "der",
+    erst: "Milch",
+    erstArtikel: "die",
+    grund: "zahn",
+    fuge: "-",
+    bedeutung: "einer der ersten Zähne eines Kindes",
+  }
+- {
+    id: fussballschuh,
+    wort: "Fußballschuh",
+    artikel: "der",
+    erst: "Fußball",
+    erstArtikel: "der",
+    grund: "schuh",
+    fuge: "-",
+    bedeutung: "ein Schuh, mit dem man Fußball spielt",
+  }
+- {
+    id: haustuerschluessel,
+    wort: "Haustürschlüssel",
+    artikel: "der",
+    erst: "Haustür",
+    erstArtikel: "die",
+    grund: "schlüssel",
+    fuge: "-",
+    bedeutung: "der Schlüssel für die Tür von einem Haus",
+  }

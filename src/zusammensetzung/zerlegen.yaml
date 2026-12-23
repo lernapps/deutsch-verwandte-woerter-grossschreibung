@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zusammensetzungen zerlegen
+description: "Grundwort und Bestimmungswort finden und den richtigen Artikel wählen."
+competencies: [zusammensetzung]
+scope: "Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Welcher Artikel?
+    blocks:
+      - type: single-choice
+        id: art-erst
+        text: "Wie heißt es richtig: ___ Haustür?"
+        options:
+          - text: die
+            correct: true
+            info: "Die Tür bestimmt den Artikel. Es heißt die Tür, also die Haustür."
+          - text: das
+            correct: false
+            info: "„das“ gehört zu „Haus“. Haus steht aber vorn und gibt nicht den Artikel."
+          - text: der
+            correct: false
+            info: "Weder „Haus“ noch „Tür“ haben „der“."
+        explanation: "Das letzte Wort bestimmt den Artikel."
+  - type: section
+    id: regel
+    title: Zwei Wörter, ein Wort
+    blocks:
+      - type: definition
+        term: Grundwort
+        explanation: "Das letzte Wort. Es sagt, was das Ding ist, und gibt den Artikel: Haus**tür** ist eine Tür."
+      - type: definition
+        term: Bestimmungswort
+        explanation: "Das Wort davor. Es beschreibt das Grundwort näher: **Haus**tür ist eine Tür am Haus."
+      - type: table
+        caption: Wie setzen sich diese Wörter zusammen?
+        header: [Wort, Teile]
+        rows:
+          - ["die Sonnenblume", "die Sonne + n + die Blume"]
+          - ["der Geburtstag", "die Geburt + s + der Tag"]
+          - ["der Haustürschlüssel", "die Haustür + der Schlüssel"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "**Der Artikel kommt vom Grundwort.** Die Buchstaben dazwischen (Fugenzeichen) gehören zum ersten Teil: Sonne**n**blume."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** Taschenlampe = Tasche + n + Lampe: die Lampe, also die Taschenlampe.\n\n**Gegenbeispiel:** „Gardine“ sieht lang aus, ist aber kein zusammengesetztes Wort: „Gar“ und „Dine“ sind keine Teile davon.\n\n**Typischer Fehler:** den Artikel des ersten Wortes nehmen: *das* Haustür."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: zerlegen
+        component: Wortbau
+        props:
+          modus: zerlegen
+          zusammensetzungen: { data: zusammensetzungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["6", "der"]
+              seed: 1
+          rejected:
+            - answer: ["", ""]
+              seed: 1
+      - type: single-choice
+        id: grundwort
+        text: "Was ist „die Spielzeugkiste“?"
+        options:
+          - text: ein Spielzeug
+            correct: false
+            info: "Das Spielzeug ist das Bestimmungswort. Es sagt, wofür die Kiste da ist."
+          - text: ein Spiel
+            correct: false
+            info: "„Spiel“ steht ganz vorn im Wort und ist nicht das Grundwort."
+          - text: eine Kiste
+            correct: true
+            info: "„Kiste“ ist das Grundwort."
+        explanation: "Das Grundwort sagt, was das Ding ist: eine Kiste für Spielzeug."

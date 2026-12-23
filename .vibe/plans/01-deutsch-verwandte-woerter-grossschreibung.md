@@ -26,6 +26,7 @@ Lernende finden Verwandte eines Wortes, befragen es mit Proben (Verlängern, Abl
 
 - Archetyp `explainer` (quiz hat keine Erklärseiten, interactive keine Seiten je Baustein), Format 2, `subject: deutsch` (Einheiten-App): so verlangt es das Issue lernapps/apps#1481; Erklärseiten mit Übungen und eigenen Komponenten.
 - Branch `work`; der Orchestrator antwortet an den Checkpoints für den Creator.
+- `scope` auf jeder Seite: die App hat offene Aufgaben (`open-task`), der Tutor urteilt nur nach dem scope.
 - Didaktik, Kapitel und Komponenten: wie im Issue; bei Widerspruch gelten die Epic-Regeln (Nachträge 1-5).
 
 ## Notes
@@ -167,21 +168,22 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Seite wortfamilie/familie: Wortnetz (verbinden), Daten wortfamilien.yaml, feste Frage und offene Übung - Muster für die anderen Seiten
+- [x] Seite wortfamilie/familie: Wortnetz (verbinden), Daten wortfamilien.yaml, feste Frage und offene Übung - Muster für die anderen Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1: recap, stamm, vorsilben, nachsilben (Wortnetz bauen), open-task
-- [ ] Kapitel 2: recap, zerlegen, zusammensetzen (Wortbau)
+      Creator: Orchestrator: Ja, bau alle Seiten nach diesem Muster. Ich habe die Musterseite als Lernender angesehen. Aufbau und Steigerung stimmen.
+- [x] Kapitel 1: recap, stamm, vorsilben, nachsilben (Wortnetz bauen), open-task
+- [x] Kapitel 2: recap, zerlegen, zusammensetzen (Wortbau)
 - [ ] Kapitel 3: verlaengern, ableiten, lueckensaetze (WortProbe-Kopie + 2 Proben)
 - [ ] Kapitel 4: recap, grossschreiben, artikelprobe, das-oder-dass (Grossschreibung, Satzbaukasten, ersetzen-das)
 - [ ] Kapitel 5: recap, alphabet, grundform, woerterbuch, rechtschreibhilfe (Woerterbuchseite)

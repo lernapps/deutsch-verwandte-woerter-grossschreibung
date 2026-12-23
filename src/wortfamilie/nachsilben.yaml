@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nachsilben bestimmen die Wortart
+description: "Aus Stämmen mit Nachsilben Nomen und Adjektive bilden und richtig schreiben."
+competencies: [ableitung]
+scope: "Nachsilben wie -heit, -keit, -ung, -schaft, -nis bilden Nomen (groß). Nachsilben wie -lich, -ig, -isch, -bar, -los bilden Adjektive (klein). Vorsilben, Stamm und Nachsilben werden zusammen geschrieben."
+blocks:
+  - type: section
+    id: einstieg
+    title: Groß oder klein?
+    blocks:
+      - type: single-choice
+        id: nach-erst
+        text: "Aus „frei“ wird ein Nomen. Wie schreibst du es richtig?"
+        options:
+          - text: freiheit
+            correct: false
+            info: "Wörter auf -heit sind Nomen, und Nomen schreibst du groß."
+          - text: Freilich
+            correct: false
+            info: "„freilich“ ist kein Nomen und heißt so viel wie „natürlich“."
+          - text: Freiheit
+            correct: true
+            info: "-heit macht aus „frei“ ein Nomen. Nomen schreibst du groß."
+        explanation: "Die Nachsilbe sagt dir die Wortart."
+  - type: section
+    id: regel
+    title: Nachsilben und Wortarten
+    blocks:
+      - type: table
+        caption: Welche Wortart macht die Nachsilbe?
+        header: [Nachsilbe, Wortart, Beispiel]
+        rows:
+          - ["-heit, -keit, -ung", "Nomen", "Freiheit, Heiterkeit, Meinung"]
+          - ["-schaft, -nis", "Nomen", "Freundschaft, Zeugnis"]
+          - ["-lich, -ig, -isch", "Adjektiv", "freundlich, sonnig, kindisch"]
+          - ["-bar, -los", "Adjektiv", "essbar, sorglos"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Nach -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Nach -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß)."
+      - type: example
+        title: So hilft die Nachsilbe
+        blocks:
+          - type: text
+            text: "**Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.\n\n**Gegenbeispiel:** „Der Teich“ endet nicht mit der Nachsilbe „-ich“: Ohne „ich“ bleibt kein Stamm übrig.\n\n**Typischer Fehler:** „die freundschaft“ klein schreiben."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: nachsilbe
+        component: Wortbau
+        props:
+          modus: nachsilbe
+          ableitungen: { data: ableitungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["nomen", "Mannschaft"]
+              seed: 1
+          rejected:
+            - answer: ["", ""]
+              seed: 1
+      - type: vue-component
+        id: bauen
+        component: Wortnetz
+        props:
+          modus: bauen
+          verbindungen: [wortfamilie, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortfamilien }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["-", "schaft"]
+              seed: 1
+          rejected:
+            - answer: ["-", "-"]
+              seed: 1
+      - type: single-choice
+        id: nach-gebaut
+        text: "Welches Wort ist ein Nomen und hat die richtige Schreibung?"
+        options:
+          - text: die Sicherung
+            correct: true
+            info: "sicher + ung ergibt ein Nomen. Es steht groß."
+          - text: die sicherheit
+            correct: false
+            info: "Ein Wort auf -heit ist ein Nomen und wird groß geschrieben."
+          - text: die Sicherlich
+            correct: false
+            info: "-lich macht kein Nomen, und „sicherlich“ schreibst du klein."
+        explanation: "Die Nachsilbe -ung oder -heit zeigt ein Nomen an."
+      - type: open-task
+        id: eigene-ableitungen
+        task: "Wähl einen Stamm: „freund“, „sicher“ oder „glück“. Schreib ein Nomen, ein Adjektiv und ein Verb mit diesem Stamm auf und unterstreich die Vorsilben und Nachsilben. Schreib dann mit einem der Wörter einen Satz."
+        points:
+          - {
+              text: "Jedes Wort ist mit Vorsilbe oder Nachsilbe aus dem Stamm gebaut und es gibt es wirklich.",
+              source: /wortfamilie/nachsilben/#regel,
+            }
+          - { text: "Das Nomen ist groß geschrieben, Adjektiv und Verb klein.", source: /wortfamilie/nachsilben/#regel }
+          - { text: "Der Satz ist vollständig und beginnt groß.", kind: form }
+        solution: "Zum Beispiel zu **freund**: die Freundschaft (Nachsilbe -schaft), unfreundlich (Vorsilbe un-, Nachsilbe -lich), sich befreunden (Vorsilbe be-, Endung -en). Satz: Die Freundschaft zwischen den beiden ist alt."

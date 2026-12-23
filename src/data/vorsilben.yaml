@@ -1,0 +1,17 @@
+# Verben mit Vorsilbe: grund = Verb ohne Vorsilbe, v = Vorsilbe. Die Bedeutungen sind verschieden.
+- { id: v1, grund: "fahren", v: "ab", bedeutung: "vom Bahnhof losfahren" }
+- { id: v2, grund: "fahren", v: "an", bedeutung: "mit dem Auto losrollen und in Bewegung kommen" }
+- { id: v3, grund: "fahren", v: "mit", bedeutung: "zusammen mit anderen im selben Bus oder Auto fahren" }
+- { id: v4, grund: "schreiben", v: "ab", bedeutung: "einen Text, der schon da ist, in dein Heft übertragen" }
+- { id: v5, grund: "schreiben", v: "mit", bedeutung: "gleichzeitig aufschreiben, was jemand sagt" }
+- { id: v6, grund: "schreiben", v: "auf", bedeutung: "etwas auf einen Zettel schreiben, damit du es nicht vergisst" }
+- { id: v7, grund: "lesen", v: "vor", bedeutung: "laut für andere lesen" }
+- { id: v8, grund: "lesen", v: "nach", bedeutung: "etwas in einem Buch suchen, weil du es wissen willst" }
+- { id: v9, grund: "packen", v: "aus", bedeutung: "etwas aus der Verpackung holen" }
+- { id: v10, grund: "packen", v: "ein", bedeutung: "etwas in die Tasche oder in Papier legen" }
+- { id: v11, grund: "schließen", v: "auf", bedeutung: "ein Schloss mit dem Schlüssel öffnen" }
+- { id: v12, grund: "schließen", v: "ab", bedeutung: "eine Tür mit dem Schlüssel verriegeln" }
+- { id: v13, grund: "stehen", v: "auf", bedeutung: "am Morgen aus dem Bett kommen" }
+- { id: v14, grund: "stehen", v: "an", bedeutung: "in einer Schlange warten" }
+- { id: v15, grund: "geben", v: "zurück", bedeutung: "etwas, das du geliehen hast, wieder bringen" }
+- { id: v16, grund: "kommen", v: "mit", bedeutung: "jemanden begleiten" }
