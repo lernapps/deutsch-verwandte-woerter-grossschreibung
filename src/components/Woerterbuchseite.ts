@@ -39,8 +39,9 @@ export const zwischen = (w: string, a: string, b: string) => {
 /** „Wort|f“ ist ein echtes, aber falsches Wort, „Wort|t“ ein Tippfehler, den die Rechtschreibhilfe findet. */
 export function liesHilfe(satz: string[]): { wort: string; art: string }[] {
   return satz.map((w) => {
-    const [wort, art = ""] = w.split("|");
-    return { wort: wort as string, art };
+    const m = /^([^|]+?)(?:\|([ft]))?([.,!?:]*)$/u.exec(w);
+    if (!m) throw new Error(`Woerterbuchseite: „${w}“ ist nicht lesbar`);
+    return { wort: `${m[1]}${m[3]}`, art: m[2] ?? "" };
   });
 }
 

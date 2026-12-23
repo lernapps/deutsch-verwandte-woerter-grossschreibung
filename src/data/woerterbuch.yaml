@@ -48,7 +48,7 @@
 - {
     id: s4,
     modus: seite,
-    woerter: ["Saft", "Salz", "Sand", "Seife", "See", "Sofa", "Schaf", "Sohn", "Suppe", "Säge"],
+    woerter: ["Saft", "Sand", "Seife", "Sofa", "Suppe", "Sturm", "Stern", "Tag", "Reh", "Rose"],
     erstes: "Sack",
     letztes: "Sonne",
   }
