@@ -105,6 +105,39 @@
       "competencies": [
         "das-und-dass"
       ]
+    },
+    {
+      "path": "nachschlagen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "nachschlagen/alphabet/",
+      "title": "Nach dem Alphabet ordnen",
+      "competencies": [
+        "alphabet-und-grundform"
+      ]
+    },
+    {
+      "path": "nachschlagen/grundform/",
+      "title": "Die Grundform finden",
+      "competencies": [
+        "alphabet-und-grundform"
+      ]
+    },
+    {
+      "path": "nachschlagen/woerterbuch/",
+      "title": "Im Wörterbuch nachschlagen",
+      "competencies": [
+        "im-woerterbuch-nachschlagen"
+      ]
+    },
+    {
+      "path": "nachschlagen/rechtschreibhilfe/",
+      "title": "Was die Rechtschreibhilfe nicht sieht",
+      "competencies": [
+        "im-woerterbuch-nachschlagen"
+      ]
     }
   ]
 }
