@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wortfamilie/bausteine/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/silben-und-wortbausteine"
+    },
+    {
+      "path": "wortfamilie/familie/",
+      "title": "Die Wortfamilie",
+      "competencies": [
+        "wortfamilie"
+      ]
+    }
+  ]
+}
