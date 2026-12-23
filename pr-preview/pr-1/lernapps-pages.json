@@ -54,6 +54,27 @@
       "competencies": [
         "zusammensetzung"
       ]
+    },
+    {
+      "path": "verlaengern-ableiten/verlaengern/",
+      "title": "Verlängern",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
+    },
+    {
+      "path": "verlaengern-ableiten/ableiten/",
+      "title": "Ableiten",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
+    },
+    {
+      "path": "verlaengern-ableiten/lueckensaetze/",
+      "title": "Beide Proben gemischt",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
     }
   ]
 }
