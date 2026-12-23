@@ -24,6 +24,8 @@ Nachsilben wie -heit, -keit, -ung, -schaft, -nis bilden Nomen (groß). Nachsilbe
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Die ganze App: [Scope der App](../../scope/)

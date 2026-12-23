@@ -20,6 +20,8 @@ Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Die ganze App: [Scope der App](../../scope/)

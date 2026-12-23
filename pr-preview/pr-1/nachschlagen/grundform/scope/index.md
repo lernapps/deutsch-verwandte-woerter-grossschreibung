@@ -6,6 +6,8 @@ Im Wörterbuch stehen die Grundformen: Verben im Infinitiv (gehen), Nomen in der
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

@@ -6,6 +6,8 @@ Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wö
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

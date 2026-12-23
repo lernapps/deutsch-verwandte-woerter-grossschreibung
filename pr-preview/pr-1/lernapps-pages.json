@@ -138,6 +138,20 @@
       "competencies": [
         "im-woerterbuch-nachschlagen"
       ]
+    },
+    {
+      "path": "fehleranalyse/fehler-finden/",
+      "title": "Fehler finden und berichtigen",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
+    },
+    {
+      "path": "fehleranalyse/kartei/",
+      "title": "Deine Fehlerkartei",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
     }
   ]
 }

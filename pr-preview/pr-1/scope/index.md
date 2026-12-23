@@ -1,6 +1,6 @@
 # Verwandte Wörter, Großschreibung, Nachschlagen
 
-Die App übt: Wortfamilie und Stamm. Sie zeigt Beispiele aus den Seiten und erfindet keine neuen Regeln. Die Rechtschreibung folgt dem Amtlichen Regelwerk.
+Die App übt: Wortfamilie, Vorsilben und Nachsilben, Zusammensetzungen, Verlängern und Ableiten, Groß- und Kleinschreibung, das und dass, Nachschlagen und Fehleranalyse. Sie zeigt Beispiele aus den Seiten und erfindet keine neuen Regeln. Die Rechtschreibung folgt dem Amtlichen Regelwerk.
 
 ## Wortfamilie und Ableitung
 
@@ -92,8 +92,20 @@ Oben auf jeder Seite stehen Leitwörter: das erste und das letzte Stichwort. Ein
 
 Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wörter, die an der Stelle falsch sind (das Rad statt der Rat, das statt dass, seid statt seit), übersieht sie oft. Deshalb liest man selbst nach.
 
+## Fehler finden und ordnen
+
+### Fehler finden und berichtigen
+
+Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).
+
+### Deine Fehlerkartei
+
+Die Fehlerkartei sammelt Wörter des Kindes in Fächern nach Fehlerart. Sie bleibt nur auf dem Gerät und bewertet nichts.
+
 ## Gehört nicht dazu
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder

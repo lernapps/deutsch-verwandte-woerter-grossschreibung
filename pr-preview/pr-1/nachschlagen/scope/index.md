@@ -24,6 +24,8 @@ Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wö
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Die ganze App: [Scope der App](../../scope/)

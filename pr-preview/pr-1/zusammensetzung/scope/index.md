@@ -16,6 +16,8 @@ Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt.
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Die ganze App: [Scope der App](../../scope/)

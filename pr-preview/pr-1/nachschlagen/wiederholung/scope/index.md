@@ -6,6 +6,8 @@ Wiederholung: Verben ändern ihre Form (ich gehe, du gehst, er geht). Die Grundf
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

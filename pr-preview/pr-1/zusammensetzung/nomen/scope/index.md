@@ -6,6 +6,8 @@ Wiederholung: Nomen schreibt man groß und sie haben einen Artikel (der, die, da
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)

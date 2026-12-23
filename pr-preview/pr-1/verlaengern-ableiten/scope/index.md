@@ -16,6 +16,8 @@ Verlängern prüft den Buchstaben am Wortende (b/p, d/t, g/k), Ableiten prüft �
 
 - Kommasetzung
 - Zeitformen
-- Silbentrennung
+- Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen
+- Fremdwörter
+- Synonyme und Wortfelder
 
 Die ganze App: [Scope der App](../../scope/)

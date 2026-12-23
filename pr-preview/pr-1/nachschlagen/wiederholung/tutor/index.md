@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/verb-konjugieren/
 
-Kannst du das schon? Ich kann Verben in verschiedene Formen setzen und die Grundform nennen.
+Kannst du das schon? Ich kann Verben konjugieren und Grundform (Infinitiv) und Personalform unterscheiden.
 
 Die Grundform steht im Wörterbuch.:
 - Form | Grundform
