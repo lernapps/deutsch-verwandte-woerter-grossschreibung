@@ -67,7 +67,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["wortfamilie", "wortfamilie", "keine", "keine", "wortfamilie", "wortfamilie"]
+            - answer: ["wortfamilie", "keine", "keine", "wortfamilie", "keine", "keine"]
               seed: 1
           rejected:
             - answer: ["wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie"]

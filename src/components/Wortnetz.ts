@@ -131,15 +131,15 @@ const verbinden: Modus = {
     // zum Verbinden braucht ein Netz genug Verwandte und genug Fremde, sonst verriete die Menge die Lösung
     const netze = netzeFuer(p, (n) => {
       const fremde = n.nachbarn.filter((x) => x.verbindungen.length === 0).length;
-      return fremde >= 3 && n.nachbarn.length - fremde >= 5;
+      return fremde >= 4 && n.nachbarn.length - fremde >= 5;
     });
     const netz = netze[(seed - 1) % netze.length] as Netz;
     const wahl = p.verbindungen.map((id) => p.arten.find((a) => a.id === id)).filter((a): a is Art => !!a);
     if (!wahl.some((a) => a.id === KEINE)) wahl.push(p.arten.find((a) => a.id === KEINE) as Art);
     const mit = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] !== KEINE));
     const fremd = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] === KEINE));
-    // immer sechs Kandidaten; wie viele davon fremd sind (ein bis drei), wechselt
-    const f = Math.min(fremd.length, 1 + z.ganz(3));
+    // immer sechs Kandidaten; etwa halb und halb: zwei bis vier fremde
+    const f = 2 + z.ganz(3);
     const kandidaten = z.mische([...fremd.slice(0, f), ...mit.slice(0, 6 - f)]);
     return leer({
       modus: "verbinden",

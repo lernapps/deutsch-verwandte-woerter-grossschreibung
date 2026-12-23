@@ -35,6 +35,7 @@
       }
     - { wort: "Farn", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze im Wald" }
     - { wort: "Fahne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein Tuch an einer Stange" }
+    - { wort: "Fach", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Teil im Regal" }
 - id: back
   kern: { wort: "backen", art: "verb", stamm: "back", nach: "en" }
   nachbarn:
@@ -59,6 +60,7 @@
         hinweis: "eine große Schale oder ein Schwimmbecken",
       }
     - { wort: "Bach", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein kleiner Fluss" }
+    - { wort: "Balken", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein langes, dickes Stück Holz" }
 - id: hand
   kern: { wort: "Hand", art: "nomen", stamm: "Hand", artikel: "die" }
   nachbarn:
@@ -67,10 +69,11 @@
     - { wort: "Händchen", art: "nomen", stamm: "Händ", artikel: "das", nach: "chen", verbindungen: ["wortfamilie"] }
     - { wort: "einhändig", art: "adjektiv", stamm: "händ", vor: "ein", nach: "ig", verbindungen: ["wortfamilie"] }
     - { wort: "aushändigen", art: "verb", stamm: "händ", vor: "aus", nach: "igen", verbindungen: ["wortfamilie"] }
-    - { wort: "Handlung", art: "nomen", stamm: "Hand", artikel: "die", nach: "lung", verbindungen: ["wortfamilie"] }
+    - { wort: "beidhändig", art: "adjektiv", stamm: "händ", vor: "beid", nach: "ig", verbindungen: ["wortfamilie"] }
     - { wort: "Hanf", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze" }
-    - { wort: "Hund", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Tier" }
     - { wort: "Hemd", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Kleidungsstück" }
+    - { wort: "Henne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein weibliches Huhn" }
+    - { wort: "Hang", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine schräge Fläche am Berg" }
 - id: zahl
   kern: { wort: "Zahl", art: "nomen", stamm: "Zahl", artikel: "die" }
   nachbarn:
@@ -83,6 +86,7 @@
     - { wort: "Zahn", art: "nomen", artikel: "der", verbindungen: [], hinweis: "sitzt im Mund" }
     - { wort: "zahm", art: "adjektiv", verbindungen: [], hinweis: "nicht wild" }
     - { wort: "Ziel", art: "nomen", artikel: "das", verbindungen: [], hinweis: "da will man hin" }
+    - { wort: "Zaun", art: "nomen", artikel: "der", verbindungen: [], hinweis: "er steht um den Garten" }
 - id: schlaf
   kern: { wort: "schlafen", art: "verb", stamm: "schlaf", nach: "en" }
   nachbarn:
@@ -95,6 +99,7 @@
     - { wort: "Schlauch", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Rohr aus Gummi" }
     - { wort: "Schlaufe", art: "nomen", artikel: "die", verbindungen: [], hinweis: "eine Schlinge aus Band" }
     - { wort: "Schlange", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein Tier" }
+    - { wort: "Schlamm", art: "nomen", artikel: "der", verbindungen: [], hinweis: "nasse, weiche Erde" }
 - id: land
   kern: { wort: "Land", art: "nomen", stamm: "Land", artikel: "das" }
   nachbarn:
@@ -113,6 +118,7 @@
         verbindungen: [],
         hinweis: "daran hält man sich an der Treppe fest",
       }
+    - { wort: "Laden", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Geschäft" }
 - id: freund
   kern: { wort: "Freund", art: "nomen", stamm: "Freund", artikel: "der" }
   bauteile: { vor: ["-", "un", "be", "an"], nach: ["-", "lich", "schaft", "en"] }

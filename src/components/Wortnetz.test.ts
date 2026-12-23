@@ -47,7 +47,7 @@ test("verbinden: die Zahl der fremden Wörter wechselt", () => {
   const zahlen = new Set<number>();
   for (let seed = 1; seed <= 100; seed++)
     zahlen.add(solution(generate(seed, verbinden)).filter((v) => v === "keine").length);
-  expect([...zahlen].sort((a, b) => a - b)).toEqual([1, 2, 3]);
+  expect([...zahlen].sort((a, b) => a - b)).toEqual([2, 3, 4]);
 });
 
 test("bauen: jedes echte Wort aus den Angeboten zählt, anderes nicht", () => {
