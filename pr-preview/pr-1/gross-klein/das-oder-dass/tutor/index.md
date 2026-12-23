@@ -83,7 +83,7 @@ Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt k
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ dass – Weder „dieses“ noch „welches“ passt. Es ist eine Konjunktion.
   - ✗ das – „Ich sehe, welches du müde bist.“ ergibt keinen Sinn.
-  - ✗ daß – Diese Schreibung gilt nicht mehr. Nach kurzem Vokal schreibst du ss.
+  - ✗ daß – Diese Schreibung gilt nicht mehr. Heute schreibt man „dass“.
 - Lösung: dass
 - Erklärung: Die Ersatzprobe entscheidet.
 - Link: [../?via=tutor#das-erst](../?via=tutor#das-erst)

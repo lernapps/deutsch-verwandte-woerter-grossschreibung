@@ -106,12 +106,12 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 
 ### Aufgabe namen
 
-- Aufgabe: Welcher Satz ist richtig geschrieben?
+- Aufgabe: Finde den Fehler: „Am Abend ruft die kleine katze.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Am Abend sieht Lina den Mond. – Satzanfang, Name und Nomen sind groß.
-  - ✗ Am abend sieht Lina den mond. – „Abend“ und „Mond“ sind Nomen und stehen groß.
-  - ✗ am Abend Sieht Lina den Mond. – Der Satzanfang gehört groß und das Verb „sieht“ klein.
-- Lösung: Am Abend sieht Lina den Mond.
-- Erklärung: Prüfe Satzanfang, Namen und Nomen.
+  - ✗ „kleine“ muss groß sein. – „kleine“ beschreibt die Katze und bleibt klein.
+  - ✓ „katze“ muss groß sein. – „Katze“ ist ein Nomen: die Katze.
+  - ✗ „ruft“ muss groß sein. – „ruft“ sagt, was die Katze tut. Verben bleiben klein.
+- Lösung: „katze“ muss groß sein.
+- Erklärung: Prüfe jedes Wort: Passt ein Artikel davor?
 - Link: [../?via=tutor#namen](../?via=tutor#namen)

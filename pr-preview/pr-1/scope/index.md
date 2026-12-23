@@ -32,11 +32,11 @@ Wiederholung: Nomen schreibt man groß und sie haben einen Artikel (der, die, da
 
 ### Zusammensetzungen zerlegen
 
-Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-).
+Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (zum Beispiel -n-, -s-, -e-, -en-, -er-, -es-).
 
 ### Wörter zusammensetzen
 
-Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: -n-, -s-, -e-, -en- oder keins. Man schreibt alles in einem Wort.
+Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: zum Beispiel -n-, -s-, -e-, -en-, -er-, -es- oder keins. Man schreibt alles in einem Wort.
 
 ## Verlängern und Ableiten
 
@@ -64,7 +64,7 @@ Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, 
 
 ### Die Artikelprobe
 
-Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Verben und Adjektive nach Artikel oder beim, zum, vom, nichts werden als Nomen groß geschrieben (das Lachen, beim Essen, nichts Neues).
+Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Verben und Adjektive nach Artikel oder beim, zum, vom, nichts, etwas werden als Nomen groß geschrieben (das Lachen, beim Essen, nichts Neues), wenn kein Nomen folgt, zu dem sie gehören (das kleine Kind). andere, viel und wenig bleiben klein (etwas anderes).
 
 ### das oder dass?
 

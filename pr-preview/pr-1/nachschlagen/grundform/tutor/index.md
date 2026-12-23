@@ -53,11 +53,11 @@ Welche Frage führt zur Grundform?:
 - Wortart | So geht es
 - Verb | „wir …“: wir gehen
 - Nomen | Einzahl: ein Haus
-- Adjektiv | ohne -er und -sten: groß
+- Adjektiv | ohne Vergleich: größer → groß, besser → gut
 
 **Merke: Merke**
 
-Verben: **wir** davorsetzen. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich**.
+Verben: **wir** davorsetzen. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß).
 
 **Beispiel: Beispiel und Gegenbeispiel**
 

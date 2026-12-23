@@ -99,14 +99,14 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
   - F2: die gebeugte Form gesucht
 - Link zu Nummer n: `../?hilfe=n&via=tutor#hilfe`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Wir fahren ans Mehr und bauen Burgen. → Lösung: Mehr
-  - Nr. 2: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Wahl ist das gröste Tier im Meer. → Lösung: Wahl
-  - Nr. 3: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Koch probiert die Suppe und saltz sie noch mahl. → Lösung: mahl.
-  - Nr. 4: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Oma bäckt einen Kuchen mit fiel Sahne. → Lösung: fiel
-  - Nr. 5: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Ich glaube, das der Zug pünktlich ist. → Lösung: das
-  - Nr. 6: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Er ist mit dem Rat zur Schule gefahren. → Lösung: Rat
-  - Nr. 7: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Katze schläft auf das Sofa. → Lösung: das
-  - Nr. 8: Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Mein Bruder wahr gestern im Zoo. → Lösung: wahr
+  - Nr. 1: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Wir fahren ans Mehr und bauen Burgen. → Lösung: Mehr
+  - Nr. 2: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Wahl ist das gröste Tier im Meer. → Lösung: Wahl
+  - Nr. 3: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Koch probiert die Suppe und saltz sie noch mahl. → Lösung: mahl.
+  - Nr. 4: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Oma bäckt einen Kuchen mit fiel Sahne. → Lösung: fiel
+  - Nr. 5: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Ich glaube, das der Zug pünktlich ist. → Lösung: das
+  - Nr. 6: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Er ist mit dem Rat zur Schule gefahren. → Lösung: Rat
+  - Nr. 7: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Katze schläft auf das Sofa. → Lösung: das
+  - Nr. 8: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Mein Bruder wahr gestern im Zoo. → Lösung: wahr
 
 ### Aufgabe uebersehen
 

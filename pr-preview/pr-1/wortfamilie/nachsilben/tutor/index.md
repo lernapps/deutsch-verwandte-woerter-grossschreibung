@@ -58,7 +58,7 @@ Welche Wortart macht die Nachsilbe?:
 
 **Merke: Merke**
 
-Nach -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Nach -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß).
+Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mit -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß).
 
 **Beispiel: So hilft die Nachsilbe**
 

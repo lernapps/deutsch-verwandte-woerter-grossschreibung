@@ -58,7 +58,7 @@ Wann wird ein Wort groß?:
 
 **Merke: Merke**
 
-Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter **das, beim, zum, vom, nichts, etwas**, wird es wie ein Nomen groß geschrieben.
+Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter **das, beim, zum, vom, nichts, etwas**, und folgt kein Nomen, zu dem es gehört, schreibst du es wie ein Nomen groß. Aber: **das kleine Kind** (Kind folgt), und **andere, viel, wenig** bleiben klein (etwas anderes).
 
 **Beispiel: Beispiel und Gegenbeispiel**
 

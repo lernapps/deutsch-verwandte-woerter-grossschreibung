@@ -58,6 +58,8 @@ Welche Fugenzeichen gibt es?:
 - -s- | das Lieblingsessen
 - -e- | die Hundehütte
 - -en- | die Bärenhöhle
+- -er- | das Kinderzimmer
+- -es- | der Jahresanfang
 
 **Merke: Merke**
 
@@ -104,7 +106,7 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
   - Nr. 1: Baue das Wort: ein Topf, in dem Blumen wachsen. Erstes Wort (Bestimmungswort): Lampe, Blume, Topf. Letztes Wort (Grundwort): Lampe, Blume, Topf. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Blume, Topf, -n-, der
   - Nr. 2: Baue das Wort: ein Kaktus, der rund und weich aussieht wie ein Kissen. Erstes Wort (Bestimmungswort): Kissen, Zahn, Kaktus. Letztes Wort (Grundwort): Kissen, Zahn, Kaktus. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Kissen, Kaktus, keins, der
   - Nr. 3: Baue das Wort: ein Kissen, das wie ein Kaktus aussieht. Erstes Wort (Bestimmungswort): Boot, Kaktus, Kissen. Letztes Wort (Grundwort): Boot, Kaktus, Kissen. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Kaktus, Kissen, keins, das
-  - Nr. 4: Baue das Wort: eine Lampe, die in die Tasche passt. Erstes Wort (Bestimmungswort): Tasche, Lampe, Blume. Letztes Wort (Grundwort): Tasche, Lampe, Blume. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
+  - Nr. 4: Baue das Wort: ein kleines Licht zum Mitnehmen. Erstes Wort (Bestimmungswort): Tasche, Lampe, Blume. Letztes Wort (Grundwort): Tasche, Lampe, Blume. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
   - Nr. 5: Baue das Wort: ein Haus oben in einem Baum. Erstes Wort (Bestimmungswort): Haus, Baum, Kissen. Letztes Wort (Grundwort): Haus, Baum, Kissen. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Baum, Haus, keins, das
   - Nr. 6: Baue das Wort: eine Hütte für einen Hund. Erstes Wort (Bestimmungswort): Hund, Haus, Hütte. Letztes Wort (Grundwort): Hund, Haus, Hütte. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Hund, Hütte, -e-, die
   - Nr. 7: Baue das Wort: einer der ersten Zähne eines Kindes. Erstes Wort (Bestimmungswort): Fußball, Zahn, Milch. Letztes Wort (Grundwort): Fußball, Zahn, Milch. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Milch, Zahn, keins, der
@@ -129,7 +131,7 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
   - Nr. 26: Baue das Wort: ein Boot, in dem man wohnt. Erstes Wort (Bestimmungswort): Haus, Zahn, Boot. Letztes Wort (Grundwort): Haus, Zahn, Boot. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Haus, Boot, keins, das
   - Nr. 27: Baue das Wort: ein Topf, in dem Blumen wachsen. Erstes Wort (Bestimmungswort): Blume, Apfel, Topf. Letztes Wort (Grundwort): Blume, Apfel, Topf. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Blume, Topf, -n-, der
   - Nr. 28: Baue das Wort: ein Schuh, mit dem man Fußball spielt. Erstes Wort (Bestimmungswort): Tasche, Fußball, Schuh. Letztes Wort (Grundwort): Tasche, Fußball, Schuh. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Fußball, Schuh, keins, der
-  - Nr. 29: Baue das Wort: eine Lampe, die in die Tasche passt. Erstes Wort (Bestimmungswort): Tasche, Lampe, Haus. Letztes Wort (Grundwort): Tasche, Lampe, Haus. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
+  - Nr. 29: Baue das Wort: ein kleines Licht zum Mitnehmen. Erstes Wort (Bestimmungswort): Tasche, Lampe, Haus. Letztes Wort (Grundwort): Tasche, Lampe, Haus. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
   - Nr. 30: Baue das Wort: die Tür von einem Haus. Erstes Wort (Bestimmungswort): Haus, Geburt, Tür. Letztes Wort (Grundwort): Haus, Geburt, Tür. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Haus, Tür, keins, die
   - Nr. 31: Baue das Wort: eine Hütte für einen Hund. Erstes Wort (Bestimmungswort): Bär, Hütte, Hund. Letztes Wort (Grundwort): Bär, Hütte, Hund. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Hund, Hütte, -e-, die
   - Nr. 32: Baue das Wort: einer der ersten Zähne eines Kindes. Erstes Wort (Bestimmungswort): Haustür, Milch, Zahn. Letztes Wort (Grundwort): Haustür, Milch, Zahn. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Milch, Zahn, keins, der
@@ -148,7 +150,7 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
   - Nr. 45: Baue das Wort: ein Kissen, das wie ein Kaktus aussieht. Erstes Wort (Bestimmungswort): Kaktus, Tür, Kissen. Letztes Wort (Grundwort): Kaktus, Tür, Kissen. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Kaktus, Kissen, keins, das
   - Nr. 46: Baue das Wort: das Essen, das jemand am liebsten mag. Erstes Wort (Bestimmungswort): Essen, Liebling, Kissen. Letztes Wort (Grundwort): Essen, Liebling, Kissen. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Liebling, Essen, -s-, das
   - Nr. 47: Baue das Wort: einer der ersten Zähne eines Kindes. Erstes Wort (Bestimmungswort): Milch, Zahn, Hütte. Letztes Wort (Grundwort): Milch, Zahn, Hütte. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Milch, Zahn, keins, der
-  - Nr. 48: Baue das Wort: eine Lampe, die in die Tasche passt. Erstes Wort (Bestimmungswort): Tasche, Geburt, Lampe. Letztes Wort (Grundwort): Tasche, Geburt, Lampe. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
+  - Nr. 48: Baue das Wort: ein kleines Licht zum Mitnehmen. Erstes Wort (Bestimmungswort): Tasche, Geburt, Lampe. Letztes Wort (Grundwort): Tasche, Geburt, Lampe. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
   - Nr. 49: Baue das Wort: ein Haus oben in einem Baum. Erstes Wort (Bestimmungswort): Haus, Bär, Baum. Letztes Wort (Grundwort): Haus, Bär, Baum. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Baum, Haus, keins, das
   - Nr. 50: Baue das Wort: ein Stall für Schweine. Erstes Wort (Bestimmungswort): Stall, Hund, Schwein. Letztes Wort (Grundwort): Stall, Hund, Schwein. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Schwein, Stall, -e-, der
   - Nr. 51: Baue das Wort: der Tag, an dem jemand geboren wurde. Erstes Wort (Bestimmungswort): Tag, Apfel, Geburt. Letztes Wort (Grundwort): Tag, Apfel, Geburt. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Geburt, Tag, -s-, der
@@ -167,7 +169,7 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
   - Nr. 64: Baue das Wort: eine Höhle, in der ein Bär wohnt. Erstes Wort (Bestimmungswort): Bär, Essen, Höhle. Letztes Wort (Grundwort): Bär, Essen, Höhle. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Bär, Höhle, -en-, die
   - Nr. 65: Baue das Wort: ein Stall für Schweine. Erstes Wort (Bestimmungswort): Stall, Tür, Schwein. Letztes Wort (Grundwort): Stall, Tür, Schwein. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Schwein, Stall, -e-, der
   - Nr. 66: Baue das Wort: der Schlüssel für die Tür von einem Haus. Erstes Wort (Bestimmungswort): Schlüssel, Haustür, Apfel. Letztes Wort (Grundwort): Schlüssel, Haustür, Apfel. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Haustür, Schlüssel, keins, der
-  - Nr. 67: Baue das Wort: eine Lampe, die in die Tasche passt. Erstes Wort (Bestimmungswort): Liebling, Lampe, Tasche. Letztes Wort (Grundwort): Liebling, Lampe, Tasche. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
+  - Nr. 67: Baue das Wort: ein kleines Licht zum Mitnehmen. Erstes Wort (Bestimmungswort): Liebling, Lampe, Tasche. Letztes Wort (Grundwort): Liebling, Lampe, Tasche. Fugenzeichen: keins, -n-, -s-, -e-, -en-. Artikel: der, die, das → Lösung: Tasche, Lampe, -n-, die
 
 ### Aufgabe drei
 

@@ -1,6 +1,6 @@
 # Zusammensetzungen zerlegen
 
-Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-).
+Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (zum Beispiel -n-, -s-, -e-, -en-, -er-, -es-).
 
 ## Gehört nicht dazu
 

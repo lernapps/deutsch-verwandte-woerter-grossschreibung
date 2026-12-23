@@ -99,33 +99,33 @@ Wie setzen sich diese Wörter zusammen?:
   - F2: Artikel vom Bestimmungswort genommen
 - Link zu Nummer n: `../?zerlegen=n&via=tutor#zerlegen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Zerlege „Blumentopf“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Blumen | topf, der
-  - Nr. 2: Zerlege „Kissenkaktus“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Kissen | kaktus, der
-  - Nr. 3: Zerlege „Kaktuskissen“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Kaktus | kissen, das
-  - Nr. 4: Zerlege „Taschenlampe“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Taschen | lampe, die
-  - Nr. 5: Zerlege „Baumhaus“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Baum | haus, das
-  - Nr. 6: Zerlege „Hundehütte“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Hunde | hütte, die
-  - Nr. 7: Zerlege „Milchzahn“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Milch | zahn, der
-  - Nr. 8: Zerlege „Haustür“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Haus | tür, die
-  - Nr. 9: Zerlege „Geburtstag“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Geburts | tag, der
-  - Nr. 10: Zerlege „Apfelbaum“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Apfel | baum, der
-  - Nr. 11: Zerlege „Bootshaus“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Boots | haus, das
-  - Nr. 12: Zerlege „Bärenhöhle“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Bären | höhle, die
-  - Nr. 13: Zerlege „Haustürschlüssel“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Haustür | schlüssel, der
-  - Nr. 14: Zerlege „Schweinestall“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Schweine | stall, der
-  - Nr. 15: Zerlege „Hausboot“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Haus | boot, das
-  - Nr. 16: Zerlege „Lieblingsessen“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Lieblings | essen, das
-  - Nr. 17: Zerlege „Sonnenblume“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Sonnen | blume, die
-  - Nr. 18: Zerlege „Fußballschuh“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel. Artikel: der, die, das → Lösung: Fußball | schuh, der
+  - Nr. 1: Zerlege „Blumentopf“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Blumen | topf, der
+  - Nr. 2: Zerlege „Kissenkaktus“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Kissen | kaktus, der
+  - Nr. 3: Zerlege „Kaktuskissen“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Kaktus | kissen, das
+  - Nr. 4: Zerlege „Taschenlampe“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Taschen | lampe, die
+  - Nr. 5: Zerlege „Baumhaus“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Baum | haus, das
+  - Nr. 6: Zerlege „Hundehütte“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Hunde | hütte, die
+  - Nr. 7: Zerlege „Milchzahn“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Milch | zahn, der
+  - Nr. 8: Zerlege „Haustür“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Haus | tür, die
+  - Nr. 9: Zerlege „Geburtstag“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Geburts | tag, der
+  - Nr. 10: Zerlege „Apfelbaum“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Apfel | baum, der
+  - Nr. 11: Zerlege „Bootshaus“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Boots | haus, das
+  - Nr. 12: Zerlege „Bärenhöhle“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Bären | höhle, die
+  - Nr. 13: Zerlege „Haustürschlüssel“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Haustür | schlüssel, der
+  - Nr. 14: Zerlege „Schweinestall“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Schweine | stall, der
+  - Nr. 15: Zerlege „Hausboot“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Haus | boot, das
+  - Nr. 16: Zerlege „Lieblingsessen“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Lieblings | essen, das
+  - Nr. 17: Zerlege „Sonnenblume“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Sonnen | blume, die
+  - Nr. 18: Zerlege „Fußballschuh“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel. Artikel: der, die, das → Lösung: Fußball | schuh, der
 
 ### Aufgabe grundwort
 
-- Aufgabe: Was ist „die Spielzeugkiste“?
+- Aufgabe: Worin liegt der Unterschied zwischen „Glasfenster“ und „Fensterglas“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ ein Spielzeug – Das Spielzeug ist das Bestimmungswort. Es sagt, wofür die Kiste da ist.
-  - ✗ ein Spiel – „Spiel“ steht ganz vorn im Wort und ist nicht das Grundwort.
-  - ✓ eine Kiste – „Kiste“ ist das Grundwort.
-- Lösung: eine Kiste
-- Erklärung: Das Grundwort sagt, was das Ding ist: eine Kiste für Spielzeug.
+  - ✗ Es gibt keinen Unterschied. – Die Reihenfolge ändert, was das Ding ist.
+  - ✓ Ein Glasfenster ist ein Fenster, Fensterglas ist Glas. – Das Grundwort hinten sagt, was es ist.
+  - ✗ Ein Glasfenster ist Glas, Fensterglas ist ein Fenster. – Umgekehrt: Das letzte Wort ist das Grundwort.
+- Lösung: Ein Glasfenster ist ein Fenster, Fensterglas ist Glas.
+- Erklärung: Das Grundwort steht hinten.
 - Link: [../?via=tutor#grundwort](../?via=tutor#grundwort)

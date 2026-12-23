@@ -102,8 +102,8 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 - Link zu Nummer n: `../?fehlertext=n&via=tutor#fehlertext`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Ich weis, dass der Zwerk eine Gurke trägt. Er ist ser klein. → Lösung: weis → weiß (s-Laut); Zwerk → Zwerg (Wortende); ser → sehr (langer Vokal)
-  - Nr. 2: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Im Winter trage ich eine Müze. Sie ist waarm und gelp. → Lösung: Müze → Mütze (kurzer Vokal); waarm → warm (langer Vokal); gelp → gelb (Wortende)
-  - Nr. 3: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Beim lachen fällt mir die Brile von der Nase. Ich finde sie im Graß. → Lösung: lachen → Lachen (Groß oder klein); Brile → Brille (kurzer Vokal); Graß → Gras (s-Laut)
+  - Nr. 2: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Im Winter trage ich eine Müze, wenn der Frost komt. Sie ist gelp. → Lösung: Müze → Mütze (kurzer Vokal); komt → kommt (kurzer Vokal); gelp → gelb (Wortende)
+  - Nr. 3: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Beim lachen fällt mir die Brile von der Nase. Sie landet auf meinem Fus. → Lösung: lachen → Lachen (Groß oder klein); Brile → Brille (kurzer Vokal); Fus → Fuß (s-Laut)
   - Nr. 4: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Mein bruder liest dass Buch im Bett. Es hat fiele Seiten. → Lösung: bruder → Bruder (Groß oder klein); dass → das (das oder dass); fiele → viele (Merkwort)
   - Nr. 5: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Der Hunt bellt so laut, das alle Nachbarn aufwachen. Er will wurst haben. → Lösung: Hunt → Hund (Wortende); das → dass (das oder dass); wurst → Wurst (Groß oder klein)
   - Nr. 6: In diesem Text stecken Fehler. Tipp jedes falsche Wort an, schreib es richtig und ordne den Fehler ein. Die Sone scheint, und wir fahren an den Se. Am Ufer liegt ein stein. → Lösung: Sone → Sonne (kurzer Vokal); Se → See (langer Vokal); stein → Stein (Groß oder klein)
@@ -112,10 +112,14 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 
 ### Aufgabe zuordnen
 
-- Aufgabe: Ordne jedem Fehler die Probe zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „der Hunt“ – Verlängern; „das Lachen“ klein geschrieben – Artikelprobe; „Beume“ – Ableiten; „Ich glaube, das“ – Ersatzprobe
-- Erklärung: Zu jeder Fehlerart gehört eine Probe.
+- Aufgabe: Mia ist bei „Wälder“ unsicher und setzt „der“ davor. Warum hilft ihr das nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Artikelprobe zeigt nur, ob es ein Nomen ist, nicht ob ä oder e. – Für ä oder e braucht sie das Ableiten: der Wald.
+  - ✗ Sie hätte „dieses“ einsetzen müssen. – „dieses“ gehört zur Ersatzprobe für das oder dass.
+  - ✗ Vor „Wälder“ passt kein Artikel. – „die Wälder“ geht. Die Probe prüft nur etwas anderes.
+- Lösung: Die Artikelprobe zeigt nur, ob es ein Nomen ist, nicht ob ä oder e.
+- Erklärung: Jede Probe beantwortet nur eine Frage.
 - Link: [../?via=tutor#zuordnen](../?via=tutor#zuordnen)
 
 ### Aufgabe merk
@@ -123,10 +127,10 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 - Aufgabe: Welchen Fehler kannst du mit keiner Probe lösen und musst du dir merken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Vater“ mit F – Es gibt keine Regel für das V. Nachschlagen und merken.
+  - ✓ „Fater“ statt „Vater“ – Es gibt keine Regel für das V. Nachschlagen und merken.
   - ✗ „Kint“ – Verlängern hilft: die Kinder.
   - ✗ „Beum“ – Ableiten hilft: Baum.
-- Lösung: „Vater“ mit F
+- Lösung: „Fater“ statt „Vater“
 - Erklärung: Merkwörter sammelt man und übt sie.
 - Link: [../?via=tutor#merk](../?via=tutor#merk)
 
