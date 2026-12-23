@@ -1,0 +1,32 @@
+# Texte und Meldungen der Komponenten (Nachtrag 3: Texte für Kinder kommen über Props). Platzhalter in {…} füllt
+# die Komponente.
+- { id: art.nomen, text: Nomen }
+- { id: art.adjektiv, text: Adjektiv }
+- { id: art.verb, text: Verb }
+# Wortnetz (K-14)
+- {
+    id: netz.auftrag.verbinden,
+    text: "Welche Wörter gehören zur Wortfamilie von „{kern}“? Wähl ein Wort, dann die Verbindung.",
+  }
+- { id: netz.auftrag.bauen.nomen, text: "Baue ein Nomen mit dem Stamm „{stamm}“." }
+- { id: netz.auftrag.bauen.adjektiv, text: "Baue ein Adjektiv mit dem Stamm „{stamm}“." }
+- { id: netz.auftrag.bauen.verb, text: "Baue ein Verb mit dem Stamm „{stamm}“." }
+- { id: netz.name, text: "Wörter um „{kern}“" }
+- { id: netz.erst, text: Wähl zuerst ein Wort. }
+- { id: netz.zu, text: "Verbindung zu „{wort}“" }
+- { id: netz.fehlt, text: Gib jedem Wort eine Verbindung. }
+- { id: netz.mehrere, text: "{anzahl} Wörter stimmen noch nicht. Zum Beispiel:" }
+- { id: netz.kandidaten, text: Wörter }
+- { id: netz.bauen.vor, text: Vorsilbe }
+- { id: netz.bauen.nach, text: Nachsilbe oder Ende }
+- { id: netz.bauen.ohne, text: keine }
+- { id: netz.bauen.wort, text: "Dein Wort:" }
+- { id: netz.bauen.fehlt, text: "Wähl eine Vorsilbe und eine Nachsilbe (oder „keine“)." }
+- {
+    id: netz.bauen.unecht,
+    text: "„{wort}“ steht in keinem Wörterbuch. Sprich es laut: Hast du das schon einmal gehört? Probier eine andere Vorsilbe oder Nachsilbe.",
+  }
+- {
+    id: netz.bauen.wortart,
+    text: "„{wort}“ gibt es, aber es ist ein {art}. Welche Nachsilbe bildet die verlangte Wortart?",
+  }

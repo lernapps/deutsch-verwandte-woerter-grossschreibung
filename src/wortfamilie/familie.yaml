@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Wortfamilie
+description: "Wörter mit demselben Stamm finden und von Wörtern unterscheiden, die nur ähnlich klingen."
+competencies: [wortfamilie]
+blocks:
+  - type: section
+    id: einstieg
+    title: Gleich geschrieben, weil verwandt
+    blocks:
+      - type: text
+        text: "Nach dieser Seite kannst du Wörter zu einer **Wortfamilie** ordnen. Dann weißt du auch, wie du sie schreibst. Probier zuerst: Welches Wort gehört zu **fahren**?"
+      - type: single-choice
+        id: erster-versuch
+        text: "Welches Wort ist mit „fahren“ verwandt?"
+        options:
+          - text: Farbe
+            correct: false
+            info: "„Farbe“ fängt ähnlich an. Aber eine Farbe hat mit dem Fahren nichts zu tun."
+          - text: Fähre
+            correct: true
+            info: "Richtig. Eine Fähre fährt über das Wasser. Sie hat den Stamm „fähr“, aus „fahr“."
+          - text: Fahne
+            correct: false
+            info: "„Fahne“ klingt ähnlich, gehört aber nicht zu „fahren“."
+        explanation: "Verwandte Wörter haben denselben Stamm und eine verwandte Bedeutung. Der Klang allein reicht nicht."
+  - type: section
+    id: regel
+    title: Stamm und Familie
+    blocks:
+      - type: definition
+        term: Wortstamm
+        explanation: "Der Teil, der in verwandten Wörtern gleich ist: **fahr** in **fahr**en, **Fahr**t, er**fahr**en."
+      - type: definition
+        term: Wortfamilie
+        explanation: "Alle Wörter mit demselben Wortstamm: fahren, die Fahrt, die Fähre, das Gefährt."
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Der Stamm kann sich leicht ändern: **a** wird zu **ä** (fahren, Fähre). Trotzdem ist es dieselbe Familie. Und: Verwandte Wörter schreibt man im Stamm gleich."
+      - type: example
+        title: So prüfst du ein Wort
+        blocks:
+          - type: text
+            text: "**Gehört es dazu?** „Fahrer“: Ein Fahrer fährt. Stamm „fahr“, Bedeutung passt. Ja.\n\n**Gegenbeispiel:** „Farbe“: Die ersten drei Buchstaben passen, aber der Stamm heißt „farb“ und bedeutet etwas anderes. Nein.\n\n**Typischer Fehler:** Nur auf den Anfang oder den Klang schauen. Frag immer auch: Hat es mit der Bedeutung zu tun?"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [wortfamilie, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortfamilien }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["wortfamilie", "wortfamilie", "keine", "keine", "wortfamilie", "wortfamilie"]
+              seed: 1
+          rejected:
+            - answer: ["wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie", "wortfamilie"]

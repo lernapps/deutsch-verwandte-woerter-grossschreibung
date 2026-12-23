@@ -1,0 +1,10 @@
+# K-14: die Arten der Verbindung im Wortnetz. Andere Nutzer ergänzen Datensätze (synonym, gegenwort, wortfeld …).
+# probe: die Meldung, wenn ein Kind diese Verbindung wählt und sie nicht stimmt. Sie verrät die Lösung nicht.
+- id: wortfamilie
+  name: Wortfamilie
+  muster: durchgezogen
+  probe: "„{wort}“ klingt vielleicht ähnlich. Such den Stamm von „{wort}“ und vergleich ihn mit „{stamm}“."
+- id: keine
+  name: keine
+  muster: durchgestrichen
+  probe: "Schau „{wort}“ noch einmal an. Auch mit anderem Selbstlaut (a und ä) kann der Stamm „{stamm}“ drinstecken."
