@@ -46,9 +46,12 @@ Probe, Leitwort. Ein Ding heißt auf allen Seiten gleich.
 - Feste `single-choice`: Pflichtübung jeder Seite, immer 3 Optionen aus demselben Wort, Satz oder Text, richtige
   Stelle wechselt (`src/components/Loesungen.test.ts`). Jede `info` sagt, warum.
 - Eigene Bausteine (`src/components/`), jede Aufgabe aus Daten in `src/data/`, Texte für Kinder aus
-  `meldungen.yaml`: `Wortnetz` (verbinden, bauen; `wortfamilien.yaml`), `Wortbau` (Zusammensetzungen),
-  `WortProbe` (Verlängern, Ableiten, das/dass), `Grossschreibung`, `Satzbaukasten`, `Woerterbuchseite`,
-  `Fehlerkartei`.
+  `meldungen.yaml` (`Wahl.vue` ist die gemeinsame Radiogruppe): `Wortnetz` (K-14; verbinden, bauen;
+  `wortfamilien.yaml`), `Wortbau` (stamm, zerlegen, zusammensetzen, vorsilbe, nachsilbe; `zusammensetzungen.yaml`,
+  `vorsilben.yaml`, `ableitungen.yaml`), `WortProbe` (K-03; verlaengern, ableiten, ersetzen-das; `proben.yaml`),
+  `Lueckensatz` (`luecken.yaml`, `dassaetze.yaml`), `Grossschreibung` (`gross.yaml`), `Woerterbuchseite`
+  (ordnen, grundform, seite, hilfe; `woerterbuch.yaml`), `Fehlertext` (`fehlertexte.yaml`), `Fehlerkartei`
+  (speichert nur auf dem Gerät).
 - Ein Generator lehnt nie eine richtige Lösung ab; ein Test prüft viele Seeds. Nichts Gesuchtes ist vormarkiert.
 
 ## Figures
@@ -72,4 +75,6 @@ Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalis
 
 - Wortnetz: etwa halb richtige, halb fremde Wörter (vorher 5 von 6 richtig, zu leicht).
 - Fremde müssen glaubhaft klingen und am DWDS geprüft sein („schlaff“ ist mit „schlafen“ verwandt).
+- Markierungen in Datenzeilen („Wort|f“) gelten auch mit Satzzeichen dahinter.
+- Markierungen in Datenzeilen („Wort|f“) gelten auch mit Satzzeichen dahinter.
 - Keine leeren Zeichenketten in Datendateien: „-“ steht für keine.

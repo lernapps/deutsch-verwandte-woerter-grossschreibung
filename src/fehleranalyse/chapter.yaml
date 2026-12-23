@@ -1,0 +1,3 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fehler finden und ordnen
+pages: [fehler-finden, kartei]

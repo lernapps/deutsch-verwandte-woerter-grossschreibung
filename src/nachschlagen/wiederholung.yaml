@@ -5,7 +5,7 @@ recapTitles: { deutsch/verb-konjugieren: Verben beugen }
 scope: "Wiederholung: Verben ändern ihre Form (ich gehe, du gehst, er geht). Die Grundform endet meistens auf -en (gehen)."
 blocks:
   - type: text
-    text: "Kannst du das schon? Ich kann Verben in verschiedene Formen setzen und die Grundform nennen."
+    text: "Kannst du das schon? Ich kann Verben konjugieren und Grundform (Infinitiv) und Personalform unterscheiden."
   - type: table
     caption: Die Grundform steht im Wörterbuch.
     header: [Form, Grundform]

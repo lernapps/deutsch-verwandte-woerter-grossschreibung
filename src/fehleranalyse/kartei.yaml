@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine Fehlerkartei
+description: "Eigene Fehlerwörter nach Fächern sammeln und gezielt üben."
+competencies: [rechtschreibfehler-analysieren]
+scope: "Die Fehlerkartei sammelt Wörter des Kindes in Fächern nach Fehlerart. Sie bleibt nur auf dem Gerät und bewertet nichts."
+blocks:
+  - type: section
+    id: einstieg
+    title: Warum sammeln?
+    blocks:
+      - type: single-choice
+        id: warum
+        text: "Du hast „Hunt“ geschrieben. Was hilft dir für das nächste Mal am meisten?"
+        options:
+          - text: "Das Wort zehnmal hintereinander abschreiben."
+            correct: false
+            info: "Abschreiben ohne Nachdenken trainiert die Probe nicht."
+          - text: "Die Fehlerart erkennen und die Probe üben."
+            correct: true
+            info: "So kannst du auch andere Wörter mit derselben Art prüfen."
+          - text: "Den Fehler vergessen."
+            correct: false
+            info: "Dann kommt er wieder."
+        explanation: "Die Kartei ordnet nach der Art des Fehlers."
+  - type: section
+    id: kartei
+    title: Deine Fächer
+    blocks:
+      - type: text
+        text: "Leg deine eigenen Fehlerwörter in die Fächer. Sie bleiben nur auf diesem Gerät. Schreib keine Namen oder persönlichen Sachen auf."
+      - type: vue-component
+        id: karteikasten
+        component: Fehlerkartei
+        props:
+          texte: { data: meldungen }
+        nojs: "Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier machen: ein Fach je Fehlerart (Groß oder klein, das oder dass, Wortende, ä oder e, langer Vokal, kurzer Vokal, s-Laut, Merkwort)."
