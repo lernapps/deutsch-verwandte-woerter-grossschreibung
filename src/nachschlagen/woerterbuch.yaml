@@ -56,7 +56,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["Saft", "Säge", "Salz", "Sand", "Schaf", "See", "Seife", "Sofa", "Sohn"]
+            - answer: ["Saft", "Sand", "Seife", "Sofa"]
               seed: 1
           rejected:
             - answer: []
