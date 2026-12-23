@@ -33,7 +33,9 @@ blocks:
           - ["-heit, -keit, -ung", "Nomen", "Freiheit, Heiterkeit, Meinung"]
           - ["-schaft, -nis", "Nomen", "Freundschaft, Zeugnis"]
           - ["-lich, -ig, -isch", "Adjektiv", "freundlich, sonnig, kindisch"]
-          - ["-bar, -los", "Adjektiv", "essbar, sorglos"]
+          - ["-bar, -los, -reich", "Adjektiv", "essbar, sorglos, zahlreich"]
+          - ["-chen", "Nomen", "Händchen"]
+          - ["-igen, -ieren, -eln", "Verb", "reinigen, halbieren, lächeln"]
       - type: note
         title: Merke
         blocks:
@@ -57,7 +59,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["nomen", "Mannschaft"]
+            - answer: ["adjektiv", "essbar"]
               seed: 1
           rejected:
             - answer: ["", ""]

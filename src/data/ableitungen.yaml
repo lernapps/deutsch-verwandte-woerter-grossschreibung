@@ -19,3 +19,9 @@
 - { id: trinkbar, wort: "trinkbar", art: adjektiv, stamm: "trink", nach: "bar" }
 - { id: erfolglos, wort: "erfolglos", art: adjektiv, stamm: "erfolg", nach: "los" }
 - { id: stuermisch, wort: "stürmisch", art: adjektiv, stamm: "stürm", nach: "isch" }
+- { id: reinigen, wort: "reinigen", art: verb, stamm: "rein", nach: "igen" }
+- { id: aengstigen, wort: "ängstigen", art: verb, stamm: "ängst", nach: "igen" }
+- { id: buchstabieren, wort: "buchstabieren", art: verb, stamm: "buchstab", nach: "ieren" }
+- { id: halbieren, wort: "halbieren", art: verb, stamm: "halb", nach: "ieren" }
+- { id: laecheln, wort: "lächeln", art: verb, stamm: "läch", nach: "eln" }
+- { id: kraeuseln, wort: "kräuseln", art: verb, stamm: "kräus", nach: "eln" }

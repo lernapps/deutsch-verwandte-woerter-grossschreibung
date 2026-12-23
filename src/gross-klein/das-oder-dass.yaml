@@ -2,7 +2,7 @@
 title: das oder dass?
 description: "Mit der Ersatzprobe das und dass unterscheiden."
 competencies: [das-und-dass]
-scope: "„das“ ist Artikel oder Pronomen: Man kann „dieses“, „jenes“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“."
+scope: "„das“ ist Artikel oder Pronomen: Man kann „dieses“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“."
 blocks:
   - type: section
     id: einstieg
@@ -30,13 +30,13 @@ blocks:
         caption: Welches Wort passt an die Stelle?
         header: [Passt ein Ersatz?, Schreibung]
         rows:
-          - ["dieses, jenes oder welches passt", "das"]
+          - ["dieses oder welches passt", "das"]
           - ["keines passt", "dass"]
       - type: note
         title: Merke
         blocks:
           - type: text
-            text: "Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer."
+            text: "Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. „das“ ist Artikel oder Pronomen, „dass“ ist eine Konjunktion. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:

@@ -6,7 +6,7 @@
 # Wortnetz (K-14)
 - {
     id: netz.auftrag.verbinden,
-    text: "Welche Wörter gehören zur Familie von „{kern}“? Der Stamm ist blau unterstrichen. Tipp ein Wort an und wähl unten, ob es dazugehört.",
+    text: "Welche Wörter gehören zur Familie von „{kern}“? Im Wort in der Mitte ist der Stamm unterstrichen. Tipp ein Wort an und wähl unten, ob es dazugehört.",
   }
 - {
     id: netz.auftrag.bauen.nomen,
@@ -115,7 +115,7 @@
 - { id: bau.nach.bar, text: "Die Nachsilbe -bar macht aus einem Wort ein Adjektiv." }
 - { id: bau.nach.los, text: "Die Nachsilbe -los macht aus einem Wort ein Adjektiv." }
 - { id: bau.nach.gross, text: "Die Wortart stimmt. Ein Nomen schreibst du groß." }
-- { id: bau.nach.klein, text: "Die Wortart stimmt. Ein Adjektiv schreibst du klein." }
+- { id: bau.nach.klein, text: "Die Wortart stimmt. Adjektive und Verben schreibst du klein." }
 - { id: bau.fehlt.nachsilbe, text: "Wähl die Wortart und die Schreibung." }
 # Proben (K-03)
 - { id: probe.titel, text: "Die Probe" }
@@ -265,11 +265,11 @@
 - { id: ft.wort.umlaut, text: "„{wort}“: Gibt es ein verwandtes Wort mit a oder au?" }
 - { id: ft.wort.lang, text: "„{wort}“: Sprich langsam. Ist der Vokal lang? Schlag im Zweifel nach." }
 - { id: ft.wort.kurz, text: "„{wort}“: Sprich langsam. Ist der Vokal kurz? Dann folgt oft ein doppelter Buchstabe." }
-- { id: ft.wort.s, text: "„{wort}“: Ist der s-Laut stimmhaft oder stimmlos? Ist der Vokal davor lang oder kurz?" }
+- { id: ft.wort.s, text: "„{wort}“: Verlängere das Wort. Summt das s? Ist der Vokal davor lang oder kurz?" }
 - { id: ft.wort.merk, text: "„{wort}“: Schlag das Wort nach." }
 - { id: ft.art, text: "„{wort}“ ist richtig berichtigt. Prüfe noch die Fehlerart: Was genau war falsch?" }
 - { id: ft.probe, text: "„{wort}“: Die Fehlerart stimmt. Welche Probe passt dazu?" }
-- { id: ft.weitere, text: "Gut. Es fehlen noch {anzahl} Fehler." }
+- { id: ft.weitere, text: "Was du notiert hast, stimmt. Es fehlen noch {anzahl} Fehler." }
 - { id: kartei.wort, text: "Ein Wort, das du einmal falsch geschrieben hast (richtig geschrieben)" }
 - { id: kartei.legen, text: "In die Kartei legen" }
 - { id: kartei.fehlt, text: "Schreib ein Wort und wähl ein Fach." }
@@ -284,7 +284,10 @@
 - { id: kartei.seite.dass, text: "../../gross-klein/das-oder-dass/" }
 - { id: kartei.seite.ende, text: "../../verlaengern-ableiten/verlaengern/" }
 - { id: kartei.seite.umlaut, text: "../../verlaengern-ableiten/ableiten/" }
-- { id: kartei.seite.lang, text: "../../nachschlagen/woerterbuch/" }
-- { id: kartei.seite.kurz, text: "../../nachschlagen/woerterbuch/" }
-- { id: kartei.seite.s, text: "../../nachschlagen/woerterbuch/" }
-- { id: kartei.seite.merk, text: "../../nachschlagen/woerterbuch/" }
+- { id: kartei.seite.lang, text: "../fehler-finden/" }
+- { id: kartei.seite.kurz, text: "../fehler-finden/" }
+- { id: kartei.seite.s, text: "../fehler-finden/" }
+- { id: kartei.seite.merk, text: "../fehler-finden/" }
+- { id: bau.nach.igen, text: "Die Endung -igen macht aus einem Wort ein Verb." }
+- { id: bau.nach.ieren, text: "Die Endung -ieren macht aus einem Wort ein Verb." }
+- { id: bau.nach.eln, text: "Die Endung -eln macht aus einem Wort ein Verb." }

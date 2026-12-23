@@ -37,12 +37,12 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u."
+            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule)."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
           - type: text
-            text: "**Beispiel:** Stadt, Stall, Stein: Sta vor Ste.\n\n**Gegenbeispiel:** Ein kürzeres Wort steht nicht automatisch vorn: „Zug“ kommt nach „Zelt“.\n\n**Typischer Fehler:** nur auf den ersten Buchstaben achten."
+            text: "**Beispiel:** Stadt, Stall, Stein: Sta vor Ste.\n\n**Gegenbeispiel:** Ein langes Wort steht nicht automatisch hinten: „Zahnbürste“ steht vor „Zug“.\n\n**Typischer Fehler:** nur auf den ersten Buchstaben achten."
   - type: section
     id: uebung
     title: Übung

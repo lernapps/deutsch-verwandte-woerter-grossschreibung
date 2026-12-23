@@ -193,14 +193,16 @@ const verbinden: Modus = {
   },
 };
 
+// Groß- und Kleinschreibung zählt beim Stamm nicht: „Freund“ und „freundlich“ haben denselben
+const gleicherStamm = (a: Knoten, b: Knoten) => a.stamm?.toLowerCase() === b.stamm?.toLowerCase();
 const leerTeil = (x: string) => (x === ohne ? "" : x);
 const bauenTreffer = (netz: Netz, wortart: string) =>
   netz.nachbarn.filter(
     (n) =>
       n.art === wortart &&
-      n.stamm === netz.kern.stamm &&
+      gleicherStamm(n, netz.kern) &&
       !!(n.vor || n.nach) &&
-      netz.bauteile?.vor.map(leerTeil).includes(n.vor ?? "") &&
+      netz.bauteile?.vor.map(leerTeil).includes((n.vor ?? "").toLowerCase()) &&
       netz.bauteile.nach.map(leerTeil).includes(n.nach ?? ""),
   );
 
@@ -250,7 +252,7 @@ const bauen: Modus = {
     const nach = n === ohne ? "" : n;
     const netz = p.netze.find((x) => x.id === task.netz);
     const echt = netz?.nachbarn.find(
-      (x) => x.stamm === task.kern.stamm && (x.vor ?? "") === vor && (x.nach ?? "") === nach,
+      (x) => gleicherStamm(x, task.kern) && (x.vor ?? "").toLowerCase() === vor && (x.nach ?? "") === nach,
     );
     const wort = gesteckt(vor, task.kern.stamm ?? "", nach, echt?.art ?? "");
     if (echt) return text(p.texte, "netz.bauen.wortart", { wort: echt.wort, art: text(p.texte, `art.${echt.art}`) });

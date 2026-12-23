@@ -10,7 +10,7 @@ blocks:
     blocks:
       - type: single-choice
         id: art-erst
-        text: "„Der Wal_“ wurde als „Walt“ geschrieben. Welche Probe hätte geholfen?"
+        text: "Jemand hat „Walt“ statt „Wald“ geschrieben. Welche Probe hätte geholfen?"
         options:
           - text: "Die Artikelprobe"
             correct: false
@@ -34,8 +34,11 @@ blocks:
           - ["das oder dass", "Ersatzprobe"]
           - ["Wortende", "Verlängern"]
           - ["ä oder e", "Ableiten"]
-          - ["Vokal, s-Laut", "deutlich sprechen"]
+          - ["langer oder kurzer Vokal", "deutlich sprechen"]
+          - ["s-Laut", "sprechen, verlängern"]
           - ["Merkwort", "nachschlagen"]
+      - type: text
+        text: "**Langer Vokal:** klingt gedehnt, oft mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser)."
       - type: note
         title: Merke
         blocks:

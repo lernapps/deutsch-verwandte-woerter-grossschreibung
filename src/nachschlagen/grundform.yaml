@@ -30,14 +30,14 @@ blocks:
         caption: Welche Frage führt zur Grundform?
         header: [Wortart, So geht es]
         rows:
-          - ["Verb", "„wir …“: wir gehen"]
+          - ["Verb", "„wir …“ in der Gegenwart: heute gehen wir"]
           - ["Nomen", "Einzahl: ein Haus"]
           - ["Adjektiv", "ohne Vergleich: größer → groß, besser → gut"]
       - type: note
         title: Merke
         blocks:
           - type: text
-            text: "Verben: **wir** davorsetzen. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß)."
+            text: "Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß)."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:

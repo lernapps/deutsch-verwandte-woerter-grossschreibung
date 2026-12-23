@@ -26,6 +26,9 @@ blocks:
     id: regel
     title: Ein Eintrag
     blocks:
+      - type: definition
+        term: Leitwörter
+        explanation: "Die Wörter ganz oben auf der Seite: das erste und das letzte Wort, das auf ihr steht."
       - type: table
         caption: Was verrät dir ein Eintrag?
         header: [Teil des Eintrags, Bedeutung]

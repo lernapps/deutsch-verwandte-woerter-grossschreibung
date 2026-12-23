@@ -33,11 +33,14 @@ blocks:
           - ["schreiben", "Wörter aufs Papier bringen"]
           - ["abschreiben", "etwas, das schon dasteht, übertragen"]
           - ["aufschreiben", "auf einen Zettel schreiben"]
+      - type: definition
+        term: Ableitung
+        explanation: "Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er."
       - type: note
         title: Merke
         blocks:
           - type: text
-            text: "Die Vorsilbe ändert die Bedeutung. Am Stamm und seiner Schreibung ändert sich nichts: **schreib** bleibt **schreib**."
+            text: "Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**."
       - type: example
         title: Achtung
         blocks:

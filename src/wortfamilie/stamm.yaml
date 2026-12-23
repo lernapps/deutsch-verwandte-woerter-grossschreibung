@@ -32,6 +32,8 @@ blocks:
       - type: definition
         term: Nachsilbe
         explanation: "Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten."
+      - type: text
+        text: "Alle Wörter mit demselben Stamm bilden eine **Wortfamilie**, zum Beispiel spielen, Spieler, verspielt."
       - type: table
         caption: Welche Teile stecken in diesen Wörtern?
         header: [Wort, Vorsilbe, Stamm und Rest]
@@ -48,7 +50,7 @@ blocks:
         title: So gehst du vor
         blocks:
           - type: text
-            text: "**Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.\n\n**Gegenbeispiel:** „Gans“ fängt nicht mit der Vorsilbe „ga“ an. Ein paar Buchstaben allein machen noch keine Vorsilbe.\n\n**Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen."
+            text: "**Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.\n\n**Gegenbeispiel:** „Geld“ fängt mit „Ge“ an, aber der Rest „ld“ ist kein Stamm. Also ist „Ge“ hier keine Vorsilbe.\n\n**Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen."
   - type: section
     id: uebung
     title: Übung

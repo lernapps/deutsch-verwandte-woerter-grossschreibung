@@ -2,7 +2,7 @@
 title: Verlängern
 description: "Am Wortende die richtige Schreibung finden, indem du das Wort länger machst."
 competencies: [verlaengern-und-ableiten]
-scope: "Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe)."
+scope: "Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k), auch vor einem t (liegt, liegen). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe)."
 blocks:
   - type: section
     id: einstieg
@@ -37,7 +37,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst."
+            text: "Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
@@ -72,15 +72,15 @@ blocks:
         explanation: "Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark."
       - type: single-choice
         id: wald
-        text: "Tim schreibt „Er sinkt“ mit g, weil man am Ende so etwas wie g hört. Welches längere Wort beweist, was richtig ist?"
+        text: "Lea ist bei „sie schreibt“ unsicher: b oder p? Welches Wort beweist es?"
         options:
-          - text: "wir singen"
+          - text: "die Schrift"
             correct: false
-            info: "„singen“ ist ein anderes Wort: Es verlängert „sinken“ nicht."
-          - text: "der Sinn"
+            info: "In „Schrift“ steht ein f. Du hörst weder b noch p."
+          - text: "er schrie"
             correct: false
-            info: "„der Sinn“ hat einen anderen Stamm."
-          - text: "wir sinken"
+            info: "„schrie“ gehört zu „schreien“, einem anderen Verb."
+          - text: "wir schreiben"
             correct: true
-            info: "Du hörst deutlich nk, also „sinkt“."
+            info: "Du hörst deutlich ein b."
         explanation: "Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet."

@@ -37,7 +37,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst."
+            text: "Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst (die Artikelprobe, die du gleich genauer übst). Wörter mit -heit, -keit oder -ung sind auch Nomen."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:

@@ -67,3 +67,16 @@ test("bauen: jedes echte Wort aus den Angeboten zählt, anderes nicht", () => {
     fertig(describe(task, bauen, "de").solution);
   }
 });
+
+test("bauen: jedes Wort aus den angebotenen Bausteinen zählt", () => {
+  for (let seed = 1; seed <= 30; seed++) {
+    const t = generate(seed, bauen);
+    const netz = netze.find((n) => n.id === t.netz)!;
+    for (const n of netz.nachbarn) {
+      const vor = (n.vor ?? "").toLowerCase();
+      const hinten = n.nach ?? "";
+      if (n.art !== t.wortart || (!vor && !hinten) || !t.vor.includes(vor) || !t.nach.includes(hinten)) continue;
+      expect(check(t, [vor || "-", hinten || "-"]), n.wort).toBe(true);
+    }
+  }
+});
