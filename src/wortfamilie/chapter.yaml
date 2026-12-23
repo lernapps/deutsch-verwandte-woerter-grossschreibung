@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortfamilie und Ableitung
-pages: [familie]
+pages: [bausteine, familie]

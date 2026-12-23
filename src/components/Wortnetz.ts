@@ -28,6 +28,8 @@ export interface Knoten {
 export interface Nachbar extends Knoten {
   /** Die ids der Verbindungen zum Kernwort; leer: keine. */
   verbindungen: string[];
+  /** Was das Wort bedeutet; erklärt in der Lösung, warum es nicht dazugehört. */
+  hinweis?: string;
 }
 export interface Netz {
   id: string;
@@ -177,7 +179,16 @@ const verbinden: Modus = {
     const art = (id: string) => task.wahl.find((a) => a.id === id)?.name ?? id;
     return {
       task: `${task.auftrag} ${text(p.texte, "netz.kandidaten")}: ${liste}.`,
-      solution: task.kandidaten.map((k) => `${k.wort}: ${passend(k, task.wahl).map(art).join(", ")}`).join("; "),
+      solution: task.kandidaten
+        .map((k) => {
+          const grund = k.stamm
+            ? teile(k)
+                .map((x) => x.text)
+                .join("-")
+            : (k.hinweis ?? "");
+          return `${k.wort}: ${passend(k, task.wahl).map(art).join(", ")}${grund ? ` (${grund})` : ""}`;
+        })
+        .join("; "),
     };
   },
 };
@@ -188,6 +199,7 @@ const bauenTreffer = (netz: Netz, wortart: string) =>
     (n) =>
       n.art === wortart &&
       n.stamm === netz.kern.stamm &&
+      !!(n.vor || n.nach) &&
       netz.bauteile?.vor.map(leerTeil).includes(n.vor ?? "") &&
       netz.bauteile.nach.map(leerTeil).includes(n.nach ?? ""),
   );
@@ -233,6 +245,7 @@ const bauen: Modus = {
     const [v, n] = answer;
     if (!v || !n) return text(p.texte, "netz.bauen.fehlt");
     if (bauen.check(task, answer)) return undefined;
+    if (v === ohne && n === ohne) return text(p.texte, "netz.bauen.nackt");
     const vor = v === ohne ? "" : v;
     const nach = n === ohne ? "" : n;
     const netz = p.netze.find((x) => x.id === task.netz);

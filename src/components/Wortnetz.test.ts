@@ -24,7 +24,7 @@ test("jedes Wort: vor + stamm + nach ergibt das Wort", () => {
           .map((t) => t.text)
           .join(""),
       ).toBe(k.wort);
-      expect(`${k.vor ?? ""}${k.stamm ?? ""}${k.nach ?? ""}`.toLowerCase()).toBe(k.wort.toLowerCase());
+      if (k.stamm) expect(`${k.vor ?? ""}${k.stamm}${k.nach ?? ""}`.toLowerCase()).toBe(k.wort.toLowerCase());
     }
 });
 

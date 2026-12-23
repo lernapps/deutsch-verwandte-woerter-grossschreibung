@@ -3,8 +3,8 @@
 - id: wortfamilie
   name: Wortfamilie
   muster: durchgezogen
-  probe: "„{wort}“ klingt vielleicht ähnlich. Such den Stamm von „{wort}“ und vergleich ihn mit „{stamm}“."
+  probe: "„{wort}“: Gleiche Buchstaben reichen nicht. Was bedeutet das Wort? Hat es etwas mit „{kern}“ zu tun?"
 - id: keine
-  name: keine
+  name: nicht verwandt
   muster: durchgestrichen
-  probe: "Schau „{wort}“ noch einmal an. Auch mit anderem Selbstlaut (a und ä) kann der Stamm „{stamm}“ drinstecken."
+  probe: "„{wort}“: Such den Stamm „{stamm}“, auch mit ä statt a, und überleg, ob die Bedeutung passt."

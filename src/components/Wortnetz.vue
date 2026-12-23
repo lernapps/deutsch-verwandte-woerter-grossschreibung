@@ -33,6 +33,7 @@ const props = defineProps<{
       stamm?: string;
       nach?: string;
       verbindungen: string[];
+      hinweis?: string;
     }[];
     bauteile?: { vor: string[]; nach: string[] };
   }[];
@@ -75,6 +76,11 @@ watch(
 const id = useId();
 const t = (key: string) => props.texte.find((x) => x.id === key)?.text ?? key;
 const art = (v: string | undefined) => task.value.wahl.find((a) => a.id === v);
+// nach „Prüfen“ markiert nur die richtig erkannten Verwandten den Stamm: Falsche bleiben offen
+const richtig = (i: number) => {
+  const k = task.value.kandidaten[i];
+  return !!k?.stamm && !!wahl.value[i] && k.verbindungen.includes(wahl.value[i] ?? "");
+};
 const wort = computed(() =>
   vor.value || nach.value
     ? gesteckt(
@@ -105,7 +111,7 @@ function baue(): void {
     <template v-if="task.modus === 'verbinden'">
       <ul class="netz" :aria-label="t('netz.name').replace('{kern}', task.kern.wort)">
         <li class="netz-kern">
-          <span v-if="task.kern.artikel">{{ task.kern.artikel }} </span
+          <span v-if="task.kern.artikel" class="artikel">{{ task.kern.artikel }}</span
           ><span v-for="(s, i) in teile(task.kern)" :key="i" :class="s.rolle">{{ s.text }}</span>
         </li>
         <li v-for="(k, i) in task.kandidaten" :key="k.wort">
@@ -118,7 +124,7 @@ function baue(): void {
             @click="aktiv = i"
           >
             <span class="netz-wort">
-              <template v-if="gezeigt"
+              <template v-if="gezeigt && richtig(i)"
                 ><span v-for="(s, j) in teile(k)" :key="j" :class="s.rolle">{{ s.text }}</span></template
               >
               <template v-else>{{ k.wort }}</template>
@@ -209,6 +215,9 @@ function baue(): void {
     grid-column: 1;
     grid-row: auto;
   }
+}
+.artikel {
+  margin-right: 0.3em;
 }
 .netz-kandidat {
   width: 100%;
