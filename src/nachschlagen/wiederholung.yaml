@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/verb-konjugieren
+recapTitles: { deutsch/verb-konjugieren: Verben beugen }
+scope: "Wiederholung: Verben ändern ihre Form (ich gehe, du gehst, er geht). Die Grundform endet meistens auf -en (gehen)."
+blocks:
+  - type: text
+    text: "Kannst du das schon? Ich kann Verben in verschiedene Formen setzen und die Grundform nennen."
+  - type: table
+    caption: Die Grundform steht im Wörterbuch.
+    header: [Form, Grundform]
+    rows:
+      - ["er geht", "gehen"]
+      - ["du liest", "lesen"]
+      - ["wir fuhren", "fahren"]
+  - type: self-test
+    question: "Wie heißt die Grundform von „sie nimmt“?"
+    options:
+      - { text: "nehmen", correct: true, info: "wir nehmen." }
+      - { text: "nimmen", correct: false, info: "„nimmen“ gibt es nicht." }
+      - { text: "genommen", correct: false, info: "Das ist eine andere Verbform, nicht die Grundform." }

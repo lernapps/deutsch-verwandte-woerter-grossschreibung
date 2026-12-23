@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Grundform finden
+description: "Zu einer Wortform die Grundform bilden, unter der du sie im Wörterbuch findest."
+competencies: [alphabet-und-grundform]
+scope: "Im Wörterbuch stehen die Grundformen: Verben im Infinitiv (gehen), Nomen in der Einzahl (Haus), Adjektive ohne Steigerung (groß). Gebeugte Formen (ging, Häuser, größer) führt man zurück."
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo steht „ging“?
+    blocks:
+      - type: single-choice
+        id: ging
+        text: "Du suchst „ging“. Unter welchem Wort schaust du nach?"
+        options:
+          - text: ging
+            correct: false
+            info: "Wörterbücher führen nicht jede Form einzeln."
+          - text: gehen
+            correct: true
+            info: "Das ist die Grundform (Infinitiv)."
+          - text: Gang
+            correct: false
+            info: "„Gang“ ist ein Nomen mit eigenem Eintrag, aber nicht die Grundform von „ging“."
+        explanation: "Schlag unter der Grundform nach."
+  - type: section
+    id: regel
+    title: So findest du die Grundform
+    blocks:
+      - type: table
+        caption: Welche Frage führt zur Grundform?
+        header: [Wortart, So geht es]
+        rows:
+          - ["Verb", "„wir …“: wir gehen"]
+          - ["Nomen", "Einzahl: ein Haus"]
+          - ["Adjektiv", "ohne -er und -sten: groß"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Verben: **wir** davorsetzen. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich**."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Häuser“: ein Haus.\n\n**Gegenbeispiel:** „Messer“ ist nicht die Mehrzahl von „Mess“: Es ist schon die Grundform.\n\n**Typischer Fehler:** die gebeugte Form suchen und aufgeben."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: grundform
+        component: Woerterbuchseite
+        props:
+          modus: grundform
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["nehmen"]
+              seed: 1
+          rejected:
+            - answer: ["xxx"]
+              seed: 1
+      - type: matching
+        id: paare
+        text: "Welche Grundform gehört zu welcher Form?"
+        pairs:
+          - { left: "er sah", right: sehen }
+          - { left: "die Nüsse", right: die Nuss }
+          - { left: "er isst", right: essen }
+          - { left: "am liebsten", right: gern }
+        explanation: "Die Grundformen sind: sehen, die Nuss, essen, gern."
+      - type: single-choice
+        id: fand
+        text: "Welches ist die Grundform von „fand“?"
+        options:
+          - text: finden
+            correct: true
+            info: "wir finden."
+          - text: fangen
+            correct: false
+            info: "„fangen“ hat die Form „fing“, nicht „fand“."
+          - text: fanden
+            correct: false
+            info: "Auch das ist eine gebeugte Form."
+        explanation: "Die Grundform eines Verbs ist der Infinitiv."

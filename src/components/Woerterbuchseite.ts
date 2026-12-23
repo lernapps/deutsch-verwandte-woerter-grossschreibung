@@ -1,0 +1,139 @@
+// Woerterbuchseite: nach dem Alphabet ordnen, Grundform bilden, Leitwörter lesen und die Grenzen der
+// Rechtschreibhilfe sehen. Neu in lernapps/deutsch-verwandte-woerter-grossschreibung. Daten: src/data/woerterbuch.yaml.
+// Ordnen wie im Wörterbuch: ä, ö, ü wie a, o, u (Intl.Collator „de“).
+import { text, zufall, type Zufall } from "./Zufall.ts";
+
+export interface Satz {
+  id: string;
+  modus: string;
+  /** ordnen: die Wörter; seite: die Wörter zur Wahl. */
+  woerter: string[];
+  /** seite: erstes und letztes Leitwort; grundform: die gebeugte Form und die Grundform; sonst "-". */
+  erstes: string;
+  letztes: string;
+}
+export interface Props {
+  modus: string;
+  daten: Satz[];
+  texte: { id: string; text: string }[];
+}
+export interface Task {
+  modus: string;
+  auftrag: string;
+  /** Die angebotenen Wörter (hilfe: die Wörter des Satzes). */
+  woerter: string[];
+  erstes: string;
+  letztes: string;
+  /** hilfe: die Wörter, die die Rechtschreibhilfe schon unterstrichen hat (Indizes). */
+  markiert: number[];
+  /** ordnen: Wörter in richtiger Reihenfolge; grundform: die Grundform; seite: Wörter der Seite; hilfe: Indizes. */
+  loesung: string[];
+}
+export type Answer = string[];
+
+export const ordne = (xs: string[]): string[] => [...xs].sort(new Intl.Collator("de").compare);
+export const zwischen = (w: string, a: string, b: string) => {
+  const c = new Intl.Collator("de");
+  return c.compare(a, w) <= 0 && c.compare(w, b) <= 0;
+};
+/** „Wort|f“ ist ein echtes, aber falsches Wort, „Wort|t“ ein Tippfehler, den die Rechtschreibhilfe findet. */
+export function liesHilfe(satz: string[]): { wort: string; art: string }[] {
+  return satz.map((w) => {
+    const [wort, art = ""] = w.split("|");
+    return { wort: wort as string, art };
+  });
+}
+
+export function generate(seed: number, p: Props): Task {
+  const liste = p.daten.filter((s) => s.modus === p.modus);
+  if (liste.length === 0) throw new Error(`Woerterbuchseite: keine Daten für ${p.modus}`);
+  const durchgang = Math.floor((seed - 1) / liste.length);
+  const s = zufall(durchgang + 41).mische(liste)[(seed - 1) % liste.length] as Satz;
+  const z: Zufall = zufall(seed * 29);
+  const t = (id: string, w?: Record<string, string>) => text(p.texte, id, w);
+  const basis = { modus: p.modus, erstes: s.erstes, letztes: s.letztes, markiert: [] as number[] };
+  if (p.modus === "ordnen") {
+    const loesung = ordne(s.woerter);
+    let woerter = z.mische(s.woerter);
+    if (woerter.join() === loesung.join()) woerter = [...woerter].reverse();
+    return { ...basis, auftrag: t("wb.auftrag.ordnen"), woerter, loesung };
+  }
+  if (p.modus === "grundform")
+    return { ...basis, auftrag: t("wb.auftrag.grundform", { wort: s.erstes }), woerter: [], loesung: [s.letztes] };
+  if (p.modus === "seite") {
+    const woerter = z.mische(s.woerter);
+    return {
+      ...basis,
+      auftrag: t("wb.auftrag.seite", { erstes: s.erstes, letztes: s.letztes }),
+      woerter,
+      loesung: ordne(woerter.filter((w) => zwischen(w, s.erstes, s.letztes))),
+    };
+  }
+  const w = liesHilfe(s.woerter);
+  return {
+    ...basis,
+    auftrag: t("wb.auftrag.hilfe"),
+    woerter: w.map((x) => x.wort),
+    markiert: w.flatMap((x, i) => (x.art === "t" ? [i] : [])),
+    loesung: w.flatMap((x, i) => (x.art === "f" ? [String(i)] : [])),
+  };
+}
+
+const gleich = (a: string[], b: string[]) => a.length === b.length && b.every((x, i) => a[i] === x);
+const sortiert = (a: string[]) => [...a].sort();
+
+export function check(task: Task, answer: Answer | undefined): boolean {
+  if (!answer) return false;
+  if (task.modus === "ordnen") return gleich(answer, task.loesung);
+  if (task.modus === "grundform") return (answer[0] ?? "").trim() === task.loesung[0];
+  return gleich(sortiert(answer), sortiert(task.loesung));
+}
+export const solution = (task: Task): Answer => [...task.loesung];
+export function wrong(task: Task): Answer {
+  if (task.modus === "ordnen") return [...task.loesung].reverse();
+  if (task.modus === "grundform") return [task.woerter[0] ?? "x"];
+  return task.loesung.slice(1);
+}
+export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?: string): string | undefined {
+  const a = answer ?? [];
+  const t = (id: string, w?: Record<string, string>) => text(p.texte, id, w);
+  if (a.length === 0 || (task.modus === "ordnen" && a.length < task.loesung.length)) return t(`wb.fehlt.${task.modus}`);
+  if (check(task, a)) return undefined;
+  if (task.modus === "ordnen") {
+    const i = task.loesung.findIndex((w, k) => a[k] !== w);
+    return t("wb.ordnen.falsch", { wort: a[i] ?? "", n: String(i + 1) });
+  }
+  if (task.modus === "grundform") {
+    const g = (a[0] ?? "").trim();
+    if (g.toLowerCase() === task.loesung[0]?.toLowerCase()) return t("wb.grundform.gross");
+    return t("wb.grundform.falsch");
+  }
+  if (task.modus === "seite") {
+    const zuviel = a.find((w) => !task.loesung.includes(w));
+    if (zuviel) return t("wb.seite.zuviel", { wort: zuviel });
+    return t("wb.seite.fehlt");
+  }
+  const zuviel = a.find((i) => !task.loesung.includes(i));
+  if (zuviel !== undefined) return t("wb.hilfe.zuviel", { wort: task.woerter[Number(zuviel)] ?? "" });
+  return t("wb.hilfe.fehlt");
+}
+export const unanswered = (p: Props, _lang?: string): string => text(p.texte, `wb.fehlt.${p.modus}`);
+
+export function describe(task: Task, _p: Props, _lang: string): { task: string; solution: string } {
+  if (task.modus === "hilfe")
+    return {
+      task: `${task.auftrag} ${task.woerter.join(" ")}`,
+      solution: task.loesung.map((i) => task.woerter[Number(i)]).join(", "),
+    };
+  return {
+    task: `${task.auftrag} ${task.woerter.join(", ")}`,
+    solution: task.loesung.join(", "),
+  };
+}
+
+export const about = {
+  task: { de: "Wörter alphabetisch ordnen, Grundformen bilden, Leitwörter lesen, Fehler in einem Satz finden." },
+  answer: { de: "Wörter antippen oder eintippen, dann „Prüfen“." },
+  correct: { de: "Die Reihenfolge, die Grundform oder die Auswahl stimmt." },
+  mistakes: [{ de: "nur nach dem ersten Buchstaben geordnet" }, { de: "die gebeugte Form gesucht" }],
+};

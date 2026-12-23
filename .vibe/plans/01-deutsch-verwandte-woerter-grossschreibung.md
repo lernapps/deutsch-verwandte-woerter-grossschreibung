@@ -186,7 +186,7 @@ page, which a link. -->
 - [x] Kapitel 2: recap, zerlegen, zusammensetzen (Wortbau)
 - [x] Kapitel 3: verlaengern, ableiten, lueckensaetze (WortProbe-Kopie + 2 Proben)
 - [x] Kapitel 4: recap, grossschreiben, artikelprobe, das-oder-dass (Grossschreibung, Satzbaukasten, ersetzen-das)
-- [ ] Kapitel 5: recap, alphabet, grundform, woerterbuch, rechtschreibhilfe (Woerterbuchseite)
+- [x] Kapitel 5: recap, alphabet, grundform, woerterbuch, rechtschreibhilfe (Woerterbuchseite)
 - [ ] Kapitel 6: recap, fehler-finden, kartei (Fehlerkartei)
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

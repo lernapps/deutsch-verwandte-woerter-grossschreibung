@@ -1,0 +1,112 @@
+# Aufgaben für Woerterbuchseite. ordnen/seite: woerter; grundform: erstes = gebeugte Form, letztes = Grundform;
+# hilfe: woerter = der Satz, „Wort|f“ echt, aber falsch, „Wort|t“ Tippfehler (schon unterstrichen).
+- { id: o1, modus: ordnen, woerter: ["Affe", "Apfel", "Ast", "Ameise", "Arm"], erstes: "-", letztes: "-" }
+- { id: o2, modus: ordnen, woerter: ["Baum", "Ball", "Bank", "Bach", "Bahn"], erstes: "-", letztes: "-" }
+- { id: o3, modus: ordnen, woerter: ["Hase", "Hals", "Haus", "Hafen", "Hahn"], erstes: "-", letztes: "-" }
+- { id: o4, modus: ordnen, woerter: ["Stall", "Stuhl", "Stern", "Stadt", "Stein"], erstes: "-", letztes: "-" }
+- { id: o5, modus: ordnen, woerter: ["Schule", "Schuh", "Schaf", "Schiff", "Schrank"], erstes: "-", letztes: "-" }
+- { id: o6, modus: ordnen, woerter: ["Bär", "Banane", "Buch", "Bürste", "Besen"], erstes: "-", letztes: "-" }
+- { id: o7, modus: ordnen, woerter: ["Öl", "Ofen", "Obst", "Ohr", "Oma"], erstes: "-", letztes: "-" }
+- { id: o8, modus: ordnen, woerter: ["Zug", "Zebra", "Zaun", "Zelt", "Zahn"], erstes: "-", letztes: "-" }
+- { id: g1, modus: grundform, woerter: [], erstes: "ging", letztes: "gehen" }
+- { id: g2, modus: grundform, woerter: [], erstes: "Häuser", letztes: "Haus" }
+- { id: g3, modus: grundform, woerter: [], erstes: "größer", letztes: "groß" }
+- { id: g4, modus: grundform, woerter: [], erstes: "aß", letztes: "essen" }
+- { id: g5, modus: grundform, woerter: [], erstes: "Mäuse", letztes: "Maus" }
+- { id: g6, modus: grundform, woerter: [], erstes: "liest", letztes: "lesen" }
+- { id: g7, modus: grundform, woerter: [], erstes: "Bäume", letztes: "Baum" }
+- { id: g8, modus: grundform, woerter: [], erstes: "fuhr", letztes: "fahren" }
+- { id: g9, modus: grundform, woerter: [], erstes: "schläft", letztes: "schlafen" }
+- { id: g10, modus: grundform, woerter: [], erstes: "am besten", letztes: "gut" }
+- { id: g11, modus: grundform, woerter: [], erstes: "Zähne", letztes: "Zahn" }
+- { id: g12, modus: grundform, woerter: [], erstes: "nimmt", letztes: "nehmen" }
+- { id: g13, modus: grundform, woerter: [], erstes: "sah", letztes: "sehen" }
+- { id: g14, modus: grundform, woerter: [], erstes: "Wörter", letztes: "Wort" }
+- { id: g15, modus: grundform, woerter: [], erstes: "kleiner", letztes: "klein" }
+- { id: g16, modus: grundform, woerter: [], erstes: "geschrieben", letztes: "schreiben" }
+- {
+    id: s1,
+    modus: seite,
+    woerter: ["Hagel", "Hahn", "Hals", "Hammer", "Hand", "Haus", "Heft", "Hof", "Haar", "Hut"],
+    erstes: "Hafen",
+    letztes: "Hase",
+  }
+- {
+    id: s2,
+    modus: seite,
+    woerter: ["Kanne", "Katze", "Kerze", "Kind", "Kuh", "Kopf", "Kuchen", "Käse", "Kalb", "Keks"],
+    erstes: "Kamm",
+    letztes: "Kiste",
+  }
+- {
+    id: s3,
+    modus: seite,
+    woerter: ["Band", "Bank", "Bär", "Baum", "Berg", "Bild", "Blume", "Bein", "Buch", "Bach"],
+    erstes: "Ball",
+    letztes: "Bett",
+  }
+- {
+    id: s4,
+    modus: seite,
+    woerter: ["Saft", "Salz", "Sand", "Seife", "See", "Sofa", "Schaf", "Sohn", "Suppe", "Säge"],
+    erstes: "Sack",
+    letztes: "Sonne",
+  }
+- {
+    id: s5,
+    modus: seite,
+    woerter: ["Mantel", "Mauer", "Meer", "Mehl", "Milch", "Mond", "Maler", "Moos", "Mütze", "Mais"],
+    erstes: "Maus",
+    letztes: "Mund",
+  }
+- {
+    id: s6,
+    modus: seite,
+    woerter: ["Fach", "Farbe", "Fass", "Fell", "Fest", "Feld", "Fuchs", "Fisch", "Fleck", "Faden"],
+    erstes: "Fahne",
+    letztes: "Feder",
+  }
+- { id: h1, modus: hilfe, woerter: ["Die", "Katze", "schläft", "auf", "das|f", "Sofa."], erstes: "-", letztes: "-" }
+- {
+    id: h2,
+    modus: hilfe,
+    woerter: ["Er", "ist", "mit", "dem", "Rat|f", "zur", "Schule", "gefahren."],
+    erstes: "-",
+    letztes: "-",
+  }
+- {
+    id: h3,
+    modus: hilfe,
+    woerter: ["Ich", "glaube,", "das|f", "der", "Zug", "pünktlich", "ist."],
+    erstes: "-",
+    letztes: "-",
+  }
+- {
+    id: h4,
+    modus: hilfe,
+    woerter: ["Die", "Oma", "bäckt", "einen", "Kuchen", "mit", "fiel|f", "Sahne."],
+    erstes: "-",
+    letztes: "-",
+  }
+- {
+    id: h5,
+    modus: hilfe,
+    woerter: ["Der", "Wahl|f", "ist", "das", "gröste|t", "Tier", "im", "Meer."],
+    erstes: "-",
+    letztes: "-",
+  }
+- {
+    id: h6,
+    modus: hilfe,
+    woerter: ["Wir", "fahren", "ans", "Mehr|f", "und", "bauen", "Burgen."],
+    erstes: "-",
+    letztes: "-",
+  }
+- {
+    id: h7,
+    modus: hilfe,
+    woerter: ["Der", "Koch", "probiert", "die", "Suppe", "und", "saltz|t", "sie", "noch", "mahl|f."],
+    erstes: "-",
+    letztes: "-",
+  }
+- { id: h8, modus: hilfe, woerter: ["Mein", "Bruder", "wahr|f", "gestern", "im", "Zoo."], erstes: "-", letztes: "-" }

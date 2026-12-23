@@ -189,3 +189,48 @@
     id: luecken.probe.d,
     text: "Mach die Ersatzprobe: Passt an der Stelle „dieses“ oder „welches“? Ja: das. Nein: dass.",
   }
+# Woerterbuchseite
+- { id: wb.auftrag.ordnen, text: "Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen." }
+- { id: wb.reihe, text: "Deine Reihenfolge:" }
+- { id: wb.neu, text: "Neu ordnen" }
+- { id: wb.fehlt.ordnen, text: "Tipp alle Wörter an." }
+- {
+    id: wb.ordnen.falsch,
+    text: "An Stelle {n} steht „{wort}“. Vergleiche Buchstabe für Buchstabe: erst den ersten, bei Gleichheit den zweiten, dann den dritten.",
+  }
+- { id: wb.auftrag.grundform, text: "Du willst „{wort}“ nachschlagen. Unter welchem Wort steht es im Wörterbuch?" }
+- { id: wb.grundform, text: "Grundform" }
+- { id: wb.fehlt.grundform, text: "Schreib die Grundform." }
+- { id: wb.grundform.gross, text: "Fast richtig. Achte auf groß und klein: Nomen groß, alle anderen klein." }
+- {
+    id: wb.grundform.falsch,
+    text: "Gesucht ist die Grundform: bei Verben der Infinitiv („wir …“), bei Nomen die Einzahl, bei Adjektiven die Form ohne Vergleich.",
+  }
+- {
+    id: wb.auftrag.seite,
+    text: "Oben auf der Seite stehen „{erstes}“ und „{letztes}“. Tipp alle Wörter an, die auf dieser Seite stehen.",
+  }
+- { id: wb.seite.bis, text: "bis" }
+- { id: wb.fehlt.seite, text: "Tipp Wörter an." }
+- {
+    id: wb.seite.zuviel,
+    text: "„{wort}“ steht nicht zwischen den beiden Leitwörtern. Vergleiche Buchstabe für Buchstabe.",
+  }
+- {
+    id: wb.seite.fehlt,
+    text: "Es fehlt noch mindestens ein Wort. Die beiden Leitwörter selbst gehören auch zur Seite, falls sie zur Wahl stehen.",
+  }
+- {
+    id: wb.auftrag.hilfe,
+    text: "Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind.",
+  }
+- { id: wb.hilfe.markiert, text: "schon unterstrichen" }
+- { id: wb.fehlt.hilfe, text: "Tipp mindestens ein Wort an." }
+- {
+    id: wb.hilfe.zuviel,
+    text: "„{wort}“ ist hier richtig geschrieben. Lies den ganzen Satz und achte auf die Bedeutung.",
+  }
+- {
+    id: wb.hilfe.fehlt,
+    text: "Ein Fehler ist noch versteckt. Er ergibt ein echtes Wort: Lies den Satz langsam und frag, ob jedes Wort passt.",
+  }
