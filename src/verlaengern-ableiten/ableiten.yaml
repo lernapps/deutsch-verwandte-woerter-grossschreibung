@@ -71,6 +71,11 @@ blocks:
           - { text: "Fenster", correct: false, info: "Es gibt kein verwandtes Wort mit a. Du schreibst e." }
           - { text: "Nächte", correct: true, info: "Von „Nacht“." }
           - { text: "Zettel", correct: false, info: "Kein verwandtes Wort mit a, du schreibst e." }
+          - {
+              text: "Eltern",
+              correct: false,
+              info: "Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.",
+            }
         explanation: "Gärten, Bälle und Nächte haben ein Wort mit a neben sich."
       - type: single-choice
         id: heute

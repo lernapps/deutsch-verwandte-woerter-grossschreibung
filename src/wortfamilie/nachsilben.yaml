@@ -38,7 +38,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Nach -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Nach -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß)."
+            text: "Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mit -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß)."
       - type: example
         title: So hilft die Nachsilbe
         blocks:

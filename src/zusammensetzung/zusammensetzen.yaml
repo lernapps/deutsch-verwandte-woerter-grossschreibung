@@ -2,7 +2,7 @@
 title: Wörter zusammensetzen
 description: "Aus zwei oder drei Wörtern Zusammensetzungen bilden, mit Fugenzeichen und Artikel."
 competencies: [zusammensetzung]
-scope: "Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: -n-, -s-, -e-, -en- oder keins. Man schreibt alles in einem Wort."
+scope: "Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: zum Beispiel -n-, -s-, -e-, -en-, -er-, -es- oder keins. Man schreibt alles in einem Wort."
 blocks:
   - type: section
     id: einstieg
@@ -37,6 +37,8 @@ blocks:
           - ["-s-", "das Lieblingsessen"]
           - ["-e-", "die Hundehütte"]
           - ["-en-", "die Bärenhöhle"]
+          - ["-er-", "das Kinderzimmer"]
+          - ["-es-", "der Jahresanfang"]
       - type: note
         title: Merke
         blocks:

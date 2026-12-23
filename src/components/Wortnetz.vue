@@ -3,7 +3,7 @@
 // Kernwort in der Mitte, Kandidaten darum (schmal: eine Liste). Erst Kandidat wählen, dann die Verbindung. Der Stamm
 // wird erst nach „Prüfen“ in allen Wörtern hervorgehoben, sonst verriete er die Lösung. Logik: Wortnetz.ts.
 import { computed, ref, useId, watch } from "vue";
-import { generate, gesteckt, nenn, teile, type Answer } from "./Wortnetz.ts";
+import { generate, nenn, teile, type Answer } from "./Wortnetz.ts";
 
 const props = defineProps<{
   /** verbinden oder bauen. @verbatim */
@@ -81,15 +81,9 @@ const richtig = (i: number) => {
   const k = task.value.kandidaten[i];
   return !!k?.stamm && !!wahl.value[i] && k.verbindungen.includes(wahl.value[i] ?? "");
 };
+// die Vorschau zeigt nur die Bausteine: Groß oder klein entscheidet erst das Kind
 const wort = computed(() =>
-  vor.value || nach.value
-    ? gesteckt(
-        vor.value === "-" ? "" : vor.value,
-        task.value.kern.stamm ?? "",
-        nach.value === "-" ? "" : nach.value,
-        task.value.wortart,
-      )
-    : (task.value.kern.stamm ?? ""),
+  [vor.value, (task.value.kern.stamm ?? "").toLowerCase(), nach.value].filter((x) => x && x !== "-").join(" + "),
 );
 
 function waehle(v: string): void {

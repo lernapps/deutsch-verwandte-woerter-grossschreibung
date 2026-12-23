@@ -37,12 +37,12 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst. Er bleibt in allen verwandten Formen gleich."
+            text: "Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
           - type: text
-            text: "**Beispiel:** „Wal_“: die Wälder, also **d**: Wald.\n\n**Gegenbeispiel:** „Geschwind“ hat keine Mehrzahl. Dann hilft ein verwandtes Wort: „geschwinde“, also d.\n\n**Typischer Fehler:** nach dem Klang schreiben: *der Hunt*."
+            text: "**Beispiel:** „Wal_“: die Wälder, also **d**: Wald.\n\n**Gegenbeispiel:** Bei „Stuhl“ gibt es nichts zu prüfen: Das l hörst du auch am Ende.\n\n**Typischer Fehler:** nach dem Klang schreiben: *der Hunt*."
   - type: section
     id: uebung
     title: Übung
@@ -72,15 +72,15 @@ blocks:
         explanation: "Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark."
       - type: single-choice
         id: wald
-        text: "„Der Wal_ ist groß.“ Welche Probe führt zum Ziel?"
+        text: "Tim schreibt „Er sinkt“ mit g, weil man am Ende so etwas wie g hört. Welches längere Wort beweist, was richtig ist?"
         options:
-          - text: "die Wälder"
+          - text: "wir singen"
+            correct: false
+            info: "„singen“ ist ein anderes Wort: Es verlängert „sinken“ nicht."
+          - text: "der Sinn"
+            correct: false
+            info: "„der Sinn“ hat einen anderen Stamm."
+          - text: "wir sinken"
             correct: true
-            info: "Du hörst deutlich ein d."
-          - text: "die Wahl"
-            correct: false
-            info: "„die Wahl“ ist ein anderes Wort und verlängert „Wald“ nicht."
-          - text: "der Wal"
-            correct: false
-            info: "„der Wal“ ist ein Tier. Es ist nicht dasselbe Wort."
-        explanation: "Verlängern geht nur mit demselben Wort."
+            info: "Du hörst deutlich nk, also „sinkt“."
+        explanation: "Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet."

@@ -63,20 +63,25 @@ blocks:
           rejected:
             - answer: []
               seed: 1
-      - type: matching
+      - type: single-choice
         id: zuordnen
-        text: "Ordne jedem Fehler die Probe zu."
-        pairs:
-          - { left: "„der Hunt“", right: Verlängern }
-          - { left: "„das Lachen“ klein geschrieben", right: Artikelprobe }
-          - { left: "„Beume“", right: Ableiten }
-          - { left: "„Ich glaube, das“", right: Ersatzprobe }
-        explanation: "Zu jeder Fehlerart gehört eine Probe."
+        text: "Mia ist bei „Wälder“ unsicher und setzt „der“ davor. Warum hilft ihr das nicht?"
+        options:
+          - text: "Die Artikelprobe zeigt nur, ob es ein Nomen ist, nicht ob ä oder e."
+            correct: true
+            info: "Für ä oder e braucht sie das Ableiten: der Wald."
+          - text: "Sie hätte „dieses“ einsetzen müssen."
+            correct: false
+            info: "„dieses“ gehört zur Ersatzprobe für das oder dass."
+          - text: "Vor „Wälder“ passt kein Artikel."
+            correct: false
+            info: "„die Wälder“ geht. Die Probe prüft nur etwas anderes."
+        explanation: "Jede Probe beantwortet nur eine Frage."
       - type: single-choice
         id: merk
         text: "Welchen Fehler kannst du mit keiner Probe lösen und musst du dir merken?"
         options:
-          - text: "„Vater“ mit F"
+          - text: "„Fater“ statt „Vater“"
             correct: true
             info: "Es gibt keine Regel für das V. Nachschlagen und merken."
           - text: "„Kint“"

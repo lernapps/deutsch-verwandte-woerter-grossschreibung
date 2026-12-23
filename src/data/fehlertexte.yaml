@@ -8,11 +8,14 @@
     text: "Der {Hund~Hunt~ende} bellt so laut, {dass~das~dass} alle Nachbarn aufwachen. Er will {Wurst~wurst~gross} haben.",
   }
 - { id: t3, text: "Mein {Bruder~bruder~gross} liest {das~dass~dass} Buch im Bett. Es hat {viele~fiele~merk} Seiten." }
-- { id: t4, text: "Im Winter trage ich eine {Mütze~Müze~kurz}. Sie ist {warm~waarm~lang} und {gelb~gelp~ende}." }
+- {
+    id: t4,
+    text: "Im Winter trage ich eine {Mütze~Müze~kurz}, wenn der Frost {kommt~komt~kurz}. Sie ist {gelb~gelp~ende}.",
+  }
 - { id: t5, text: "Die {Bäume~Beume~umlaut} im Garten werden {groß~gros~s}. Wir messen sie jeden {Monat~monat~gross}." }
 - {
     id: t6,
-    text: "Beim {Lachen~lachen~gross} fällt mir die {Brille~Brile~kurz} von der Nase. Ich finde sie im {Gras~Graß~s}.",
+    text: "Beim {Lachen~lachen~gross} fällt mir die {Brille~Brile~kurz} von der Nase. Sie landet auf meinem {Fuß~Fus~s}.",
   }
 - {
     id: t7,

@@ -1,11 +1,11 @@
-# Lückensätze: {richtig|falsch|falsch~v} v = Verlängern, a = Ableiten.
-- { id: l1, satz: "Der Zwer{g|k|ch~v} putzt die B{äu|eu|oi~a}me im Wal{d|t|dt~v}." }
-- { id: l2, satz: "Der Hun{d|t|dt~v} vergräbt seine Schätze unter dem Zel{t|d|dt~v}." }
-- { id: l3, satz: "Die M{äu|eu|oi~a}se tanzen auf dem Fel{d|t|dt~v} herum." }
-- { id: l4, satz: "Am Abend lie{g|k|ch~v}t das Kin{d|t|dt~v} unter den B{äu|eu|oi~a}men." }
-- { id: l5, satz: "Der B{ä|e|eh~a}cker hat gel{b|p|pp~v}e Gl{ä|e|eh~a}ser." }
-- { id: l6, satz: "Im Kor{b|p|pp~v} liegen die {Ä|E|Eh~a}pfel vom G{ä|e|eh~a}rtner." }
-- { id: l7, satz: "Heute fliegt der Zu{g|k|ch~v} über den Ber{g|k|ch~v} hinweg." }
-- { id: l8, satz: "Der star{k|g|ch~v}e L{äu|eu|oi~a}fer lie{b|p|pp~v}t seine H{äu|eu|oi~a}ser." }
-- { id: l9, satz: "Die K{ä|e|eh~a}lte macht den Die{b|p|pp~v} müde." }
-- { id: l10, satz: "Das run{d|t|dt~v}e Licht über dem Wal{d|t|dt~v} ist ein lie{b|p|pp~v}er Stern." }
+# Lückensätze: {richtig|falsch~v} v = Verlängern, a = Ableiten.
+- { id: l1, satz: "Der Zwer{g|k~v} putzt die B{äu|eu~a}me im Wal{d|t~v}." }
+- { id: l2, satz: "Der Hun{d|t~v} vergräbt seine Schätze unter dem Zel{t|d~v}." }
+- { id: l3, satz: "Die L{eu|äu~a}te tanzen auf dem F{e|ä~a}ld herum." }
+- { id: l4, satz: "Am Abend lie{g|k~v}t das Kin{d|t~v} unter den B{äu|eu~a}men." }
+- { id: l5, satz: "Der B{ä|e~a}cker trägt einen Hu{t|d~v}, der gel{b|p~v} ist." }
+- { id: l6, satz: "Im Kor{b|p~v} liegen die {Ä|E~a}pfel aus der W{e|ä~a}lt." }
+- { id: l7, satz: "H{eu|äu~a}te fliegt der Zu{g|k~v} über den Ber{g|k~v} hinweg." }
+- { id: l8, satz: "Der L{äu|eu~a}fer ist star{k|g~v} und lie{b|p~v}." }
+- { id: l9, satz: "Die {Eu|Äu~a}le trin{k|g~v}t im N{e|ä~a}st einen Tee." }
+- { id: l10, satz: "Das Brot im Schran{k|g~v} ist har{t|d~v}, die M{äu|eu~a}se freut das." }

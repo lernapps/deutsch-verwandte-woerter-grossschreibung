@@ -19,6 +19,8 @@ export interface Vorsilbe {
   grund: string;
   v: string;
   bedeutung: string;
+  /** Eine Vorsilbe, die auch passen würde und deshalb nicht angeboten wird; "-" = keine. */
+  nicht: string;
 }
 export interface Ableitung {
   id: string;
@@ -180,9 +182,9 @@ const vorsilbe: Modus = {
     const w = runde(p.vorsilben, seed);
     const gleicherStamm = (p.vorsilben ?? []).filter((x) => x.grund === w.grund && x.v !== w.v).map((x) => x.v);
     const andere = [...new Set((p.vorsilben ?? []).map((x) => x.v))].filter(
-      (v) => v !== w.v && !gleicherStamm.includes(v),
+      (v) => v !== w.v && v !== w.nicht && !gleicherStamm.includes(v),
     );
-    const falsch = [...z.mische(gleicherStamm), ...z.mische(andere)].slice(0, 3);
+    const falsch = [...z.mische(gleicherStamm.filter((v) => v !== w.nicht)), ...z.mische(andere)].slice(0, 3);
     const info: Record<string, string> = { grund: w.grund };
     for (const x of p.vorsilben ?? []) if (x.grund === w.grund) info[x.v] = x.bedeutung;
     return {

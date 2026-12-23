@@ -80,13 +80,16 @@ export function generate(seed: number, p: Props): Task {
   };
 }
 
+/** „ein Haus“, „das Haus“ und „wir gehen“ sind richtig: Die Seite lehrt, so nach der Grundform zu fragen. */
+const ohneBegleiter = (a: string, grund: string) =>
+  a.trim().replace(/[A-ZÄÖÜ]/.test(grund.charAt(0)) ? /^(der|die|das|ein|eine)\s+/i : /^wir\s+/i, "");
 const gleich = (a: string[], b: string[]) => a.length === b.length && b.every((x, i) => a[i] === x);
 const sortiert = (a: string[]) => [...a].sort();
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (!answer) return false;
   if (task.modus === "ordnen") return gleich(answer, task.loesung);
-  if (task.modus === "grundform") return (answer[0] ?? "").trim() === task.loesung[0];
+  if (task.modus === "grundform") return ohneBegleiter(answer[0] ?? "", task.loesung[0] ?? "") === task.loesung[0];
   return gleich(sortiert(answer), sortiert(task.loesung));
 }
 export const solution = (task: Task): Answer => [...task.loesung];
@@ -105,7 +108,7 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
     return t("wb.ordnen.falsch", { wort: a[i] ?? "", n: String(i + 1) });
   }
   if (task.modus === "grundform") {
-    const g = (a[0] ?? "").trim();
+    const g = ohneBegleiter(a[0] ?? "", task.loesung[0] ?? "");
     if (g.toLowerCase() === task.loesung[0]?.toLowerCase()) return t("wb.grundform.gross");
     return t("wb.grundform.falsch");
   }

@@ -13,7 +13,7 @@ test("jeder Satz hat zwei bis drei Lücken", () => {
     const { luecken: l, teile } = lies(s.satz);
     expect(l.length, s.id).toBeGreaterThanOrEqual(2);
     expect(teile.length).toBe(l.length + 1);
-    for (const x of l) expect(new Set(x.wahl).size, s.id).toBe(x.regel === "d" ? 2 : 3);
+    for (const x of l) expect(new Set(x.wahl).size, s.id).toBe(2);
   }
 });
 

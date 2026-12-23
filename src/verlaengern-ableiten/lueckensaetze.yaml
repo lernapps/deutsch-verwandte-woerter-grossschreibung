@@ -54,7 +54,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["äu", "d"]
+            - answer: ["eu", "e"]
               seed: 1
           rejected:
             - answer: ["", "", ""]
@@ -75,7 +75,7 @@ blocks:
         explanation: "Die Lücke am Ende verlangt Verlängern."
       - type: open-task
         id: erklaeren
-        task: "Schreib drei Sätze mit je einer Lücke für eine andere Person: einen mit einem Buchstaben am Wortende, einen mit ä oder äu. Schreib zu jeder Lücke die Probe dazu."
+        task: "Schreib drei Sätze mit je einer Lücke für eine andere Person: einen mit einem Buchstaben am Wortende, einen mit ä oder äu, den dritten wie du willst. Schreib zu jeder Lücke die Probe dazu."
         points:
           - {
               text: "Bei Lücken am Wortende steht eine längere Form desselben Wortes.",
@@ -86,4 +86,4 @@ blocks:
               source: /verlaengern-ableiten/ableiten/#regel,
             }
           - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: „Der Frosch hat ein Han_tuch.“ (verlängern: die Hände, also d). „Die Gl_ser stehen im Schrank.“ (ableiten: das Glas, also ä). „Der Kor_ ist leer.“ (verlängern: die Körbe, also b)."
+        solution: "Zum Beispiel: „Der Frosch hat eine grüne Han_.“ (verlängern: die Hände, also d). „Die Gl_ser stehen im Schrank.“ (ableiten: das Glas, also ä). „Der Kor_ ist leer.“ (verlängern: die Körbe, also b)."

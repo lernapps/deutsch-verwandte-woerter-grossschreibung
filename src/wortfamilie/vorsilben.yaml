@@ -68,9 +68,9 @@ blocks:
           - text: abfahren
             correct: true
             info: "„ab“ heißt hier: weg vom Bahnsteig."
-          - text: anfahren
+          - text: mitfahren
             correct: false
-            info: "„anfahren“ heißt, gerade in Bewegung kommen oder jemanden mit dem Auto treffen. Am Bahnsteig sagt man „abfahren“."
+            info: "„mitfahren“ heißt, mit anderen zusammen fahren. Hier geht es um den Zug selbst."
           - text: auffahren
             correct: false
             info: "„auffahren“ heißt, von hinten gegen etwas fahren oder auf die Autobahn fahren."

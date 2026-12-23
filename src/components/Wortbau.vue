@@ -35,7 +35,7 @@ const props = defineProps<{
     bedeutung: string;
   }[];
   /** Die Verben mit Vorsilben (src/data/). */
-  vorsilben?: { id: string; grund: string; v: string; bedeutung: string }[];
+  vorsilben?: { id: string; grund: string; v: string; bedeutung: string; nicht: string }[];
   /** Die abgeleiteten Wörter (src/data/). */
   ableitungen?: { id: string; wort: string; art: string; stamm: string; nach: string }[];
   /** Die Texte der App (src/data/meldungen.yaml). */

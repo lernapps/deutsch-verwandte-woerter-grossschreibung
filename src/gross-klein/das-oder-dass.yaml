@@ -20,7 +20,7 @@ blocks:
             info: "„Ich sehe, welches du müde bist.“ ergibt keinen Sinn."
           - text: daß
             correct: false
-            info: "Diese Schreibung gilt nicht mehr. Nach kurzem Vokal schreibst du ss."
+            info: "Diese Schreibung gilt nicht mehr. Heute schreibt man „dass“."
         explanation: "Die Ersatzprobe entscheidet."
   - type: section
     id: regel

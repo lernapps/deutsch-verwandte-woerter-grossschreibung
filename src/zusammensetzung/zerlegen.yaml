@@ -2,7 +2,7 @@
 title: Zusammensetzungen zerlegen
 description: "Grundwort und Bestimmungswort finden und den richtigen Artikel wählen."
 competencies: [zusammensetzung]
-scope: "Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-)."
+scope: "Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (zum Beispiel -n-, -s-, -e-, -en-, -er-, -es-)."
 blocks:
   - type: section
     id: einstieg
@@ -69,15 +69,15 @@ blocks:
               seed: 1
       - type: single-choice
         id: grundwort
-        text: "Was ist „die Spielzeugkiste“?"
+        text: "Worin liegt der Unterschied zwischen „Glasfenster“ und „Fensterglas“?"
         options:
-          - text: ein Spielzeug
+          - text: "Es gibt keinen Unterschied."
             correct: false
-            info: "Das Spielzeug ist das Bestimmungswort. Es sagt, wofür die Kiste da ist."
-          - text: ein Spiel
-            correct: false
-            info: "„Spiel“ steht ganz vorn im Wort und ist nicht das Grundwort."
-          - text: eine Kiste
+            info: "Die Reihenfolge ändert, was das Ding ist."
+          - text: "Ein Glasfenster ist ein Fenster, Fensterglas ist Glas."
             correct: true
-            info: "„Kiste“ ist das Grundwort."
-        explanation: "Das Grundwort sagt, was das Ding ist: eine Kiste für Spielzeug."
+            info: "Das Grundwort hinten sagt, was es ist."
+          - text: "Ein Glasfenster ist Glas, Fensterglas ist ein Fenster."
+            correct: false
+            info: "Umgekehrt: Das letzte Wort ist das Grundwort."
+        explanation: "Das Grundwort steht hinten."

@@ -63,15 +63,15 @@ blocks:
               seed: 1
       - type: single-choice
         id: namen
-        text: "Welcher Satz ist richtig geschrieben?"
+        text: "Finde den Fehler: „Am Abend ruft die kleine katze.“"
         options:
-          - text: "Am Abend sieht Lina den Mond."
+          - text: "„kleine“ muss groß sein."
+            correct: false
+            info: "„kleine“ beschreibt die Katze und bleibt klein."
+          - text: "„katze“ muss groß sein."
             correct: true
-            info: "Satzanfang, Name und Nomen sind groß."
-          - text: "Am abend sieht Lina den mond."
+            info: "„Katze“ ist ein Nomen: die Katze."
+          - text: "„ruft“ muss groß sein."
             correct: false
-            info: "„Abend“ und „Mond“ sind Nomen und stehen groß."
-          - text: "am Abend Sieht Lina den Mond."
-            correct: false
-            info: "Der Satzanfang gehört groß und das Verb „sieht“ klein."
-        explanation: "Prüfe Satzanfang, Namen und Nomen."
+            info: "„ruft“ sagt, was die Katze tut. Verben bleiben klein."
+        explanation: "Prüfe jedes Wort: Passt ein Artikel davor?"

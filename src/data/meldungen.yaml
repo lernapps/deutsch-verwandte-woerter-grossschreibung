@@ -59,11 +59,14 @@
 - { id: bau.fehlt.stamm, text: "Tipp die Buchstaben des Stamms an." }
 - {
     id: bau.auftrag.zerlegen,
-    text: "Zerlege „{wort}“: Tipp die Stelle an, wo das erste Wort endet, und wähl den Artikel.",
+    text: "Zerlege „{wort}“: Tipp die Stelle an, wo das Bestimmungswort endet (es kann selbst zusammengesetzt sein), und wähl den Artikel.",
   }
 - { id: bau.trennen, text: "Trennen zwischen {a} und {b}, nach {n} Buchstaben" }
 - { id: bau.zerlegen.fuge, text: "Ein Fugenzeichen gehört noch zum ersten Teil. Trenn erst dahinter." }
-- { id: bau.zerlegen.schnitt, text: "Hier entstehen nicht die richtigen Wörter. Such zwei Wörter, die du kennst." }
+- {
+    id: bau.zerlegen.schnitt,
+    text: "Diese Trennung passt nicht zur Bedeutung. Hinten muss das Grundwort stehen, das sagt, was das Ding ist.",
+  }
 - {
     id: bau.zerlegen.bestimmungswort,
     text: "Das ist der Artikel des ersten Wortes. Den Artikel bestimmt immer das letzte Wort, das Grundwort.",
@@ -148,10 +151,7 @@
     text: "das oder dass? Setz statt der Lücke „dieses“ oder „welches“ ein und prüfe, ob der Satz noch stimmt.",
   }
 - { id: frage.probe.ersetzen-das, text: "Was passt an die Stelle?" }
-- {
-    id: hinweis.probe.ersetzen-das,
-    text: "Lies den Satz mit „dieses“ und mit „welches“. Ergibt eines Sinn? Nach „Ich glaube, …“ passt keins.",
-  }
+- { id: hinweis.probe.ersetzen-das, text: "Lies den Satz mit „dieses“ und mit „welches“. Ergibt eines Sinn?" }
 - {
     id: schluss.falsch.ersetzen-das,
     text: "Die Probe stimmt. Passt ein Ersatzwort, schreibst du das; passt keins, schreibst du dass.",
@@ -222,7 +222,7 @@
   }
 - {
     id: wb.auftrag.hilfe,
-    text: "Die Rechtschreibhilfe hat schon etwas unterstrichen. Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind.",
+    text: "Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind.",
   }
 - { id: wb.hilfe.markiert, text: "schon unterstrichen" }
 - { id: wb.fehlt.hilfe, text: "Tipp mindestens ein Wort an." }
@@ -241,7 +241,7 @@
   }
 - { id: ft.richtig, text: "So schreibt man „{wort}“ richtig:" }
 - { id: ft.artwahl, text: "Welche Fehlerart ist das?" }
-- { id: ft.probewahl, text: "Welche Probe hilft?" }
+- { id: ft.probewahl, text: "Welche Probe hilft? (Nachschlagen nur, wenn keine andere passt)" }
 - { id: ft.doch, text: "Doch kein Fehler" }
 - { id: ft.art.gross, text: "Groß oder klein" }
 - { id: ft.art.dass, text: "das oder dass" }

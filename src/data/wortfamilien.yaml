@@ -69,7 +69,6 @@
     - { wort: "Händchen", art: "nomen", stamm: "Händ", artikel: "das", nach: "chen", verbindungen: ["wortfamilie"] }
     - { wort: "einhändig", art: "adjektiv", stamm: "händ", vor: "ein", nach: "ig", verbindungen: ["wortfamilie"] }
     - { wort: "aushändigen", art: "verb", stamm: "händ", vor: "aus", nach: "igen", verbindungen: ["wortfamilie"] }
-    - { wort: "beidhändig", art: "adjektiv", stamm: "händ", vor: "beid", nach: "ig", verbindungen: ["wortfamilie"] }
     - { wort: "Hanf", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze" }
     - { wort: "Hemd", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Kleidungsstück" }
     - { wort: "Henne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein weibliches Huhn" }
