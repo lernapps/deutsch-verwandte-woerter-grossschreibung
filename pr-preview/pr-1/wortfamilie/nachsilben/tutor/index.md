@@ -54,7 +54,9 @@ Welche Wortart macht die Nachsilbe?:
 - -heit, -keit, -ung | Nomen | Freiheit, Heiterkeit, Meinung
 - -schaft, -nis | Nomen | Freundschaft, Zeugnis
 - -lich, -ig, -isch | Adjektiv | freundlich, sonnig, kindisch
-- -bar, -los | Adjektiv | essbar, sorglos
+- -bar, -los, -reich | Adjektiv | essbar, sorglos, zahlreich
+- -chen | Nomen | Händchen
+- -igen, -ieren, -eln | Verb | reinigen, halbieren, lächeln
 
 **Merke: Merke**
 
@@ -100,46 +102,58 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
   - F2: Artikel vom Bestimmungswort genommen
 - Link zu Nummer n: `../?nachsilbe=n&via=tutor#nachsilbe`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Das Wort „MANNSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: mannschaft, Mannschaft → Lösung: Nomen, Mannschaft
-  - Nr. 2: Das Wort „KINDISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: kindisch, Kindisch → Lösung: Adjektiv, kindisch
-  - Nr. 3: Das Wort „FREIHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freiheit, freiheit → Lösung: Nomen, Freiheit
+  - Nr. 1: Das Wort „ESSBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: essbar, Essbar → Lösung: Adjektiv, essbar
+  - Nr. 2: Das Wort „HEITERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: heiterkeit, Heiterkeit → Lösung: Nomen, Heiterkeit
+  - Nr. 3: Das Wort „KRÄUSELN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Kräuseln, kräuseln → Lösung: Verb, kräuseln
   - Nr. 4: Das Wort „EREIGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: ereignis, Ereignis → Lösung: Nomen, Ereignis
-  - Nr. 5: Das Wort „MEINUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Meinung, meinung → Lösung: Nomen, Meinung
-  - Nr. 6: Das Wort „LUSTIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Lustig, lustig → Lösung: Adjektiv, lustig
-  - Nr. 7: Das Wort „HERZLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: herzlich, Herzlich → Lösung: Adjektiv, herzlich
-  - Nr. 8: Das Wort „HEITERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: heiterkeit, Heiterkeit → Lösung: Nomen, Heiterkeit
-  - Nr. 9: Das Wort „FREUNDLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freundlich, Freundlich → Lösung: Adjektiv, freundlich
-  - Nr. 10: Das Wort „WOHNUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: wohnung, Wohnung → Lösung: Nomen, Wohnung
-  - Nr. 11: Das Wort „STÜRMISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: stürmisch, Stürmisch → Lösung: Adjektiv, stürmisch
-  - Nr. 12: Das Wort „SONNIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sonnig, sonnig → Lösung: Adjektiv, sonnig
-  - Nr. 13: Das Wort „GESUNDHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: gesundheit, Gesundheit → Lösung: Nomen, Gesundheit
-  - Nr. 14: Das Wort „SORGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sorglos, Sorglos → Lösung: Adjektiv, sorglos
-  - Nr. 15: Das Wort „ERFOLGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Erfolglos, erfolglos → Lösung: Adjektiv, erfolglos
-  - Nr. 16: Das Wort „ESSBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Essbar, essbar → Lösung: Adjektiv, essbar
-  - Nr. 17: Das Wort „FREUNDSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freundschaft, freundschaft → Lösung: Nomen, Freundschaft
-  - Nr. 18: Das Wort „ZEUGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: zeugnis, Zeugnis → Lösung: Nomen, Zeugnis
-  - Nr. 19: Das Wort „SAUBERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sauberkeit, Sauberkeit → Lösung: Nomen, Sauberkeit
-  - Nr. 20: Das Wort „TRINKBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Trinkbar, trinkbar → Lösung: Adjektiv, trinkbar
-  - Nr. 21: Das Wort „STÜRMISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Stürmisch, stürmisch → Lösung: Adjektiv, stürmisch
-  - Nr. 22: Das Wort „FREIHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freiheit, Freiheit → Lösung: Nomen, Freiheit
-  - Nr. 23: Das Wort „MEINUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: meinung, Meinung → Lösung: Nomen, Meinung
-  - Nr. 24: Das Wort „ERFOLGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: erfolglos, Erfolglos → Lösung: Adjektiv, erfolglos
-  - Nr. 25: Das Wort „HEITERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Heiterkeit, heiterkeit → Lösung: Nomen, Heiterkeit
-  - Nr. 26: Das Wort „EREIGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Ereignis, ereignis → Lösung: Nomen, Ereignis
-  - Nr. 27: Das Wort „SONNIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sonnig, Sonnig → Lösung: Adjektiv, sonnig
+  - Nr. 5: Das Wort „FREIHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freiheit, freiheit → Lösung: Nomen, Freiheit
+  - Nr. 6: Das Wort „ZEUGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Zeugnis, zeugnis → Lösung: Nomen, Zeugnis
+  - Nr. 7: Das Wort „FREUNDLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freundlich, Freundlich → Lösung: Adjektiv, freundlich
+  - Nr. 8: Das Wort „WOHNUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: wohnung, Wohnung → Lösung: Nomen, Wohnung
+  - Nr. 9: Das Wort „HERZLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: herzlich, Herzlich → Lösung: Adjektiv, herzlich
+  - Nr. 10: Das Wort „MEINUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: meinung, Meinung → Lösung: Nomen, Meinung
+  - Nr. 11: Das Wort „ÄNGSTIGEN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: ängstigen, Ängstigen → Lösung: Verb, ängstigen
+  - Nr. 12: Das Wort „TRINKBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Trinkbar, trinkbar → Lösung: Adjektiv, trinkbar
+  - Nr. 13: Das Wort „BUCHSTABIEREN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: buchstabieren, Buchstabieren → Lösung: Verb, buchstabieren
+  - Nr. 14: Das Wort „LUSTIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: lustig, Lustig → Lösung: Adjektiv, lustig
+  - Nr. 15: Das Wort „SONNIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sonnig, sonnig → Lösung: Adjektiv, sonnig
+  - Nr. 16: Das Wort „FREUNDSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freundschaft, freundschaft → Lösung: Nomen, Freundschaft
+  - Nr. 17: Das Wort „SORGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sorglos, sorglos → Lösung: Adjektiv, sorglos
+  - Nr. 18: Das Wort „STÜRMISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: stürmisch, Stürmisch → Lösung: Adjektiv, stürmisch
+  - Nr. 19: Das Wort „MANNSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: mannschaft, Mannschaft → Lösung: Nomen, Mannschaft
+  - Nr. 20: Das Wort „REINIGEN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Reinigen, reinigen → Lösung: Verb, reinigen
+  - Nr. 21: Das Wort „LÄCHELN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Lächeln, lächeln → Lösung: Verb, lächeln
+  - Nr. 22: Das Wort „ERFOLGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: erfolglos, Erfolglos → Lösung: Adjektiv, erfolglos
+  - Nr. 23: Das Wort „GESUNDHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: gesundheit, Gesundheit → Lösung: Nomen, Gesundheit
+  - Nr. 24: Das Wort „KINDISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: kindisch, Kindisch → Lösung: Adjektiv, kindisch
+  - Nr. 25: Das Wort „SAUBERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sauberkeit, sauberkeit → Lösung: Nomen, Sauberkeit
+  - Nr. 26: Das Wort „HALBIEREN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: halbieren, Halbieren → Lösung: Verb, halbieren
+  - Nr. 27: Das Wort „ZEUGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: zeugnis, Zeugnis → Lösung: Nomen, Zeugnis
   - Nr. 28: Das Wort „FREUNDLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freundlich, freundlich → Lösung: Adjektiv, freundlich
-  - Nr. 29: Das Wort „WOHNUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Wohnung, wohnung → Lösung: Nomen, Wohnung
-  - Nr. 30: Das Wort „KINDISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Kindisch, kindisch → Lösung: Adjektiv, kindisch
-  - Nr. 31: Das Wort „ESSBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: essbar, Essbar → Lösung: Adjektiv, essbar
-  - Nr. 32: Das Wort „SORGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sorglos, sorglos → Lösung: Adjektiv, sorglos
-  - Nr. 33: Das Wort „TRINKBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: trinkbar, Trinkbar → Lösung: Adjektiv, trinkbar
-  - Nr. 34: Das Wort „ZEUGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Zeugnis, zeugnis → Lösung: Nomen, Zeugnis
-  - Nr. 35: Das Wort „SAUBERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Sauberkeit, sauberkeit → Lösung: Nomen, Sauberkeit
-  - Nr. 36: Das Wort „MANNSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Mannschaft, mannschaft → Lösung: Nomen, Mannschaft
-  - Nr. 37: Das Wort „HERZLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Herzlich, herzlich → Lösung: Adjektiv, herzlich
-  - Nr. 38: Das Wort „LUSTIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: lustig, Lustig → Lösung: Adjektiv, lustig
-  - Nr. 39: Das Wort „GESUNDHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Gesundheit, gesundheit → Lösung: Nomen, Gesundheit
-  - Nr. 40: Das Wort „FREUNDSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freundschaft, Freundschaft → Lösung: Nomen, Freundschaft
+  - Nr. 29: Das Wort „MEINUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Meinung, meinung → Lösung: Nomen, Meinung
+  - Nr. 30: Das Wort „ÄNGSTIGEN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Ängstigen, ängstigen → Lösung: Verb, ängstigen
+  - Nr. 31: Das Wort „TRINKBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: trinkbar, Trinkbar → Lösung: Adjektiv, trinkbar
+  - Nr. 32: Das Wort „REINIGEN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: reinigen, Reinigen → Lösung: Verb, reinigen
+  - Nr. 33: Das Wort „HALBIEREN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Halbieren, halbieren → Lösung: Verb, halbieren
+  - Nr. 34: Das Wort „HEITERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Heiterkeit, heiterkeit → Lösung: Nomen, Heiterkeit
+  - Nr. 35: Das Wort „ESSBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Essbar, essbar → Lösung: Adjektiv, essbar
+  - Nr. 36: Das Wort „LÄCHELN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: lächeln, Lächeln → Lösung: Verb, lächeln
+  - Nr. 37: Das Wort „WOHNUNG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Wohnung, wohnung → Lösung: Nomen, Wohnung
+  - Nr. 38: Das Wort „STÜRMISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Stürmisch, stürmisch → Lösung: Adjektiv, stürmisch
+  - Nr. 39: Das Wort „KRÄUSELN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: kräuseln, Kräuseln → Lösung: Verb, kräuseln
+  - Nr. 40: Das Wort „ERFOLGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Erfolglos, erfolglos → Lösung: Adjektiv, erfolglos
+  - Nr. 41: Das Wort „SORGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sorglos, Sorglos → Lösung: Adjektiv, sorglos
+  - Nr. 42: Das Wort „LUSTIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Lustig, lustig → Lösung: Adjektiv, lustig
+  - Nr. 43: Das Wort „EREIGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Ereignis, ereignis → Lösung: Nomen, Ereignis
+  - Nr. 44: Das Wort „SAUBERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sauberkeit, Sauberkeit → Lösung: Nomen, Sauberkeit
+  - Nr. 45: Das Wort „MANNSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Mannschaft, mannschaft → Lösung: Nomen, Mannschaft
+  - Nr. 46: Das Wort „SONNIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sonnig, Sonnig → Lösung: Adjektiv, sonnig
+  - Nr. 47: Das Wort „KINDISCH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Kindisch, kindisch → Lösung: Adjektiv, kindisch
+  - Nr. 48: Das Wort „FREIHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freiheit, Freiheit → Lösung: Nomen, Freiheit
+  - Nr. 49: Das Wort „BUCHSTABIEREN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Buchstabieren, buchstabieren → Lösung: Verb, buchstabieren
+  - Nr. 50: Das Wort „GESUNDHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Gesundheit, gesundheit → Lösung: Nomen, Gesundheit
+  - Nr. 51: Das Wort „FREUNDSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freundschaft, Freundschaft → Lösung: Nomen, Freundschaft
+  - Nr. 52: Das Wort „HERZLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Herzlich, herzlich → Lösung: Adjektiv, herzlich
 
 ### Aufgabe bauen
 
@@ -152,71 +166,71 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 - Link zu Nummer n: `../?bauen=n&via=tutor#bauen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, keine, un, be. Nachsilbe oder Ende: keine, lich, en, schaft. → Lösung: die Freundschaft
-  - Nr. 2: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, un, ver. Nachsilbe oder Ende: heit, keine, n, ung. → Lösung: unsicher
-  - Nr. 3: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, keine, ver, un. Nachsilbe oder Ende: n, ung, keine, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 4: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, be, an. Nachsilbe oder Ende: schaft, lich, en, keine. → Lösung: die Freundschaft
+  - Nr. 2: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, un, an. Nachsilbe oder Ende: lich, keine, en, schaft. → Lösung: freundlich, unfreundlich
+  - Nr. 3: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, an, un. Nachsilbe oder Ende: en, schaft, keine, lich. → Lösung: befreunden, anfreunden
+  - Nr. 4: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ab, ver. Nachsilbe oder Ende: ung, heit, n, keine. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 5: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ver, ab, keine. Nachsilbe oder Ende: heit, ung, n, keine. → Lösung: unsicher
   - Nr. 6: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, ab, un, keine. Nachsilbe oder Ende: heit, n, ung, keine. → Lösung: sichern, absichern, versichern
-  - Nr. 7: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, un, keine, an. Nachsilbe oder Ende: lich, en, schaft, keine. → Lösung: die Freundschaft
-  - Nr. 8: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, un, keine, ab. Nachsilbe oder Ende: keine, heit, n, ung. → Lösung: unsicher
-  - Nr. 9: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ver, ab. Nachsilbe oder Ende: heit, keine, n, ung. → Lösung: sichern, absichern, versichern
+  - Nr. 7: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, un, keine, miss. Nachsilbe oder Ende: lich, los, en, keine. → Lösung: das Unglück
+  - Nr. 8: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: miss, un, keine, be. Nachsilbe oder Ende: keine, lich, los, en. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 9: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, miss, be. Nachsilbe oder Ende: lich, keine, los, en. → Lösung: glücken, beglücken, missglücken
   - Nr. 10: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, be, keine, an. Nachsilbe oder Ende: keine, lich, schaft, en. → Lösung: die Freundschaft
-  - Nr. 11: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, un, keine, ver. Nachsilbe oder Ende: heit, keine, ung, n. → Lösung: unsicher
-  - Nr. 12: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, un, ver, keine. Nachsilbe oder Ende: n, keine, heit, ung. → Lösung: sichern, absichern, versichern
-  - Nr. 13: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, keine, an, be. Nachsilbe oder Ende: lich, keine, en, schaft. → Lösung: die Freundschaft
+  - Nr. 11: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, un, keine, an. Nachsilbe oder Ende: lich, keine, schaft, en. → Lösung: freundlich, unfreundlich
+  - Nr. 12: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, un, an, keine. Nachsilbe oder Ende: en, keine, lich, schaft. → Lösung: befreunden, anfreunden
+  - Nr. 13: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, keine, ver, ab. Nachsilbe oder Ende: heit, keine, n, ung. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 14: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, un, keine, ab. Nachsilbe oder Ende: heit, keine, ung, n. → Lösung: unsicher
   - Nr. 15: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, un, ab, keine. Nachsilbe oder Ende: keine, ung, n, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 16: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, an, un. Nachsilbe oder Ende: schaft, keine, en, lich. → Lösung: die Freundschaft
-  - Nr. 17: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, ver, un, keine. Nachsilbe oder Ende: keine, ung, n, heit. → Lösung: unsicher
-  - Nr. 18: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ver, ab. Nachsilbe oder Ende: heit, keine, ung, n. → Lösung: sichern, absichern, versichern
+  - Nr. 16: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, miss, un. Nachsilbe oder Ende: en, keine, los, lich. → Lösung: das Unglück
+  - Nr. 17: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, miss, un, keine. Nachsilbe oder Ende: keine, en, los, lich. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 18: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, miss, be. Nachsilbe oder Ende: lich, keine, en, los. → Lösung: glücken, beglücken, missglücken
   - Nr. 19: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, be, keine, an. Nachsilbe oder Ende: lich, schaft, keine, en. → Lösung: die Freundschaft
-  - Nr. 20: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, ver, un. Nachsilbe oder Ende: heit, keine, n, ung. → Lösung: unsicher
-  - Nr. 21: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, un, ver, keine. Nachsilbe oder Ende: ung, keine, heit, n. → Lösung: sichern, absichern, versichern
-  - Nr. 22: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, an, be. Nachsilbe oder Ende: lich, keine, schaft, en. → Lösung: die Freundschaft
+  - Nr. 20: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, an, un. Nachsilbe oder Ende: lich, keine, en, schaft. → Lösung: freundlich, unfreundlich
+  - Nr. 21: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, un, an, keine. Nachsilbe oder Ende: schaft, keine, lich, en. → Lösung: befreunden, anfreunden
+  - Nr. 22: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ver, ab. Nachsilbe oder Ende: heit, keine, ung, n. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 23: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ver, ab. Nachsilbe oder Ende: heit, ung, n, keine. → Lösung: unsicher
   - Nr. 24: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, keine, un, ver. Nachsilbe oder Ende: keine, ung, n, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 25: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, an, be, un. Nachsilbe oder Ende: schaft, keine, en, lich. → Lösung: die Freundschaft
-  - Nr. 26: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, un, ver. Nachsilbe oder Ende: heit, n, ung, keine. → Lösung: unsicher
-  - Nr. 27: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, un, ver. Nachsilbe oder Ende: keine, n, heit, ung. → Lösung: sichern, absichern, versichern
+  - Nr. 25: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, miss, be, un. Nachsilbe oder Ende: en, keine, los, lich. → Lösung: das Unglück
+  - Nr. 26: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, un, miss. Nachsilbe oder Ende: lich, los, en, keine. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 27: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, un, miss. Nachsilbe oder Ende: keine, los, lich, en. → Lösung: glücken, beglücken, missglücken
   - Nr. 28: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, keine, un, be. Nachsilbe oder Ende: en, keine, lich, schaft. → Lösung: die Freundschaft
-  - Nr. 29: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ver, ab, un. Nachsilbe oder Ende: heit, ung, n, keine. → Lösung: unsicher
-  - Nr. 30: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, ver, un. Nachsilbe oder Ende: ung, keine, n, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 31: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, un, keine, be. Nachsilbe oder Ende: schaft, en, keine, lich. → Lösung: die Freundschaft
+  - Nr. 29: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, an, be, un. Nachsilbe oder Ende: lich, schaft, en, keine. → Lösung: freundlich, unfreundlich
+  - Nr. 30: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, an, un. Nachsilbe oder Ende: schaft, keine, en, lich. → Lösung: befreunden, anfreunden
+  - Nr. 31: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, un, keine, ab. Nachsilbe oder Ende: ung, n, keine, heit. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 32: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, keine, un, ver. Nachsilbe oder Ende: n, heit, ung, keine. → Lösung: unsicher
   - Nr. 33: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, ver, un, keine. Nachsilbe oder Ende: n, keine, heit, ung. → Lösung: sichern, absichern, versichern
-  - Nr. 34: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, an, un. Nachsilbe oder Ende: schaft, keine, lich, en. → Lösung: die Freundschaft
-  - Nr. 35: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, ver, keine, un. Nachsilbe oder Ende: ung, keine, n, heit. → Lösung: unsicher
-  - Nr. 36: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ver, ab, un. Nachsilbe oder Ende: heit, ung, n, keine. → Lösung: sichern, absichern, versichern
+  - Nr. 34: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, miss, un. Nachsilbe oder Ende: en, keine, lich, los. → Lösung: das Unglück
+  - Nr. 35: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, miss, keine, un. Nachsilbe oder Ende: en, keine, los, lich. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 36: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, miss, be, un. Nachsilbe oder Ende: lich, en, los, keine. → Lösung: glücken, beglücken, missglücken
   - Nr. 37: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, un, an. Nachsilbe oder Ende: schaft, keine, en, lich. → Lösung: die Freundschaft
-  - Nr. 38: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ab, ver. Nachsilbe oder Ende: ung, keine, heit, n. → Lösung: unsicher
-  - Nr. 39: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, keine, ab, un. Nachsilbe oder Ende: keine, n, ung, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 40: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, un, be, keine. Nachsilbe oder Ende: keine, en, lich, schaft. → Lösung: die Freundschaft
+  - Nr. 38: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, be, an. Nachsilbe oder Ende: schaft, keine, lich, en. → Lösung: freundlich, unfreundlich
+  - Nr. 39: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, keine, be, un. Nachsilbe oder Ende: keine, en, schaft, lich. → Lösung: befreunden, anfreunden
+  - Nr. 40: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, un, ab, keine. Nachsilbe oder Ende: keine, n, heit, ung. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 41: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ab, keine, ver. Nachsilbe oder Ende: n, keine, ung, heit. → Lösung: unsicher
   - Nr. 42: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, ver, un. Nachsilbe oder Ende: keine, heit, n, ung. → Lösung: sichern, absichern, versichern
-  - Nr. 43: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, be, keine, un. Nachsilbe oder Ende: schaft, lich, keine, en. → Lösung: die Freundschaft
-  - Nr. 44: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ab, keine, ver. Nachsilbe oder Ende: n, keine, heit, ung. → Lösung: unsicher
-  - Nr. 45: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ver, ab, un, keine. Nachsilbe oder Ende: ung, heit, keine, n. → Lösung: sichern, absichern, versichern
+  - Nr. 43: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: miss, be, keine, un. Nachsilbe oder Ende: en, lich, keine, los. → Lösung: das Unglück
+  - Nr. 44: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, be, keine, miss. Nachsilbe oder Ende: los, keine, lich, en. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 45: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: miss, be, un, keine. Nachsilbe oder Ende: en, lich, keine, los. → Lösung: glücken, beglücken, missglücken
   - Nr. 46: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, keine, be, un. Nachsilbe oder Ende: keine, schaft, lich, en. → Lösung: die Freundschaft
-  - Nr. 47: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ver, ab. Nachsilbe oder Ende: heit, n, keine, ung. → Lösung: unsicher
-  - Nr. 48: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, an, keine, be. Nachsilbe oder Ende: keine, en, lich, schaft. → Lösung: die Freundschaft
+  - Nr. 47: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, an, be. Nachsilbe oder Ende: lich, en, keine, schaft. → Lösung: freundlich, unfreundlich
+  - Nr. 48: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ver, keine, ab. Nachsilbe oder Ende: keine, n, heit, ung. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 49: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ver, keine, ab. Nachsilbe oder Ende: ung, keine, n, heit. → Lösung: unsicher
   - Nr. 50: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ver, keine, ab. Nachsilbe oder Ende: n, keine, heit, ung. → Lösung: sichern, absichern, versichern
-  - Nr. 51: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, an, keine, un. Nachsilbe oder Ende: en, keine, lich, schaft. → Lösung: die Freundschaft
-  - Nr. 52: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, keine, un, ver. Nachsilbe oder Ende: heit, keine, ung, n. → Lösung: unsicher
-  - Nr. 53: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, keine, ver, un. Nachsilbe oder Ende: ung, keine, heit, n. → Lösung: sichern, absichern, versichern
+  - Nr. 51: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, miss, keine, un. Nachsilbe oder Ende: los, keine, lich, en. → Lösung: das Unglück
+  - Nr. 52: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, un, miss. Nachsilbe oder Ende: lich, keine, en, los. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 53: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, keine, miss, un. Nachsilbe oder Ende: en, keine, lich, los. → Lösung: glücken, beglücken, missglücken
   - Nr. 54: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, un, keine, be. Nachsilbe oder Ende: schaft, en, lich, keine. → Lösung: die Freundschaft
-  - Nr. 55: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ver, keine, ab. Nachsilbe oder Ende: n, keine, ung, heit. → Lösung: unsicher
-  - Nr. 56: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, un, ver. Nachsilbe oder Ende: ung, n, keine, heit. → Lösung: sichern, absichern, versichern
-  - Nr. 57: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, an, un. Nachsilbe oder Ende: lich, schaft, keine, en. → Lösung: die Freundschaft
+  - Nr. 55: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, an, keine, be. Nachsilbe oder Ende: en, keine, schaft, lich. → Lösung: freundlich, unfreundlich
+  - Nr. 56: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, be, un, an. Nachsilbe oder Ende: schaft, en, keine, lich. → Lösung: befreunden, anfreunden
+  - Nr. 57: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, ab, ver, un. Nachsilbe oder Ende: heit, ung, keine, n. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 58: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, ver, keine, un. Nachsilbe oder Ende: ung, heit, n, keine. → Lösung: unsicher
   - Nr. 59: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ab, keine, ver. Nachsilbe oder Ende: heit, keine, n, ung. → Lösung: sichern, absichern, versichern
-  - Nr. 60: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: an, un, be, keine. Nachsilbe oder Ende: schaft, keine, en, lich. → Lösung: die Freundschaft
-  - Nr. 61: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ab, ver, keine. Nachsilbe oder Ende: n, keine, ung, heit. → Lösung: unsicher
-  - Nr. 62: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, ab, ver. Nachsilbe oder Ende: n, ung, heit, keine. → Lösung: sichern, absichern, versichern
+  - Nr. 60: Baue ein Nomen mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: miss, un, be, keine. Nachsilbe oder Ende: en, keine, los, lich. → Lösung: das Unglück
+  - Nr. 61: Baue ein Adjektiv mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, be, miss, keine. Nachsilbe oder Ende: los, keine, en, lich. → Lösung: glücklich, unglücklich, glücklos
+  - Nr. 62: Baue ein Verb mit dem Stamm „Glück“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, un, be, miss. Nachsilbe oder Ende: los, en, lich, keine. → Lösung: glücken, beglücken, missglücken
   - Nr. 63: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: keine, an, un, be. Nachsilbe oder Ende: en, keine, schaft, lich. → Lösung: die Freundschaft
-  - Nr. 64: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, ab, ver, keine. Nachsilbe oder Ende: keine, heit, ung, n. → Lösung: unsicher
-  - Nr. 65: Baue ein Verb mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, keine, ab, ver. Nachsilbe oder Ende: n, ung, heit, keine. → Lösung: sichern, absichern, versichern
-  - Nr. 66: Baue ein Nomen mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: be, an, keine, un. Nachsilbe oder Ende: schaft, en, keine, lich. → Lösung: die Freundschaft
+  - Nr. 64: Baue ein Adjektiv mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, be, an, keine. Nachsilbe oder Ende: keine, lich, schaft, en. → Lösung: freundlich, unfreundlich
+  - Nr. 65: Baue ein Verb mit dem Stamm „Freund“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: un, keine, be, an. Nachsilbe oder Ende: en, schaft, lich, keine. → Lösung: befreunden, anfreunden
+  - Nr. 66: Baue ein Nomen mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, ver, keine, un. Nachsilbe oder Ende: ung, n, keine, heit. → Lösung: die Sicherheit, die Unsicherheit, die Sicherung, die Versicherung, die Absicherung
   - Nr. 67: Baue ein Adjektiv mit dem Stamm „sicher“. Nimm mindestens eine Vorsilbe oder Nachsilbe dazu. Vorsilbe: ab, un, keine, ver. Nachsilbe oder Ende: keine, heit, ung, n. → Lösung: unsicher
 
 ### Aufgabe nach-gebaut

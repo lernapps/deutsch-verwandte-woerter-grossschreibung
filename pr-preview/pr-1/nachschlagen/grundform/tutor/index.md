@@ -51,13 +51,13 @@ Zu einer Wortform die Grundform bilden, unter der du sie im Wörterbuch findest.
 
 Welche Frage führt zur Grundform?:
 - Wortart | So geht es
-- Verb | „wir …“: wir gehen
+- Verb | „wir …“ in der Gegenwart: heute gehen wir
 - Nomen | Einzahl: ein Haus
 - Adjektiv | ohne Vergleich: größer → groß, besser → gut
 
 **Merke: Merke**
 
-Verben: **wir** davorsetzen. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß).
+Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß).
 
 **Beispiel: Beispiel und Gegenbeispiel**
 

@@ -42,7 +42,7 @@ Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt.
 
 ### Verlängern
 
-Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe).
+Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k), auch vor einem t (liegt, liegen). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe).
 
 ### Ableiten
 
@@ -68,7 +68,7 @@ Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch
 
 ### das oder dass?
 
-„das“ ist Artikel oder Pronomen: Man kann „dieses“, „jenes“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“.
+„das“ ist Artikel oder Pronomen: Man kann „dieses“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“.
 
 ## Nachschlagen
 

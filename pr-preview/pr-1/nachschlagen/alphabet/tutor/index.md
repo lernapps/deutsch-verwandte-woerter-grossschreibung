@@ -57,13 +57,13 @@ Welcher Buchstabe entscheidet?:
 
 **Merke: Merke**
 
-Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u.
+Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule).
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
 **Beispiel:** Stadt, Stall, Stein: Sta vor Ste.
 
-**Gegenbeispiel:** Ein kürzeres Wort steht nicht automatisch vorn: „Zug“ kommt nach „Zelt“.
+**Gegenbeispiel:** Ein langes Wort steht nicht automatisch hinten: „Zahnbürste“ steht vor „Zug“.
 
 **Typischer Fehler:** nur auf den ersten Buchstaben achten.
 

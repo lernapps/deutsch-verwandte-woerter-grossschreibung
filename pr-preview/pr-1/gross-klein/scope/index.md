@@ -14,7 +14,7 @@ Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch
 
 ## das oder dass?
 
-„das“ ist Artikel oder Pronomen: Man kann „dieses“, „jenes“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“.
+„das“ ist Artikel oder Pronomen: Man kann „dieses“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“.
 
 ## Gehört nicht dazu
 

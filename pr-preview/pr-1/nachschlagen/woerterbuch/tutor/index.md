@@ -49,6 +49,8 @@ Mit den Leitwörtern suchen und einen Wörterbucheintrag lesen.
 
 ### Ein Eintrag
 
+- **Leitwörter**: Die Wörter ganz oben auf der Seite: das erste und das letzte Wort, das auf ihr steht.
+
 Was verrät dir ein Eintrag?:
 - Teil des Eintrags | Bedeutung
 - Baum, der; Bäu|me | Schreibung, Artikel, Mehrzahl

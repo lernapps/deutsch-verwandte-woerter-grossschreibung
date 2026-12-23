@@ -57,7 +57,7 @@ Wie machst du die Wörter länger?:
 
 **Merke: Merke**
 
-Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst.
+Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
@@ -172,12 +172,12 @@ Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länge
 
 ### Aufgabe wald
 
-- Aufgabe: Tim schreibt „Er sinkt“ mit g, weil man am Ende so etwas wie g hört. Welches längere Wort beweist, was richtig ist?
+- Aufgabe: Lea ist bei „sie schreibt“ unsicher: b oder p? Welches Wort beweist es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wir singen – „singen“ ist ein anderes Wort: Es verlängert „sinken“ nicht.
-  - ✗ der Sinn – „der Sinn“ hat einen anderen Stamm.
-  - ✓ wir sinken – Du hörst deutlich nk, also „sinkt“.
-- Lösung: wir sinken
+  - ✗ die Schrift – In „Schrift“ steht ein f. Du hörst weder b noch p.
+  - ✗ er schrie – „schrie“ gehört zu „schreien“, einem anderen Verb.
+  - ✓ wir schreiben – Du hörst deutlich ein b.
+- Lösung: wir schreiben
 - Erklärung: Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet.
 - Link: [../?via=tutor#wald](../?via=tutor#wald)

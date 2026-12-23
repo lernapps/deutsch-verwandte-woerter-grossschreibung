@@ -55,8 +55,11 @@ Welche Probe gehört zu welchem Fehler?:
 - das oder dass | Ersatzprobe
 - Wortende | Verlängern
 - ä oder e | Ableiten
-- Vokal, s-Laut | deutlich sprechen
+- langer oder kurzer Vokal | deutlich sprechen
+- s-Laut | sprechen, verlängern
 - Merkwort | nachschlagen
+
+**Langer Vokal:** klingt gedehnt, oft mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
 
 **Merke: Merke**
 
@@ -82,7 +85,7 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 
 ### Aufgabe art-erst
 
-- Aufgabe: „Der Wal_“ wurde als „Walt“ geschrieben. Welche Probe hätte geholfen?
+- Aufgabe: Jemand hat „Walt“ statt „Wald“ geschrieben. Welche Probe hätte geholfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Artikelprobe – Die Artikelprobe sagt, ob ein Wort groß wird, nicht welcher Buchstabe am Ende steht.

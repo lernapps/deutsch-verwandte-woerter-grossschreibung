@@ -51,12 +51,12 @@ Mit der Ersatzprobe das und dass unterscheiden.
 
 Welches Wort passt an die Stelle?:
 - Passt ein Ersatz? | Schreibung
-- dieses, jenes oder welches passt | das
+- dieses oder welches passt | das
 - keines passt | dass
 
 **Merke: Merke**
 
-Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer.
+Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. „das“ ist Artikel oder Pronomen, „dass“ ist eine Konjunktion. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 

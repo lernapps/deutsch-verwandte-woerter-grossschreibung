@@ -55,9 +55,11 @@ Was macht die Vorsilbe mit „schreiben“?:
 - abschreiben | etwas, das schon dasteht, übertragen
 - aufschreiben | auf einen Zettel schreiben
 
+- **Ableitung**: Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er.
+
 **Merke: Merke**
 
-Die Vorsilbe ändert die Bedeutung. Am Stamm und seiner Schreibung ändert sich nichts: **schreib** bleibt **schreib**.
+Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**.
 
 **Beispiel: Achtung**
 

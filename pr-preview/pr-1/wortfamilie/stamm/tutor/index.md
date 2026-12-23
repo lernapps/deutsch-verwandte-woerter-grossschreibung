@@ -53,6 +53,8 @@ Den Stamm eines Wortes finden und Vorsilben, Nachsilben und Endungen abtrennen.
 
 - **Nachsilbe**: Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten.
 
+Alle Wörter mit demselben Stamm bilden eine **Wortfamilie**, zum Beispiel spielen, Spieler, verspielt.
+
 Welche Teile stecken in diesen Wörtern?:
 - Wort | Vorsilbe | Stamm und Rest
 - abfahren | ab | fahr + en
@@ -67,7 +69,7 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 
 **Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.
 
-**Gegenbeispiel:** „Gans“ fängt nicht mit der Vorsilbe „ga“ an. Ein paar Buchstaben allein machen noch keine Vorsilbe.
+**Gegenbeispiel:** „Geld“ fängt mit „Ge“ an, aber der Rest „ld“ ist kein Stamm. Also ist „Ge“ hier keine Vorsilbe.
 
 **Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen.
 

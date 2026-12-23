@@ -57,7 +57,7 @@ Was schreibst du groß?:
 
 **Merke: Merke**
 
-Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst.
+Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst (die Artikelprobe, die du gleich genauer übst). Wörter mit -heit, -keit oder -ung sind auch Nomen.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
