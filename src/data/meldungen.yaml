@@ -114,3 +114,55 @@
 - { id: bau.nach.gross, text: "Die Wortart stimmt. Ein Nomen schreibst du groß." }
 - { id: bau.nach.klein, text: "Die Wortart stimmt. Ein Adjektiv schreibst du klein." }
 - { id: bau.fehlt.nachsilbe, text: "Wähl die Wortart und die Schreibung." }
+# Proben (K-03)
+- { id: probe.titel, text: "Die Probe" }
+- { id: schluss.titel, text: "Was kommt in die Lücke?" }
+- { id: probe.luecke, text: "Lücke " }
+- { id: probe.fehlt, text: "Führe zuerst die Probe aus: Wähl ein Ergebnis." }
+- { id: schluss.fehlt, text: "Wähl noch, was in die Lücke kommt." }
+- {
+    id: auftrag.probe.verlaengern,
+    text: "Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger.",
+  }
+- { id: frage.probe.verlaengern, text: "Welche längere Form sagt man wirklich?" }
+- {
+    id: hinweis.probe.verlaengern,
+    text: "Sprich beide Formen laut: Welche gibt es? Die Probe muss dasselbe Wort verlängern.",
+  }
+- {
+    id: schluss.falsch.verlaengern,
+    text: "Die Probe stimmt. Hör in der längeren Form genau auf den Buchstaben vor der Endung.",
+  }
+- { id: auftrag.probe.ableiten, text: "Such ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu." }
+- { id: frage.probe.ableiten, text: "Welches Wort ist verwandt?" }
+- {
+    id: hinweis.probe.ableiten,
+    text: "Ein Wort ist nur verwandt, wenn Stamm und Bedeutung passen. Gleicher Klang reicht nicht. Gibt es überhaupt eins?",
+  }
+- {
+    id: schluss.falsch.ableiten,
+    text: "Die Probe stimmt. Mit verwandtem a oder au schreibst du ä oder äu, ohne e oder eu.",
+  }
+- {
+    id: auftrag.probe.ersetzen-das,
+    text: "das oder dass? Setz statt der Lücke „dieses“ oder „welches“ ein und prüfe, ob der Satz noch stimmt.",
+  }
+- { id: frage.probe.ersetzen-das, text: "Was passt an die Stelle?" }
+- {
+    id: hinweis.probe.ersetzen-das,
+    text: "Lies den Satz mit „dieses“ und mit „welches“. Ergibt eines Sinn? Nach „Ich glaube, …“ passt keins.",
+  }
+- {
+    id: schluss.falsch.ersetzen-das,
+    text: "Die Probe stimmt. Passt ein Ersatzwort, schreibst du das; passt keins, schreibst du dass.",
+  }
+# Lückensätze
+- {
+    id: luecken.auftrag,
+    text: "Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen.",
+  }
+- { id: luecken.nummer, text: "Lücke {n}" }
+- { id: luecken.fehlt, text: "Ergänze jede Lücke." }
+- { id: luecken.probe.v, text: "„{wort}“: Mach das Wort länger (Mehrzahl, „wir …“ oder „ein …es“) und hör genau hin." }
+- { id: luecken.probe.a, text: "„{wort}“: Gibt es ein verwandtes Wort mit a oder au? Dann ä oder äu." }
+- { id: luecken.mehrere, text: "{anzahl} Lücken stimmen noch nicht. Zum Beispiel:" }

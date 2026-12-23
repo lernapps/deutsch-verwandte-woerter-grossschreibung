@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verlängern
+description: "Am Wortende die richtige Schreibung finden, indem du das Wort länger machst."
+competencies: [verlaengern-und-ableiten]
+scope: "Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was hörst du?
+    blocks:
+      - type: single-choice
+        id: hoeren
+        text: "„Berg“ klingt am Ende wie k. Wie prüfst du, was du schreibst?"
+        options:
+          - text: "Ich sage das Wort lauter."
+            correct: false
+            info: "Auch laut klingt das Ende wie k. Du musst den Buchstaben hörbar machen."
+          - text: "Ich schreibe, was ich höre."
+            correct: false
+            info: "Dann stünde „Berk“. Am Wortende hört man oft nicht den richtigen Buchstaben."
+          - text: "Ich sage „die Berge“."
+            correct: true
+            info: "In „Berge“ hörst du das g deutlich."
+        explanation: "Verlängern macht den Buchstaben hörbar."
+  - type: section
+    id: regel
+    title: So verlängerst du
+    blocks:
+      - type: table
+        caption: Wie machst du die Wörter länger?
+        header: [Wortart, So verlängerst du, Beispiel]
+        rows:
+          - ["Nomen", "Mehrzahl", "der Hund, die Hunde"]
+          - ["Adjektiv", "ein + Nomen", "gelb, ein gelbes Auto"]
+          - ["Verb", "wir …", "lobt, wir loben"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Ist am Ende **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst. Er bleibt in allen verwandten Formen gleich."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Wal_“: die Wälder, also **d**: Wald.\n\n**Gegenbeispiel:** „Geschwind“ hat keine Mehrzahl. Dann hilft ein verwandtes Wort: „geschwinde“, also d.\n\n**Typischer Fehler:** nach dem Klang schreiben: *der Hunt*."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: verlaengern
+        component: WortProbe
+        props:
+          probe: verlaengern
+          saetze: { data: proben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: { ergebnis: "e0", schluss: "k" }
+              seed: 1
+          rejected:
+            - answer: { ergebnis: "", schluss: "" }
+              seed: 1
+      - type: matching
+        id: partner
+        text: "Ordne jedem Wort die Form zu, die du zum Prüfen brauchst."
+        pairs:
+          - { left: "der Kor_", right: die Körbe }
+          - { left: "das Bil_", right: die Bilder }
+          - { left: "er lie_t", right: wir liegen }
+          - { left: "star_", right: eine starke Ameise }
+        explanation: "Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark."
+      - type: single-choice
+        id: wald
+        text: "„Der Wal_ ist groß.“ Welche Probe führt zum Ziel?"
+        options:
+          - text: "die Wälder"
+            correct: true
+            info: "Du hörst deutlich ein d."
+          - text: "die Wahl"
+            correct: false
+            info: "„die Wahl“ ist ein anderes Wort und verlängert „Wald“ nicht."
+          - text: "der Wal"
+            correct: false
+            info: "„der Wal“ ist ein Tier. Es ist nicht dasselbe Wort."
+        explanation: "Verlängern geht nur mit demselben Wort."

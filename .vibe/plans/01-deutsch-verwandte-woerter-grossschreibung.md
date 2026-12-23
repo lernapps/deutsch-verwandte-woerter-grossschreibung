@@ -184,7 +184,7 @@ page, which a link. -->
       Creator: Orchestrator: Ja, bau alle Seiten nach diesem Muster. Ich habe die Musterseite als Lernender angesehen. Aufbau und Steigerung stimmen.
 - [x] Kapitel 1: recap, stamm, vorsilben, nachsilben (Wortnetz bauen), open-task
 - [x] Kapitel 2: recap, zerlegen, zusammensetzen (Wortbau)
-- [ ] Kapitel 3: verlaengern, ableiten, lueckensaetze (WortProbe-Kopie + 2 Proben)
+- [x] Kapitel 3: verlaengern, ableiten, lueckensaetze (WortProbe-Kopie + 2 Proben)
 - [ ] Kapitel 4: recap, grossschreiben, artikelprobe, das-oder-dass (Grossschreibung, Satzbaukasten, ersetzen-das)
 - [ ] Kapitel 5: recap, alphabet, grundform, woerterbuch, rechtschreibhilfe (Woerterbuchseite)
 - [ ] Kapitel 6: recap, fehler-finden, kartei (Fehlerkartei)

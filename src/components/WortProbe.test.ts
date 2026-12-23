@@ -1,0 +1,33 @@
+// WortProbe: jede Probe mit vielen Seeds. Die Lösung besteht, ein falscher Schluss nicht, jede Meldung ist fertig.
+import { expect, test } from "vite-plus/test";
+import { parse } from "yaml";
+import meldungen from "../data/meldungen.yaml?raw";
+import proben from "../data/proben.yaml?raw";
+import { check, generate, reason, solution, wrong, type Props, type Satz } from "./WortProbe.ts";
+
+const saetze: Satz[] = parse(proben);
+const texte = parse(meldungen);
+
+test("jeder Satz hat genau eine Lücke und verschiedene Angebote", () => {
+  for (const s of saetze) {
+    expect(s.satz.split("_"), s.id).toHaveLength(2);
+    expect(new Set(s.wahl).size, s.id).toBe(s.wahl.length);
+    expect(new Set(s.versuche).size, s.id).toBe(s.versuche.length);
+  }
+});
+
+for (const probe of ["verlaengern", "ableiten", "ersetzen-das"]) {
+  test(`${probe}: 100 Aufgaben`, () => {
+    const p: Props = { probe, saetze, texte };
+    for (let seed = 1; seed <= 100; seed++) {
+      const t = generate(seed, p);
+      expect(check(t, solution(t))).toBe(true);
+      expect(check(t, wrong(t))).toBe(false);
+      for (const a of [wrong(t), { ergebnis: "e1", schluss: t.schluss }]) {
+        const m = reason(t, a, p);
+        expect(m).toBeTruthy();
+        expect(m).not.toMatch(/probe\.|\{/);
+      }
+    }
+  });
+}
