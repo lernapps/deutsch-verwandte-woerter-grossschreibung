@@ -5,59 +5,71 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch.json, Status Entwurf), Bildungsstandards Deutsch laut
+Karte. Rechtschreibung: Amtliches Regelwerk 2024 (rechtschreibrat.com). Keine Jahrgangsstufe in Titeln oder Texten.
+Vorgabe: Issue lernapps/apps#1481 und die gemeinsamen Regeln des Epics lernapps/apps#488 (mit Nachträgen).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Kapitel `wortfamilie` (Strang `sprache`): Ich kann Wörter einer Wortfamilie am Stamm erkennen (`wortfamilie`:
+  Seiten stamm, familie). Ich kann Wörter aus Vorsilbe, Stamm und Nachsilbe bauen und die Wortart bestimmen
+  (`ableitung`: vorsilben, nachsilben).
+- Kapitel `zusammensetzung` (`sprache`): Ich kann Zusammensetzungen zerlegen, ihren Artikel bestimmen und bauen
+  (`zusammensetzung`: zerlegen, zusammensetzen).
+- Kapitel `verlaengern-ableiten` (`schreiben`): Ich kann durch Verlängern und Ableiten die Schreibung finden
+  (`verlaengern-und-ableiten`).
+- Kapitel `gross-klein` (`schreiben`): Ich kann groß- und kleinschreiben (`grossschreibung`) und das/dass mit der
+  Ersatzprobe unterscheiden (`das-und-dass`).
+- Kapitel `nachschlagen` (`schreiben`): Ich kann nach dem Alphabet ordnen, Grundformen bilden und im Wörterbuch
+  nachschlagen (`alphabet-und-grundform`, `im-woerterbuch-nachschlagen`).
+- Kapitel `fehleranalyse` (`schreiben`): Ich kann Fehler berichtigen und ordnen
+  (`rechtschreibfehler-analysieren`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Lernseite: Sektion `einstieg` (erst eine `single-choice` zum Ausprobieren), `regel` (Definition, Tabelle mit
+Frage in der Bildunterschrift, Kasten „Merke“, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht zu
+schwer). Die letzte Seite eines Kapitels endet mit einer `open-task` (Checkliste `points`, Musterlösung). Erste
+Seite eines Kapitels mit Vorwissen aus anderen Explainern: `recap`-Seite. Jede Seite hat `scope`. Muster:
+`src/wortfamilie/familie.yaml`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Anrede „du“, nur Deutsch. Fachwörter nach KMK: Nomen, Artikel, Verb, Adjektiv, Pronomen, Präposition, Konjunktion,
+Adverb; dazu Wortstamm, Wortfamilie, Vorsilbe, Nachsilbe, Endung, Zusammensetzung, Grundwort, Bestimmungswort,
+Probe, Leitwort. Ein Ding heißt auf allen Seiten gleich.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Feste `single-choice`: Pflichtübung jeder Seite, immer 3 Optionen aus demselben Wort, Satz oder Text, richtige
+  Stelle wechselt (`src/components/Loesungen.test.ts`). Jede `info` sagt, warum.
+- Eigene Bausteine (`src/components/`), jede Aufgabe aus Daten in `src/data/`, Texte für Kinder aus
+  `meldungen.yaml`: `Wortnetz` (verbinden, bauen; `wortfamilien.yaml`), `Wortbau` (Zusammensetzungen),
+  `WortProbe` (Verlängern, Ableiten, das/dass), `Grossschreibung`, `Satzbaukasten`, `Woerterbuchseite`,
+  `Fehlerkartei`.
+- Ein Generator lehnt nie eine richtige Lösung ab; ein Test prüft viele Seeds. Nichts Gesuchtes ist vormarkiert.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Keine Bilder. Nur Tabellen und die Darstellungen der Bausteine; Unterschiede nie nur durch Farbe (Muster der
+Linien, Text). Lesbar bei 360 px: höchstens drei Spalten.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalisierung, Wörterverzeichnis). DWDS
+(dwds.de, Etymologie) für jede falsche Antwort im Wortnetz: kein Wort, das etymologisch zum Stamm gehört
+(„Hantel“, „Handel“ gehören zu „Hand“).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Daten in `src/data/*.yaml` ergänzen (Format steht im Kopf der Datei). 2. Seite nach dem Muster anlegen, in
+`chapter.yaml` und ggf. `app.yaml` eintragen. 3. `scope` der App ergänzen. 4. `npx vp check --fix`,
+`npx vp build`, `npx vp test`, `npx --no -- lernapps check`. 5. Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Wortnetz: etwa halb richtige, halb fremde Wörter (vorher 5 von 6 richtig, zu leicht).
+- Fremde müssen glaubhaft klingen und am DWDS geprüft sein („schlaff“ ist mit „schlafen“ verwandt).
+- Keine leeren Zeichenketten in Datendateien: „-“ steht für keine.
