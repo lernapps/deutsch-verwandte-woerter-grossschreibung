@@ -8,9 +8,35 @@ Die App übt: Wortfamilie und Stamm. Sie zeigt Beispiele aus den Seiten und erfi
 
 Wiederholung: Wörter lassen sich in Bausteine zerlegen. Eine Vorsilbe steht vorn (ge-, ver-, un-), der Stamm trägt die Bedeutung, eine Nachsilbe oder Endung steht hinten (-er, -ung, -en). Beispiel: ver-kauf-en.
 
+### Den Wortstamm finden
+
+Der Wortstamm ist der Teil, der in verwandten Wörtern gleich bleibt. Vorsilben stehen davor (ab-, ge-, ver-), Nachsilben und Endungen dahinter (-er, -lich, -chen, -en). Der Stamm kann einen Umlaut bekommen (fahr, Fähr).
+
 ### Die Wortfamilie
 
 Eine Wortfamilie sind alle Wörter mit demselben Wortstamm und verwandter Bedeutung. Der Stamm kann sich leicht ändern (a zu ä: fahren, Fähre). Beispiele: fahren, Fahrt, Fahrer, Fähre, Gefährt, abfahren. Nicht dazu gehören Wörter, die nur ähnlich klingen: Farbe, Fahne. Verwandte Wörter schreibt man im Stamm gleich.
+
+### Vorsilben ändern die Bedeutung
+
+Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück- vor einem Verb ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren).
+
+### Nachsilben bestimmen die Wortart
+
+Nachsilben wie -heit, -keit, -ung, -schaft, -nis bilden Nomen (groß). Nachsilben wie -lich, -ig, -isch, -bar, -los bilden Adjektive (klein). Vorsilben, Stamm und Nachsilben werden zusammen geschrieben.
+
+## Zusammensetzungen
+
+### Das brauchst du hier
+
+Wiederholung: Nomen schreibt man groß und sie haben einen Artikel (der, die, das). Beispiele: der Hund, die Tür, das Haus.
+
+### Zusammensetzungen zerlegen
+
+Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-).
+
+### Wörter zusammensetzen
+
+Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: -n-, -s-, -e-, -en- oder keins. Man schreibt alles in einem Wort.
 
 ## Gehört nicht dazu
 

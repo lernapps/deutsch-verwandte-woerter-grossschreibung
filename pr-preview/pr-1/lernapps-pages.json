@@ -9,10 +9,50 @@
       "recap": "deutsch/silben-und-wortbausteine"
     },
     {
+      "path": "wortfamilie/stamm/",
+      "title": "Den Wortstamm finden",
+      "competencies": [
+        "wortfamilie"
+      ]
+    },
+    {
       "path": "wortfamilie/familie/",
       "title": "Die Wortfamilie",
       "competencies": [
         "wortfamilie"
+      ]
+    },
+    {
+      "path": "wortfamilie/vorsilben/",
+      "title": "Vorsilben ändern die Bedeutung",
+      "competencies": [
+        "ableitung"
+      ]
+    },
+    {
+      "path": "wortfamilie/nachsilben/",
+      "title": "Nachsilben bestimmen die Wortart",
+      "competencies": [
+        "ableitung"
+      ]
+    },
+    {
+      "path": "zusammensetzung/nomen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nomen-und-artikel"
+    },
+    {
+      "path": "zusammensetzung/zerlegen/",
+      "title": "Zusammensetzungen zerlegen",
+      "competencies": [
+        "zusammensetzung"
+      ]
+    },
+    {
+      "path": "zusammensetzung/zusammensetzen/",
+      "title": "Wörter zusammensetzen",
+      "competencies": [
+        "zusammensetzung"
       ]
     }
   ]

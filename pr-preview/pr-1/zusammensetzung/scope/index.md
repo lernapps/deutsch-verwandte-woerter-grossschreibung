@@ -1,0 +1,21 @@
+# Zusammensetzungen
+
+## Das brauchst du hier
+
+Wiederholung: Nomen schreibt man groß und sie haben einen Artikel (der, die, das). Beispiele: der Hund, die Tür, das Haus.
+
+## Zusammensetzungen zerlegen
+
+Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (-n-, -s-, -e-, -en-).
+
+## Wörter zusammensetzen
+
+Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: -n-, -s-, -e-, -en- oder keins. Man schreibt alles in einem Wort.
+
+## Gehört nicht dazu
+
+- Kommasetzung
+- Zeitformen
+- Silbentrennung
+
+Die ganze App: [Scope der App](../../scope/)
