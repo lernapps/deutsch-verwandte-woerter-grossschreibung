@@ -9,7 +9,7 @@ intro: |
   Wie schreibt man ein Wort? Du musst nicht raten. Du kannst **verwandte Wörter** suchen (Wörter mit demselben Stamm) und es mit **Proben**
   befragen. Wo das nicht reicht, schlägst du nach, und deine Fehler ordnest du, damit du gezielt üben kannst.
 languages: [de]
-chapters: [wortfamilie, zusammensetzung, verlaengern-ableiten]
+chapters: [wortfamilie, zusammensetzung, verlaengern-ableiten, gross-klein]
 scope:
   text: "Die App übt: Wortfamilie und Stamm. Sie zeigt Beispiele aus den Seiten und erfindet keine neuen Regeln. Die Rechtschreibung folgt dem Amtlichen Regelwerk."
   out: ["Kommasetzung", "Zeitformen", "Silbentrennung"]

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-verwandte-woerter-grossschreibung, first version
@@ -185,7 +185,7 @@ page, which a link. -->
 - [x] Kapitel 1: recap, stamm, vorsilben, nachsilben (Wortnetz bauen), open-task
 - [x] Kapitel 2: recap, zerlegen, zusammensetzen (Wortbau)
 - [x] Kapitel 3: verlaengern, ableiten, lueckensaetze (WortProbe-Kopie + 2 Proben)
-- [ ] Kapitel 4: recap, grossschreiben, artikelprobe, das-oder-dass (Grossschreibung, Satzbaukasten, ersetzen-das)
+- [x] Kapitel 4: recap, grossschreiben, artikelprobe, das-oder-dass (Grossschreibung, Satzbaukasten, ersetzen-das)
 - [ ] Kapitel 5: recap, alphabet, grundform, woerterbuch, rechtschreibhilfe (Woerterbuchseite)
 - [ ] Kapitel 6: recap, fehler-finden, kartei (Fehlerkartei)
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

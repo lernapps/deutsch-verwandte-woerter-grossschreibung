@@ -1,5 +1,5 @@
 // Lückensätze zum Verlängern und Ableiten gemischt. Neu in lernapps/deutsch-verwandte-woerter-grossschreibung.
-// Daten: satz mit Lücken „{richtig|falsch|falsch~v}“; v = Verlängern, a = Ableiten. Antwort: je Lücke ein Text.
+// Daten: satz mit Lücken „{richtig|falsch|falsch~v}“; v = Verlängern, a = Ableiten, d = Ersatzprobe. Antwort: je Lücke ein Text.
 import { text, zufall } from "./Zufall.ts";
 
 export interface Satz {
@@ -18,13 +18,14 @@ export interface Luecke {
   wort: string;
 }
 export interface Task {
+  auftrag: string;
   /** Die Textstücke zwischen den Lücken (eins mehr als Lücken). */
   teile: string[];
   luecken: Luecke[];
 }
 export type Answer = string[];
 
-const LUECKE = /\{([^}~]+)~([av])\}/g;
+const LUECKE = /\{([^}~]+)~([avd])\}/g;
 
 export function lies(satz: string): { teile: string[]; luecken: { wahl: string[]; regel: string }[] } {
   const stuecke = satz.split(LUECKE);
@@ -43,6 +44,7 @@ export function generate(seed: number, p: Props): Task {
   const z = zufall(seed * 17);
   const { teile, luecken } = lies(s.satz);
   return {
+    auftrag: text(p.texte, luecken.every((l) => l.regel === "d") ? "luecken.auftrag.d" : "luecken.auftrag"),
     teile,
     luecken: luecken.map((l, i) => ({
       richtig: l.wahl[0] as string,
@@ -75,11 +77,11 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
 }
 export const unanswered = (p: Props, _lang?: string): string => text(p.texte, "luecken.fehlt");
 
-export function describe(task: Task, p: Props, _lang: string): { task: string; solution: string } {
+export function describe(task: Task, _props: Props, _lang: string): { task: string; solution: string } {
   const mit = (fuelle: (i: number) => string) =>
     task.teile.map((t, i) => (i < task.luecken.length ? t + fuelle(i) : t)).join("");
   return {
-    task: `${text(p.texte, "luecken.auftrag")} ${mit((i) => `▢ (${task.luecken[i]!.optionen.join(", ")})`)}`,
+    task: `${task.auftrag} ${mit((i) => `▢ (${task.luecken[i]!.optionen.join(", ")})`)}`,
     solution: mit((i) => task.luecken[i]!.richtig),
   };
 }

@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Artikelprobe
+description: "Auch Nomen ohne Artikel und Verben als Nomen erkennen."
+competencies: [grossschreibung]
+scope: "Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Verben und Adjektive nach Artikel oder beim, zum, vom, nichts werden als Nomen groß geschrieben (das Lachen, beim Essen, nichts Neues)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Versteckte Nomen
+    blocks:
+      - type: single-choice
+        id: versteckt
+        text: "„Ich trinke gern milch.“ Wie prüfst du „milch“?"
+        options:
+          - text: "Ich setze „ich“ davor."
+            correct: false
+            info: "Mit „ich“ prüfst du Verben, nicht Nomen."
+          - text: "Ich setze „die“ davor: die Milch."
+            correct: true
+            info: "Es passt, also ist es ein Nomen: Milch."
+          - text: "Ich zähle die Buchstaben."
+            correct: false
+            info: "Die Zahl der Buchstaben sagt nichts über die Wortart."
+        explanation: "Die Artikelprobe findet Nomen auch ohne Artikel."
+  - type: section
+    id: regel
+    title: Probe und Ergebnis
+    blocks:
+      - type: table
+        caption: Wann wird ein Wort groß?
+        header: [Probe, Beispiel]
+        rows:
+          - ["Artikel passt davor", "Wurst: die Wurst"]
+          - ["Verb mit Artikel", "das Lachen"]
+          - ["nach beim, zum, vom", "beim Essen"]
+          - ["nach nichts, etwas", "nichts Neues"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter **das, beim, zum, vom, nichts, etwas**, wird es wie ein Nomen groß geschrieben."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Das Schnarchen stört.“: „das“ davor, also groß.\n\n**Gegenbeispiel:** „Wir lachen.“: „lachen“ sagt, was wir tun. Es bleibt klein.\n\n**Typischer Fehler:** ein Verb nach „das“ klein schreiben: *das lachen*."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: artikelantippen
+        component: Grossschreibung
+        props:
+          gruppe: artikel
+          saetze: { data: gross }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["0", "3", "5"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: multiple-choice
+        id: als-nomen
+        text: "In welchen Sätzen steht ein Verb als Nomen?"
+        options:
+          - { text: "Beim Lesen vergeht die Zeit.", correct: true, info: "„beim“ davor: das Lesen." }
+          - { text: "Wir lesen ein Buch.", correct: false, info: "„lesen“ sagt, was wir tun." }
+          - { text: "Das Schwimmen macht Spaß.", correct: true, info: "„das“ davor macht das Verb zum Nomen." }
+          - { text: "Er will schwimmen.", correct: false, info: "Nach „will“ steht ein Verb." }
+        explanation: "Ein Artikel oder „beim“ davor macht aus dem Verb ein Nomen."
+      - type: single-choice
+        id: neues
+        text: "Wie schreibst du richtig?"
+        options:
+          - text: "Er erzählt etwas lustiges."
+            correct: false
+            info: "Nach „etwas“ wird das Adjektiv zum Nomen: etwas Lustiges."
+          - text: "Er erzählt etwas Lustiges."
+            correct: true
+            info: "Nach „etwas“ groß."
+          - text: "Er Erzählt etwas Lustiges."
+            correct: false
+            info: "„erzählt“ ist ein Verb und bleibt klein."
+        explanation: "Nach „etwas“ und „nichts“ wird das Adjektiv zum Nomen."

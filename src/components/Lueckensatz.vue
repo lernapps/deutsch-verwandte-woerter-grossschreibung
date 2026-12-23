@@ -34,7 +34,7 @@ function setze(i: number, v: string): void {
 
 <template>
   <div class="luecken">
-    <p>{{ t("luecken.auftrag") }}</p>
+    <p>{{ task.auftrag }}</p>
     <p class="satz">
       <template v-for="(s, i) in task.teile" :key="i"
         >{{ s

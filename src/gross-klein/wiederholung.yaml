@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/nomen-und-artikel, deutsch/pronomen, deutsch/konjunktionen]
+recapTitles:
+  { deutsch/nomen-und-artikel: Nomen und Artikel, deutsch/pronomen: Pronomen, deutsch/konjunktionen: Konjunktionen }
+scope: "Wiederholung: Nomen haben einen Artikel. Pronomen (ich, du, er, sie, es) stehen für Nomen. Konjunktionen (und, weil, dass) verbinden Sätze."
+blocks:
+  - type: text
+    text: "Kannst du das schon? Ich kann Nomen und Artikel erkennen. Ich kann Pronomen für Nomen einsetzen. Ich kann Sätze mit Konjunktionen verbinden."
+  - type: table
+    caption: Drei Wortarten, die du hier brauchst.
+    header: [Wortart, Beispiel]
+    rows:
+      - ["Nomen mit Artikel", "der Hund, die Tür"]
+      - ["Pronomen", "er, sie, es, wir"]
+      - ["Konjunktion", "und, weil, dass"]
+  - type: self-test
+    question: "Was ist „weil“?"
+    options:
+      - { text: "eine Konjunktion", correct: true, info: "„weil“ verbindet zwei Teilsätze." }
+      - { text: "ein Pronomen", correct: false, info: "Ein Pronomen steht für ein Nomen, zum Beispiel „er“." }
+      - { text: "ein Artikel", correct: false, info: "Artikel sind der, die, das und ein." }

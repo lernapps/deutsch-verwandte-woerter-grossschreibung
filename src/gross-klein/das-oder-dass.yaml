@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: das oder dass?
+description: "Mit der Ersatzprobe das und dass unterscheiden."
+competencies: [das-und-dass]
+scope: "„das“ ist Artikel oder Pronomen: Man kann „dieses“, „jenes“ oder „welches“ einsetzen. „dass“ ist eine Konjunktion: Keines davon passt. Nach Verben wie glauben, hoffen, wissen, sagen folgt oft „dass“."
+blocks:
+  - type: section
+    id: einstieg
+    title: Welches Wort?
+    blocks:
+      - type: single-choice
+        id: das-erst
+        text: "„Ich sehe, ___ du müde bist.“ Was gehört in die Lücke?"
+        options:
+          - text: dass
+            correct: true
+            info: "Weder „dieses“ noch „welches“ passt. Es ist eine Konjunktion."
+          - text: das
+            correct: false
+            info: "„Ich sehe, welches du müde bist.“ ergibt keinen Sinn."
+          - text: daß
+            correct: false
+            info: "Diese Schreibung gilt nicht mehr. Nach kurzem Vokal schreibst du ss."
+        explanation: "Die Ersatzprobe entscheidet."
+  - type: section
+    id: regel
+    title: Die Ersatzprobe
+    blocks:
+      - type: table
+        caption: Welches Wort passt an die Stelle?
+        header: [Passt ein Ersatz?, Schreibung]
+        rows:
+          - ["dieses, jenes oder welches passt", "das"]
+          - ["keines passt", "dass"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Das Buch, das ich lese.“: „Dieses Buch, welches ich lese.“\n\n**Gegenbeispiel:** „Ich weiß das.“: „Ich weiß dieses.“ geht. Nach „wissen“ kommt hier kein „dass“.\n\n**Typischer Fehler:** nach dem Komma immer „dass“ schreiben."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ersatzprobe
+        component: WortProbe
+        props:
+          probe: ersetzen-das
+          saetze: { data: proben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: { ergebnis: "e0", schluss: "ss" }
+              seed: 1
+          rejected:
+            - answer: { ergebnis: "", schluss: "" }
+              seed: 1
+      - type: vue-component
+        id: beide
+        component: Lueckensatz
+        props:
+          saetze: { data: dassaetze }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["dass", "das"]
+              seed: 1
+          rejected:
+            - answer: ["", ""]
+              seed: 1
+      - type: single-choice
+        id: richtiger-satz
+        text: "Welcher Satz ist richtig?"
+        options:
+          - text: "Ich hoffe, das die Sonne scheint."
+            correct: false
+            info: "Nach „hoffe“ passt hier weder dieses noch welches: dass."
+          - text: "Das Haus, dass am Fluss steht, ist rot."
+            correct: false
+            info: "„Das Haus, welches am Fluss steht“ passt: das."
+          - text: "Sie merkt, dass das Fenster offen ist."
+            correct: true
+            info: "Erstes: keine Ersatzprobe passt. Zweites: „dieses Fenster“ passt."
+        explanation: "Prüfe jedes das einzeln mit dieses oder welches."
+      - type: open-task
+        id: eigene-saetze
+        task: "Schreib drei Sätze: einen mit „das“, einen mit „dass“ und einen mit beiden. Schreib bei jedem die Ersatzprobe dazu."
+        points:
+          - { text: "Bei jedem „das“ passt dieses oder welches.", source: /gross-klein/das-oder-dass/#regel }
+          - { text: "Bei jedem „dass“ passt keins von beiden.", source: /gross-klein/das-oder-dass/#regel }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: „Das Eis schmeckt gut.“ (Dieses Eis: das). „Ich glaube, dass es regnet.“ (kein Ersatz: dass). „Ich weiß, dass das Brot hart ist.“ (dass: kein Ersatz; das: dieses Brot)."

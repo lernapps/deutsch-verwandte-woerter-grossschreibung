@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was schreibst du groß?
+description: "Satzanfänge, Namen und Nomen groß schreiben."
+competencies: [grossschreibung]
+scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist groß?
+    blocks:
+      - type: single-choice
+        id: welches-gross
+        text: "Welches Wort gehört in „der kleine hund läuft“ groß geschrieben (ohne Satzanfang)?"
+        options:
+          - text: kleine
+            correct: false
+            info: "„kleine“ beschreibt den Hund. Es ist ein Adjektiv."
+          - text: läuft
+            correct: false
+            info: "„läuft“ sagt, was der Hund tut. Es ist ein Verb."
+          - text: hund
+            correct: true
+            info: "„Hund“ ist ein Nomen: der Hund."
+        explanation: "Nomen schreibt man groß."
+  - type: section
+    id: regel
+    title: Die Großschreibung
+    blocks:
+      - type: table
+        caption: Was schreibst du groß?
+        header: [Was, Beispiel]
+        rows:
+          - ["Satzanfang", "Heute regnet es."]
+          - ["Namen", "Mila, Köln"]
+          - ["Nomen", "der Kürbis, die Katze"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Der Hund rennt.“: „Der“ (Satzanfang) und „Hund“ (Nomen).\n\n**Gegenbeispiel:** „schnell“ beschreibt, wie etwas geschieht, und bleibt klein.\n\n**Typischer Fehler:** ein Adjektiv groß schreiben, weil es wichtig wirkt."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: antippen
+        component: Grossschreibung
+        props:
+          gruppe: grund
+          saetze: { data: gross }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["0", "2", "6"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: single-choice
+        id: namen
+        text: "Welcher Satz ist richtig geschrieben?"
+        options:
+          - text: "Am Abend sieht Lina den Mond."
+            correct: true
+            info: "Satzanfang, Name und Nomen sind groß."
+          - text: "Am abend sieht Lina den mond."
+            correct: false
+            info: "„Abend“ und „Mond“ sind Nomen und stehen groß."
+          - text: "am Abend Sieht Lina den Mond."
+            correct: false
+            info: "Der Satzanfang gehört groß und das Verb „sieht“ klein."
+        explanation: "Prüfe Satzanfang, Namen und Nomen."

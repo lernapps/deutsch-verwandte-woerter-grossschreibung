@@ -1,0 +1,9 @@
+# Sätze mit das und dass, Format wie luecken.yaml (d = Ersatzprobe).
+- { id: ds1, satz: "Ich glaube, {dass|das~d} {das|dass~d} Pferd einen Hut trägt." }
+- { id: ds2, satz: "{Das|Dass~d} Buch, {das|dass~d} du suchst, liegt auf dem Tisch." }
+- { id: ds3, satz: "Er weiß, {dass|das~d} {das|dass~d} Eis schmilzt." }
+- { id: ds4, satz: "Mia hofft, {dass|das~d} {das|dass~d} Wetter schön bleibt." }
+- { id: ds5, satz: "{Das|Dass~d} Kind, {das|dass~d} dort lacht, ist meine Schwester." }
+- { id: ds6, satz: "Oma sagt, {dass|das~d} {das|dass~d} Brot frisch ist." }
+- { id: ds7, satz: "Es stimmt, {dass|das~d} der Kater schnarcht. {Das|Dass~d} hört jeder." }
+- { id: ds8, satz: "{Das|Dass~d} Auto, {das|dass~d} hupt, ist gelb." }

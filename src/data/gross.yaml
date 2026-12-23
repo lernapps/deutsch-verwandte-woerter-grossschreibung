@@ -1,0 +1,17 @@
+# Sätze für Grossschreibung: „Wort|x“ = groß (a Satzanfang, m Name, n Nomen, o Nomen ohne Artikel, v Verb/Adjektiv als Nomen).
+- { id: grund1, gruppe: grund, satz: "Am|a Samstag|n backt Mila|m einen Kuchen|n." }
+- { id: grund2, gruppe: grund, satz: "Der|a Hund|n bellt laut, weil ein Luftballon|n platzt." }
+- { id: grund3, gruppe: grund, satz: "Im|a Garten|n sucht Oma|n ihre Brille|n." }
+- { id: grund4, gruppe: grund, satz: "Wir|a fahren morgen mit dem Zug|n nach Köln|m." }
+- { id: grund5, gruppe: grund, satz: "Die|a Katze|n schläft auf dem warmen Ofen|n." }
+- { id: grund6, gruppe: grund, satz: "Jonas|m liest abends ein spannendes Buch|n." }
+- { id: grund7, gruppe: grund, satz: "Unsere|a Lehrerin|n hat einen kleinen Papagei|n." }
+- { id: grund8, gruppe: grund, satz: "Hinter|a dem Haus|n steht ein riesiger Kürbis|n." }
+- { id: artikel1, gruppe: artikel, satz: "Der|a Hund|n mag Wurst|o und Käse|o." }
+- { id: artikel2, gruppe: artikel, satz: "Beim|a Essen|v darf niemand auf dem Stuhl|n stehen." }
+- { id: artikel3, gruppe: artikel, satz: "Das|a Lachen|v der Ente|n hört man im ganzen Dorf|n." }
+- { id: artikel4, gruppe: artikel, satz: "Tom|m trinkt gern Milch|o mit Honig|o." }
+- { id: artikel5, gruppe: artikel, satz: "Zum|a Tanzen|v braucht man gute Laune|o." }
+- { id: artikel6, gruppe: artikel, satz: "Heute|a gibt es nichts Neues|v." }
+- { id: artikel7, gruppe: artikel, satz: "Vom|a vielen Rennen|v tun dem Pony|n die Beine|n weh." }
+- { id: artikel8, gruppe: artikel, satz: "Opa|n kauft frisches Brot|o und Butter|o." }

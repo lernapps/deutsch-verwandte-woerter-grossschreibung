@@ -166,3 +166,26 @@
 - { id: luecken.probe.v, text: "„{wort}“: Mach das Wort länger (Mehrzahl, „wir …“ oder „ein …es“) und hör genau hin." }
 - { id: luecken.probe.a, text: "„{wort}“: Gibt es ein verwandtes Wort mit a oder au? Dann ä oder äu." }
 - { id: luecken.mehrere, text: "{anzahl} Lücken stimmen noch nicht. Zum Beispiel:" }
+# Großschreibung, das/dass
+- { id: gross.auftrag, text: "Tipp alle Wörter an, die man groß schreibt." }
+- { id: gross.fehlt, text: "Tipp alle Wörter an, die groß beginnen." }
+- { id: gross.fehlt.a, text: "Ein Wort am Satzanfang fehlt noch. Der Satzanfang ist immer groß." }
+- { id: gross.fehlt.m, text: "Namen von Menschen und Orten schreibt man groß. Einer fehlt noch." }
+- { id: gross.fehlt.n, text: "Ein Nomen fehlt noch. Prüfe: Kannst du der, die oder das davorsetzen?" }
+- { id: gross.fehlt.o, text: "Ein Nomen ohne Artikel fehlt noch. Setz probeweise der, die oder das davor." }
+- {
+    id: gross.fehlt.v,
+    text: "Ein Verb oder Adjektiv steht hier als Nomen. Achte auf Wörter wie beim, das, zum, vom oder nichts davor.",
+  }
+- {
+    id: gross.zuviel,
+    text: "„{wort}“ schreibt man hier klein. Prüfe: Passt ein Artikel davor, und ist es dann ein Nomen im Satz?",
+  }
+- {
+    id: luecken.auftrag.d,
+    text: "das oder dass? Setz probeweise „dieses“ oder „welches“ ein. Passt eines, schreibst du das.",
+  }
+- {
+    id: luecken.probe.d,
+    text: "Mach die Ersatzprobe: Passt an der Stelle „dieses“ oder „welches“? Ja: das. Nein: dass.",
+  }
