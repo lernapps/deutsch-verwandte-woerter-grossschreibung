@@ -74,6 +74,7 @@
     - { wort: "Hemd", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Kleidungsstück" }
     - { wort: "Henne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein weibliches Huhn" }
     - { wort: "Hang", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine schräge Fläche am Berg" }
+    - { wort: "ganz", art: "adjektiv", verbindungen: [], hinweis: "alles, nicht nur ein Teil" }
 - id: zahl
   kern: { wort: "Zahl", art: "nomen", stamm: "Zahl", artikel: "die" }
   nachbarn:
