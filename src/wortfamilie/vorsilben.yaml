@@ -33,7 +33,7 @@ blocks:
           - ["schreiben", "Wörter aufs Papier bringen"]
           - ["abschreiben", "etwas, das schon dasteht, übertragen"]
           - ["aufschreiben", "auf einen Zettel schreiben"]
-          - ["verschreiben", "aus Versehen falsch schreiben"]
+          - ["sich verschreiben", "aus Versehen falsch schreiben"]
           - ["beschreiben", "sagen, wie etwas ist"]
       - type: definition
         term: Ableitung

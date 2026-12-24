@@ -137,9 +137,11 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
   }
   if (task.modus === "finden") {
     const grund = task.loesung[0] ?? "";
-    if (ohneBegleiter(a[0] ?? "", grund) !== grund) return t("wb.grundform.falsch");
+    const g = ohneBegleiter(a[0] ?? "", grund);
+    if (g !== grund) return t(g.toLowerCase() === grund.toLowerCase() ? "wb.grundform.gross" : "wb.grundform.falsch");
     if (!a[1]) return t("wb.fehlt.finden");
-    const leit = task.loesung[1] === "danach" ? task.letztes : task.erstes;
+    const lage = task.loesung[1] === "hier" ? a[1] : task.loesung[1];
+    const leit = lage === "danach" ? task.letztes : task.erstes;
     return t("wb.finden.lage", { wort: grund, anderes: leit, n: String(stelle(grund, leit)) });
   }
   if (task.modus === "seite") {

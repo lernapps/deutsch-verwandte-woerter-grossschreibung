@@ -50,7 +50,8 @@ Probe, Leitwort. Ein Ding heißt auf allen Seiten gleich.
   `wortfamilien.yaml`), `Wortbau` (stamm, zerlegen, zusammensetzen, vorsilbe, nachsilbe; `zusammensetzungen.yaml`,
   `vorsilben.yaml`, `ableitungen.yaml`), `WortProbe` (K-03; verlaengern, ableiten, ersetzen-das; `proben.yaml`),
   `Lueckensatz` (`luecken.yaml`, `dassaetze.yaml`), `Grossschreibung` (`gross.yaml`), `Woerterbuchseite`
-  (ordnen, grundform, seite, hilfe; `woerterbuch.yaml`), `Fehleranalyse` (`fehlertexte.yaml`), `Fehlerkartei`
+  (ordnen, grundform, finden, seite, hilfe; `woerterbuch.yaml`), `Fehleranalyse` (auch Stufe `finden`;
+  `fehlertexte.yaml`, einzelne Sätze), `Fehlerkartei`
   (speichert nur auf dem Gerät).
 - Ein Generator lehnt nie eine richtige Lösung ab; ein Test prüft viele Seeds. Nichts Gesuchtes ist vormarkiert.
 
@@ -76,5 +77,8 @@ Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalis
 - Wortnetz: etwa halb richtige, halb fremde Wörter (vorher 5 von 6 richtig, zu leicht).
 - Fremde müssen glaubhaft klingen und am DWDS geprüft sein („schlaff“ ist mit „schlafen“ verwandt).
 - Markierungen in Datenzeilen („Wort|f“) gelten auch mit Satzzeichen dahinter.
-- Markierungen in Datenzeilen („Wort|f“) gelten auch mit Satzzeichen dahinter.
+- Neue Vorsilbe in `vorsilben.yaml`: bei jedem Datensatz prüfen, ob sie dort auch passt (`nicht`).
+- Falsche Proben dürfen den gesuchten Buchstaben nicht zeigen („der Hund“ verrät das d).
+- das/dass-Sätze: Folge der beiden Wörter wechseln, sonst ist sie ohne Probe lösbar.
+- Nominalisierung nur nach Artikel; „beim“, „zum“, „etwas“ gehören nicht hierher (E18).
 - Keine leeren Zeichenketten in Datendateien: „-“ steht für keine.

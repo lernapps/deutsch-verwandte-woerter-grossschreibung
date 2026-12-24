@@ -19,7 +19,7 @@ export interface Vorsilbe {
   grund: string;
   v: string;
   bedeutung: string;
-  /** Eine Vorsilbe, die auch passen würde und deshalb nicht angeboten wird; "-" = keine. */
+  /** Vorsilben, die auch passen würden und deshalb nicht angeboten werden, mit Leerzeichen getrennt; "-" = keine. */
   nicht: string;
 }
 export interface Ableitung {
@@ -180,11 +180,12 @@ const zusammensetzen: Modus = {
 const vorsilbe: Modus = {
   generate(z, p, seed, t) {
     const w = runde(p.vorsilben, seed);
+    const passtAuch = w.nicht.split(" ");
     const gleicherStamm = (p.vorsilben ?? []).filter((x) => x.grund === w.grund && x.v !== w.v).map((x) => x.v);
     const andere = [...new Set((p.vorsilben ?? []).map((x) => x.v))].filter(
-      (v) => v !== w.v && v !== w.nicht && !gleicherStamm.includes(v),
+      (v) => v !== w.v && !passtAuch.includes(v) && !gleicherStamm.includes(v),
     );
-    const falsch = [...z.mische(gleicherStamm.filter((v) => v !== w.nicht)), ...z.mische(andere)].slice(0, 3);
+    const falsch = [...z.mische(gleicherStamm.filter((v) => !passtAuch.includes(v))), ...z.mische(andere)].slice(0, 3);
     const info: Record<string, string> = { grund: w.grund };
     for (const x of p.vorsilben ?? []) if (x.grund === w.grund) info[x.v] = x.bedeutung;
     return {

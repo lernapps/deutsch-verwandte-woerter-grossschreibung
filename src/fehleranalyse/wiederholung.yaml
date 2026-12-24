@@ -7,13 +7,14 @@ blocks:
   - type: text
     text: "Kannst du das schon? Ich kann verlängern und ableiten. Ich kann mit der Artikelprobe Nomen erkennen. Ich kann mit der Ersatzprobe das und dass unterscheiden. Ich kann ein Wort nachschlagen."
   - type: table
-    caption: Fünf Wege zur richtigen Schreibung.
+    caption: Sechs Wege zur richtigen Schreibung.
     header: [Frage, So prüfst du]
     rows:
       - ["b/p, d/t, g/k am Ende?", "Verlängern: Wald, die Wälder"]
       - ["ä oder e, äu oder eu?", "Ableiten: die Bäume, der Baum"]
       - ["groß oder klein?", "Artikelprobe: die Milch"]
       - ["das oder dass?", "Ersatzprobe: dieses, welches"]
+      - ["langer oder kurzer Vokal?", "Deutlich sprechen"]
       - ["keine Probe passt?", "Nachschlagen"]
   - type: single-choice
     id: probe-waehlen

@@ -37,7 +37,7 @@
   }
 - {
     id: netz.bauen.wortart,
-    text: "„{wort}“ gibt es, aber es ist ein {art}. Welche Nachsilbe bildet die verlangte Wortart?",
+    text: "„{wort}“ gibt es, aber es ist ein {art}. Prüfe Vorsilbe und Nachsilbe. Manche Wörter brauchen keine Nachsilbe.",
   }
 - { id: netz.bauen.nackt, text: "Das ist nur der Stamm. Nimm einen Baustein dazu." }
 # Wortbau
@@ -210,10 +210,7 @@
     id: wb.seite.zuviel,
     text: "„{wort}“ steht nicht zwischen den beiden Leitwörtern. Vergleiche Buchstabe für Buchstabe.",
   }
-- {
-    id: wb.seite.fehlt,
-    text: "Es fehlt noch mindestens ein Wort. Die beiden Leitwörter selbst gehören auch zur Seite, falls sie zur Wahl stehen.",
-  }
+- { id: wb.seite.fehlt, text: "Es fehlt noch mindestens ein Wort. Vergleiche jedes Wort mit beiden Leitwörtern." }
 - {
     id: wb.auftrag.hilfe,
     text: "Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind.",

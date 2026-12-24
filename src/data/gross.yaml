@@ -11,7 +11,7 @@
 - { id: artikel2, gruppe: artikel, satz: "Das|a Schnarchen|v des Katers|n weckt alle." }
 - { id: artikel3, gruppe: artikel, satz: "Das|a Lachen|v der Ente|n hört man im ganzen Dorf|n." }
 - { id: artikel4, gruppe: artikel, satz: "Tom|m trinkt gern Milch|o mit Honig|o." }
-- { id: artikel5, gruppe: artikel, satz: "Wir|a lieben das Tanzen|v und die Musik|o." }
+- { id: artikel5, gruppe: artikel, satz: "Wir|a lieben das Tanzen|v und die Musik|n." }
 - { id: artikel6, gruppe: artikel, satz: "Ein|a Summen|v kommt aus dem Schrank|n." }
 - { id: artikel7, gruppe: artikel, satz: "Das|a Rennen|v macht dem Pony|n Spaß|o." }
 - { id: artikel8, gruppe: artikel, satz: "Opa|n kauft frisches Brot|o und Butter|o." }

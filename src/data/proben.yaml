@@ -3,97 +3,97 @@
   probe: verlaengern
   satz: "Der Zwer_ sucht seine Mütze."
   wahl: ["g", "k"]
-  versuche: ["die Zwerge", "der Zwerg", "zwicken"]
+  versuche: ["die Zwerge", "zwicken", "der Zweck"]
   erklaerung: "Zwerg: die Zwerge, also g."
 - id: v-wald
   probe: verlaengern
   satz: "Im Wal_ steht eine alte Hütte."
   wahl: ["d", "t"]
-  versuche: ["die Wälder", "der Wald", "wählen"]
+  versuche: ["die Wälder", "wählen", "die Wahl"]
   erklaerung: "Wald: die Wälder, also d."
 - id: v-berg
   probe: verlaengern
   satz: "Hinter dem Ber_ geht die Sonne unter."
   wahl: ["g", "k"]
-  versuche: ["die Berge", "der Berg", "bergab"]
+  versuche: ["die Berge", "bergab", "das Werk"]
   erklaerung: "Berg: die Berge, also g."
 - id: v-hund
   probe: verlaengern
   satz: "Der Hun_ trägt eine Sonnenbrille."
   wahl: ["d", "t"]
-  versuche: ["die Hunde", "der Hund", "hundert"]
+  versuche: ["die Hunde", "hundert", "der Hunger"]
   erklaerung: "Hund: die Hunde, also d."
 - id: v-korb
   probe: verlaengern
   satz: "Im Kor_ liegen Äpfel."
   wahl: ["b", "p"]
-  versuche: ["die Körbe", "der Korb", "der Körper"]
+  versuche: ["die Körbe", "der Körper", "der Korken"]
   erklaerung: "Korb: die Körbe, also b."
 - id: v-dieb
   probe: verlaengern
   satz: "Der Die_ klaut eine Gurke."
   wahl: ["b", "p"]
-  versuche: ["die Diebe", "der Dieb", "tief"]
+  versuche: ["die Diebe", "tief", "die Diele"]
   erklaerung: "Dieb: die Diebe, also b."
 - id: v-zelt
   probe: verlaengern
   satz: "Das Zel_ steht im Garten."
   wahl: ["t", "d"]
-  versuche: ["die Zelte", "das Zelt", "zelten gehen wir nie"]
+  versuche: ["die Zelte", "die Zelle", "der Zeh"]
   erklaerung: "Zelt: die Zelte, also t."
 - id: v-zug
   probe: verlaengern
   satz: "Der Zu_ fährt um acht."
   wahl: ["g", "k"]
-  versuche: ["die Züge", "der Zug", "der Zucker"]
+  versuche: ["die Züge", "der Zucker", "zu"]
   erklaerung: "Zug: die Züge, also g."
 - id: v-bild
   probe: verlaengern
   satz: "Das Bil_ hängt schief."
   wahl: ["d", "t"]
-  versuche: ["die Bilder", "das Bild", "billig"]
+  versuche: ["die Bilder", "billig", "die Biene"]
   erklaerung: "Bild: die Bilder, also d."
 - id: v-gelb
   probe: verlaengern
   satz: "Die Ente ist gel_."
   wahl: ["b", "p"]
-  versuche: ["eine gelbe Ente", "Die Ente ist gelb.", "das Geld"]
+  versuche: ["eine gelbe Ente", "das Gelächter", "gellen"]
   erklaerung: "gelb: eine gelbe Ente, also b."
 - id: v-stark
   probe: verlaengern
   satz: "Die Ameise ist star_."
   wahl: ["k", "g"]
-  versuche: ["eine starke Ameise", "Sie ist stark.", "der Start"]
+  versuche: ["eine starke Ameise", "der Start", "der Star"]
   erklaerung: "stark: eine starke Ameise, also k."
 - id: v-rund
   probe: verlaengern
   satz: "Der Käse ist run_."
   wahl: ["d", "t"]
-  versuche: ["ein runder Käse", "Er ist rund.", "rennen"]
+  versuche: ["ein runder Käse", "rennen", "der Rumpf"]
   erklaerung: "rund: ein runder Käse, also d."
 - id: v-lieb
   probe: verlaengern
   satz: "Das Schaf ist lie_."
   wahl: ["b", "p"]
-  versuche: ["ein liebes Schaf", "Es ist lieb.", "liefern"]
+  versuche: ["ein liebes Schaf", "liefern", "die Liege"]
   erklaerung: "lieb: ein liebes Schaf, also b."
 - id: v-liegt
   probe: verlaengern
   satz: "Die Katze lie_t auf dem Klavier."
   wahl: ["g", "k"]
-  versuche: ["wir liegen", "sie liegt", "das Licht"]
+  versuche: ["wir liegen", "das Licht", "die Liste"]
   erklaerung: "liegt: liegen, also g."
 - id: v-lobt
   probe: verlaengern
   satz: "Der Koch lo_t die Suppe."
   wahl: ["b", "p"]
-  versuche: ["wir loben", "er lobt", "die Lok"]
+  versuche: ["wir loben", "die Lok", "das Los"]
   erklaerung: "lobt: loben, also b."
 - id: v-kind
   probe: verlaengern
   satz: "Das Kin_ baut eine Burg."
   wahl: ["d", "t"]
-  versuche: ["die Kinder", "das Kind", "das Kinn"]
+  versuche: ["die Kinder", "das Kinn", "das Kino"]
   erklaerung: "Kind: die Kinder, also d."
 - id: a-baeume
   probe: ableiten

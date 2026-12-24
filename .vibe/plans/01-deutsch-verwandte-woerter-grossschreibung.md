@@ -52,6 +52,16 @@ Quellen (geöffnet 2026-12-23):
 - Amtliches Regelwerk mit Wörterverzeichnis 2024, https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/ (PDF rfdr_amtliches-regelwerk_2024). Gesehen: § 13 (ä bei Grundform mit a), § 23 (Auslaut), § 57 (Nominalisierung), § 4 E2 (dass), Wörterverzeichnis; ä/ö/ü ordnen wie a/o/u.
 - KMK-Bildungsstandards Deutsch laut Karte; nicht selbst geöffnet.
 
+Prüfungen der ganzen App (2026-12-23/24, KI-Rollen, nicht von Menschen): Fach, Kind, Abschlussprüfung, danach Fach und Kind
+erneut auf den geänderten Seiten. Behoben: falsche oder zu weite Regeln, abgelehnte richtige Antworten, zweite passende
+Vorsilben, falsche Schreibung beim Wörterbauen, ohne Nachdenken lösbare Aufgaben, fehlende Teile aus dem Issue
+(Grundform und Seite, Fugenzeichen -er-/-es-, Stufe „nur finden“, Proben-Übersicht).
+
+Offen: kein Satzbaukasten (Sätze als Daten, vom Orchestrator angenommen); Zusammensetzen ist leicht (beide Teile stehen
+in der Bedeutung); Probe „Verlängern“ zeigt in der richtigen Form den Buchstaben; Aufgaben werden innerhalb einer
+Seite nicht durchgehend schwerer; Trennung langer Wörter am Handy bricht um; die Kartei prüft die Schreibung nicht und
+übernimmt keine Fehler aus der Fehlersuche; Wiederholung beim Vorrat nach etwa 20 Aufgaben je Übung.
+
 ## Explore
 
 <!--

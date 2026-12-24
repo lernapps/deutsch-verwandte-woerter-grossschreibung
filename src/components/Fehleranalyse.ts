@@ -80,8 +80,12 @@ export const solution = (task: Task): Answer =>
     task.nurFinden ? `${f.i}|${f.richtig}||` : `${f.i}|${f.richtig}|${f.art}|${PASST[f.art]![0]}`,
   );
 /** Bei ß ist „langer Vokal“ so richtig wie „s-Laut“: ß steht ja wegen des langen Vokals. */
-const arten = (f: { art: string; richtig: string }) =>
-  f.art === "s" && f.richtig.includes("ß") ? ["s", "lang"] : [f.art];
+const arten = (f: { art: string; richtig: string }) => {
+  if (f.art === "s" && f.richtig.includes("ß")) return ["s", "lang"];
+  // Doppelvokal und Dehnungs-h lernt man auch als Merkwort
+  if (f.art === "lang") return ["lang", "merk"];
+  return [f.art];
+};
 const zerlege = (a: string) => {
   const [i = "", wort = "", art = "", probe = ""] = a.split("|");
   return { i: Number(i), wort, art, probe };
@@ -98,7 +102,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
         (a) =>
           a.i === f.i &&
           a.wort === f.richtig &&
-          (task.nurFinden || (arten(f).includes(a.art) && PASST[f.art]!.includes(a.probe))),
+          (task.nurFinden || (arten(f).includes(a.art) && PASST[a.art]!.includes(a.probe))),
       ),
     )
   );
@@ -120,7 +124,7 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
     if (x.wort !== f.richtig) return t(`ft.wort.${f.art}`, { wort: f.zeigt });
     if (task.nurFinden) continue;
     if (!arten(f).includes(x.art)) return t("ft.art", { wort: f.zeigt });
-    if (!PASST[f.art]!.includes(x.probe)) return t("ft.probe", { wort: f.zeigt });
+    if (!PASST[x.art]!.includes(x.probe)) return t("ft.probe", { wort: f.zeigt });
   }
   const offen = soll.length - a.length;
   return offen === 1 ? t("ft.weitere.eins") : t("ft.weitere", { anzahl: String(offen) });
@@ -131,7 +135,10 @@ export function describe(task: Task, p: Props, _lang: string): { task: string; s
   return {
     task: `${text(p.texte, task.nurFinden ? "ft.auftrag.finden" : "ft.auftrag")} ${task.woerter.map((w) => w.zeigt + w.nach).join(" ")}`,
     solution: fehler(task)
-      .map((f) => `${f.zeigt} → ${f.richtig}${task.nurFinden ? "" : ` (${text(p.texte, `ft.art.${f.art}`)})`}`)
+      .map(
+        (f) =>
+          `${f.zeigt} → ${f.richtig}${task.nurFinden ? "" : ` (${text(p.texte, `ft.art.${f.art}`)}, ${text(p.texte, `ft.probename.${PASST[f.art]![0]}`)})`}`,
+      )
       .join("; "),
   };
 }
