@@ -66,7 +66,7 @@
     erstes: "Fahne",
     letztes: "Feder",
   }
-- { id: h1, modus: hilfe, woerter: ["Die", "Katze", "schläft", "auf", "das|f", "Sofa."], erstes: "-", letztes: "-" }
+- { id: h1, modus: hilfe, woerter: ["Die", "Katze", "ist", "seid|f", "gestern", "weg."], erstes: "-", letztes: "-" }
 - {
     id: h2,
     modus: hilfe,
@@ -84,7 +84,7 @@
 - {
     id: h4,
     modus: hilfe,
-    woerter: ["Die", "Oma", "bäckt", "einen", "Kuchen", "mit", "fiel|f", "Sahne."],
+    woerter: ["Die", "Oma", "backt", "einen", "Kuchen", "mit", "fiel|f", "Sahne."],
     erstes: "-",
     letztes: "-",
   }
@@ -110,3 +110,61 @@
     letztes: "-",
   }
 - { id: h8, modus: hilfe, woerter: ["Mein", "Bruder", "wahr|f", "gestern", "im", "Zoo."], erstes: "-", letztes: "-" }
+- { id: o9, modus: ordnen, woerter: ["Mais", "Maler", "Maus", "Mantel", "Magen"], erstes: "-", letztes: "-" }
+- { id: o10, modus: ordnen, woerter: ["Tanne", "Tasche", "Tasse", "Tante", "Tal"], erstes: "-", letztes: "-" }
+- { id: o11, modus: ordnen, woerter: ["Kerze", "Kern", "Kerl", "Kessel", "Keller"], erstes: "-", letztes: "-" }
+- { id: o12, modus: ordnen, woerter: ["Blatt", "Blume", "Blei", "Blick", "Block"], erstes: "-", letztes: "-" }
+- { id: o13, modus: ordnen, woerter: ["Rose", "Rohr", "Rost", "Roller", "Robbe"], erstes: "-", letztes: "-" }
+- { id: o14, modus: ordnen, woerter: ["Huhn", "Hut", "Hund", "Hummel", "Hupe"], erstes: "-", letztes: "-" }
+- {
+    id: s7,
+    modus: seite,
+    woerter: ["Tafel", "Teller", "Tasse", "Tee", "Tisch", "Tier", "Topf", "Turm", "Tal", "Taube"],
+    erstes: "Tanne",
+    letztes: "Teich",
+  }
+- {
+    id: s8,
+    modus: seite,
+    woerter: ["Wand", "Wiese", "Wagen", "Wal", "Wolf", "Wurm", "Welle", "Wind", "Watte", "Wort"],
+    erstes: "Wald",
+    letztes: "Weg",
+  }
+- { id: h9, modus: hilfe, woerter: ["Ihr", "seit|f", "schon", "lange", "Freunde."], erstes: "-", letztes: "-" }
+- { id: h10, modus: hilfe, woerter: ["Er", "wartet", "hir|t", "seid|f", "einer", "Stunde."], erstes: "-", letztes: "-" }
+- { id: h11, modus: hilfe, woerter: ["Die", "Ente", "schwimmt", "auf", "dem", "Mehr|f."], erstes: "-", letztes: "-" }
+- {
+    id: h12,
+    modus: hilfe,
+    woerter: ["Heute", "sind", "Meer|f", "Kinder", "da", "als", "gestern."],
+    erstes: "-",
+    letztes: "-",
+  }
+- { id: h13, modus: hilfe, woerter: ["Mein", "Onkel", "hat", "fiel|f", "Geduld."], erstes: "-", letztes: "-" }
+- {
+    id: h14,
+    modus: hilfe,
+    woerter: ["Die", "Lehre|f", "Flasche", "steht", "auf", "dem", "Tisch."],
+    erstes: "-",
+    letztes: "-",
+  }
+- { id: h15, modus: hilfe, woerter: ["Leider", "ist", "mein", "Stift", "lehr|f."], erstes: "-", letztes: "-" }
+- {
+    id: h16,
+    modus: hilfe,
+    woerter: ["Sie", "liest", "das", "Buch", "zum", "dritten", "Mahl|f."],
+    erstes: "-",
+    letztes: "-",
+  }
+- { id: f1, modus: finden, woerter: ["lief", "laufen"], erstes: "Lampe", letztes: "Laus" }
+- { id: f2, modus: finden, woerter: ["Häuser", "Haus"], erstes: "Hand", letztes: "Heft" }
+- { id: f3, modus: finden, woerter: ["bellte", "bellen"], erstes: "Baum", letztes: "Besen" }
+- { id: f4, modus: finden, woerter: ["Äpfel", "Apfel"], erstes: "Ball", letztes: "Baum" }
+- { id: f5, modus: finden, woerter: ["sang", "singen"], erstes: "Sack", letztes: "Salz" }
+- { id: f6, modus: finden, woerter: ["Mäuse", "Maus"], erstes: "Mais", letztes: "Mond" }
+- { id: f7, modus: finden, woerter: ["schlief", "schlafen"], erstes: "Schaf", letztes: "Schiff" }
+- { id: f8, modus: finden, woerter: ["Bäder", "Bad"], erstes: "Abend", letztes: "Affe" }
+- { id: f9, modus: finden, woerter: ["flog", "fliegen"], erstes: "Fisch", letztes: "Flug" }
+- { id: f10, modus: finden, woerter: ["größer", "groß"], erstes: "Gras", letztes: "Gurke" }
+- { id: f11, modus: finden, woerter: ["Wölfe", "Wolf"], erstes: "Zahn", letztes: "Zug" }
+- { id: f12, modus: finden, woerter: ["trank", "trinken"], erstes: "Tanne", letztes: "Teich" }

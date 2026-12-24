@@ -137,7 +137,11 @@ const verbinden: Modus = {
     const wahl = p.verbindungen.map((id) => p.arten.find((a) => a.id === id)).filter((a): a is Art => !!a);
     if (!wahl.some((a) => a.id === KEINE)) wahl.push(p.arten.find((a) => a.id === KEINE) as Art);
     const mit = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] !== KEINE));
-    const fremd = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] === KEINE));
+    const alleFremden = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] === KEINE));
+    // Wörter, die die Buchstaben des Stamms enthalten, kommen zuerst: sonst reicht es, die Buchstaben zu vergleichen
+    const stamm = (netz.kern.stamm ?? "").toLowerCase();
+    const mitStamm = (n: Nachbar) => n.wort.toLowerCase().includes(stamm);
+    const fremd = [...alleFremden.filter(mitStamm), ...alleFremden.filter((n) => !mitStamm(n))];
     // immer sechs Kandidaten; etwa halb und halb: zwei bis vier fremde
     const f = 2 + z.ganz(3);
     const kandidaten = z.mische([...fremd.slice(0, f), ...mit.slice(0, 6 - f)]);
@@ -254,7 +258,7 @@ const bauen: Modus = {
     const echt = netz?.nachbarn.find(
       (x) => gleicherStamm(x, task.kern) && (x.vor ?? "").toLowerCase() === vor && (x.nach ?? "") === nach,
     );
-    const wort = gesteckt(vor, task.kern.stamm ?? "", nach, echt?.art ?? "");
+    const wort = [vor, (task.kern.stamm ?? "").toLowerCase(), nach].filter(Boolean).join(" + ");
     if (echt) return text(p.texte, "netz.bauen.wortart", { wort: echt.wort, art: text(p.texte, `art.${echt.art}`) });
     return text(p.texte, "netz.bauen.unecht", { wort });
   },

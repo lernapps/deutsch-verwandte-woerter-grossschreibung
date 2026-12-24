@@ -9,6 +9,8 @@ const props = defineProps<{
   saetze: { id: string; text: string }[];
   /** Die Texte der App (src/data/meldungen.yaml). */
   texte: { id: string; text: string }[];
+  /** "finden": nur finden und berichtigen. */
+  stufe?: string;
   /** Die Aufgabennummer, die der Explainer gibt. */
   seed: number;
   /** Ob der Explainer die Antwort geprüft hat. */
@@ -54,7 +56,7 @@ function setze(feld: keyof Eintrag, v: string): void {
 
 <template>
   <div class="ft">
-    <p>{{ t("ft.auftrag") }}</p>
+    <p>{{ t(task.nurFinden ? "ft.auftrag.finden" : "ft.auftrag") }}</p>
     <p class="satz">
       <template v-for="(w, i) in task.woerter" :key="i">
         <button
@@ -77,22 +79,25 @@ function setze(feld: keyof Eintrag, v: string): void {
           :value="eintraege[aktiv]?.wort"
           type="text"
           autocomplete="off"
+          autocapitalize="none"
           spellcheck="false"
           @input="setze('wort', ($event.target as HTMLInputElement).value)"
         />
       </label>
-      <Wahl
-        :legende="t('ft.artwahl')"
-        :optionen="ARTEN.map((a) => ({ id: a, text: t(`ft.art.${a}`) }))"
-        :wert="eintraege[aktiv]?.art ?? ''"
-        @wahl="setze('art', $event)"
-      />
-      <Wahl
-        :legende="t('ft.probewahl')"
-        :optionen="PROBEN.map((a) => ({ id: a, text: t(`ft.probename.${a}`) }))"
-        :wert="eintraege[aktiv]?.probe ?? ''"
-        @wahl="setze('probe', $event)"
-      />
+      <template v-if="!task.nurFinden">
+        <Wahl
+          :legende="t('ft.artwahl')"
+          :optionen="ARTEN.map((a) => ({ id: a, text: t(`ft.art.${a}`) }))"
+          :wert="eintraege[aktiv]?.art ?? ''"
+          @wahl="setze('art', $event)"
+        />
+        <Wahl
+          :legende="t('ft.probewahl')"
+          :optionen="PROBEN.map((a) => ({ id: a, text: t(`ft.probename.${a}`) }))"
+          :wert="eintraege[aktiv]?.probe ?? ''"
+          @wahl="setze('probe', $event)"
+        />
+      </template>
       <button type="button" class="wort" @click="entferne">{{ t("ft.doch") }}</button>
     </div>
   </div>

@@ -2,7 +2,7 @@
 title: Vorsilben ändern die Bedeutung
 description: "Verben mit Vorsilben bilden und die neue Bedeutung verstehen."
 competencies: [ableitung]
-scope: "Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück- vor einem Verb ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren)."
+scope: "Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück-, ver-, be-, ent-, zer-, un-, miss- ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren)."
 blocks:
   - type: section
     id: einstieg
@@ -33,6 +33,8 @@ blocks:
           - ["schreiben", "Wörter aufs Papier bringen"]
           - ["abschreiben", "etwas, das schon dasteht, übertragen"]
           - ["aufschreiben", "auf einen Zettel schreiben"]
+          - ["verschreiben", "aus Versehen falsch schreiben"]
+          - ["beschreiben", "sagen, wie etwas ist"]
       - type: definition
         term: Ableitung
         explanation: "Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er."
@@ -40,7 +42,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**."
+            text: "Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**. Auch **ver-, be-, ent-, zer-, un-, miss-** sind Vorsilben: entdecken, unklar, missverstehen."
       - type: example
         title: Achtung
         blocks:

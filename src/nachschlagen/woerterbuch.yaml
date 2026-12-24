@@ -59,7 +59,21 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["Saft", "Sand", "Seife", "Sofa"]
+            - answer: ["Farbe", "Fass"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: vue-component
+        id: finden
+        component: Woerterbuchseite
+        props:
+          modus: finden
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Maus", "hier"]
               seed: 1
           rejected:
             - answer: []

@@ -37,7 +37,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule)."
+            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so weiter. Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule)."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
@@ -56,7 +56,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["Banane", "Bär", "Besen", "Buch", "Bürste"]
+            - answer: ["Obst", "Ofen", "Ohr", "Öl", "Oma"]
               seed: 1
           rejected:
             - answer: []

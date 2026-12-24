@@ -36,6 +36,13 @@ export const zwischen = (w: string, a: string, b: string) => {
   const c = new Intl.Collator("de");
   return c.compare(a, w) <= 0 && c.compare(w, b) <= 0;
 };
+/** Die Nummer des Buchstabens, an dem sich der Vergleich zweier Wörter entscheidet (ä zählt wie a). */
+export function stelle(a: string, b: string): number {
+  const c = new Intl.Collator("de", { sensitivity: "base" });
+  let i = 0;
+  while (i < a.length && i < b.length && c.compare(a[i]!, b[i]!) === 0) i++;
+  return i + 1;
+}
 /** „Wort|f“ ist ein echtes, aber falsches Wort, „Wort|t“ ein Tippfehler, den die Rechtschreibhilfe findet. */
 export function liesHilfe(satz: string[]): { wort: string; art: string }[] {
   return satz.map((w) => {
@@ -61,6 +68,17 @@ export function generate(seed: number, p: Props): Task {
   }
   if (p.modus === "grundform")
     return { ...basis, auftrag: t("wb.auftrag.grundform", { wort: s.erstes }), woerter: [], loesung: [s.letztes] };
+  if (p.modus === "finden") {
+    const [form = "", grund = ""] = s.woerter;
+    const c = new Intl.Collator("de");
+    const lage = c.compare(grund, s.erstes) < 0 ? "davor" : c.compare(grund, s.letztes) > 0 ? "danach" : "hier";
+    return {
+      ...basis,
+      auftrag: t("wb.auftrag.finden", { wort: form, erstes: s.erstes, letztes: s.letztes }),
+      woerter: [form],
+      loesung: [grund, lage],
+    };
+  }
   if (p.modus === "seite") {
     const woerter = z.mische(s.woerter);
     return {
@@ -90,12 +108,15 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   if (!answer) return false;
   if (task.modus === "ordnen") return gleich(answer, task.loesung);
   if (task.modus === "grundform") return ohneBegleiter(answer[0] ?? "", task.loesung[0] ?? "") === task.loesung[0];
+  if (task.modus === "finden")
+    return ohneBegleiter(answer[0] ?? "", task.loesung[0] ?? "") === task.loesung[0] && answer[1] === task.loesung[1];
   return gleich(sortiert(answer), sortiert(task.loesung));
 }
 export const solution = (task: Task): Answer => [...task.loesung];
 export function wrong(task: Task): Answer {
   if (task.modus === "ordnen") return [...task.loesung].reverse();
   if (task.modus === "grundform") return [task.woerter[0] ?? "x"];
+  if (task.modus === "finden") return [task.loesung[0] ?? "", task.loesung[1] === "hier" ? "davor" : "hier"];
   return task.loesung.slice(1);
 }
 export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?: string): string | undefined {
@@ -105,12 +126,21 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
   if (check(task, a)) return undefined;
   if (task.modus === "ordnen") {
     const i = task.loesung.findIndex((w, k) => a[k] !== w);
-    return t("wb.ordnen.falsch", { wort: a[i] ?? "", n: String(i + 1) });
+    const x = a[i] ?? "";
+    const y = task.loesung[i] ?? "";
+    return t("wb.ordnen.falsch", { wort: x, anderes: y, n: String(stelle(x, y)) });
   }
   if (task.modus === "grundform") {
     const g = ohneBegleiter(a[0] ?? "", task.loesung[0] ?? "");
     if (g.toLowerCase() === task.loesung[0]?.toLowerCase()) return t("wb.grundform.gross");
     return t("wb.grundform.falsch");
+  }
+  if (task.modus === "finden") {
+    const grund = task.loesung[0] ?? "";
+    if (ohneBegleiter(a[0] ?? "", grund) !== grund) return t("wb.grundform.falsch");
+    if (!a[1]) return t("wb.fehlt.finden");
+    const leit = task.loesung[1] === "danach" ? task.letztes : task.erstes;
+    return t("wb.finden.lage", { wort: grund, anderes: leit, n: String(stelle(grund, leit)) });
   }
   if (task.modus === "seite") {
     const zuviel = a.find((w) => !task.loesung.includes(w));
@@ -129,9 +159,19 @@ export function describe(task: Task, _p: Props, _lang: string): { task: string; 
       task: `${task.auftrag} ${task.woerter.join(" ")}`,
       solution: task.loesung.map((i) => task.woerter[Number(i)]).join(", "),
     };
+  if (task.modus === "finden")
+    return {
+      task: task.auftrag,
+      solution: `${task.loesung[0]}: ${text(_p.texte, `wb.lage.${task.loesung[1]}`)}`,
+    };
   return {
     task: `${task.auftrag} ${task.woerter.join(", ")}`,
-    solution: task.loesung.join(", "),
+    solution:
+      task.modus === "ordnen"
+        ? task.loesung
+            .map((w, i) => (i ? `${w} (${stelle(task.loesung[i - 1]!, w)}. Buchstabe entscheidet)` : w))
+            .join(", ")
+        : task.loesung.join(", "),
   };
 }
 

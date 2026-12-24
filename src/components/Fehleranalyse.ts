@@ -13,7 +13,7 @@ export const PASST: Record<string, string[]> = {
   ende: ["verlaengern"],
   umlaut: ["ableiten"],
   lang: ["sprechen", "nachschlagen"],
-  kurz: ["sprechen", "nachschlagen"],
+  kurz: ["sprechen", "verlaengern", "nachschlagen"],
   s: ["sprechen", "verlaengern", "nachschlagen"],
   merk: ["nachschlagen"],
 };
@@ -25,6 +25,8 @@ export interface Satz {
 export interface Props {
   texte: { id: string; text: string }[];
   saetze: Satz[];
+  /** "finden": nur finden und berichtigen; sonst auch einordnen. */
+  stufe?: string | undefined;
 }
 export interface Wort {
   /** Wie es im Text steht (bei einem Fehler falsch). */
@@ -36,6 +38,8 @@ export interface Wort {
 }
 export interface Task {
   woerter: Wort[];
+  /** Nur finden und berichtigen. */
+  nurFinden: boolean;
 }
 export type Answer = string[];
 
@@ -49,15 +53,35 @@ export function lies(t: string): Wort[] {
   });
 }
 
+/** 3 bis 5 Sätze mit zusammen 2 bis 5 Fehlern. */
 export function generate(seed: number, p: Props): Task {
-  const durchgang = Math.floor((seed - 1) / p.saetze.length);
-  const s = zufall(durchgang + 61).mische(p.saetze)[(seed - 1) % p.saetze.length] as Satz;
-  return { woerter: lies(s.text) };
+  const z = zufall(seed * 61);
+  const alle = z.mische(p.saetze).map((s) => lies(s.text));
+  const zahl = (w: Wort[]) => w.filter((x) => x.richtig).length;
+  const saetze = 3 + z.ganz(3);
+  const soll = 2 + z.ganz(4);
+  const gewaehlt: Wort[][] = [];
+  let n = 0;
+  for (const s of alle) {
+    if (gewaehlt.length === saetze) break;
+    if (zahl(s) > 0 && n + zahl(s) <= soll) {
+      gewaehlt.push(s);
+      n += zahl(s);
+    }
+  }
+  const richtige = alle.filter((s) => zahl(s) === 0);
+  while (gewaehlt.length < 3 && richtige.length) gewaehlt.push(richtige.pop()!);
+  return { woerter: z.mische(gewaehlt).flat(), nurFinden: p.stufe === "finden" };
 }
 
 export const fehler = (task: Task) => task.woerter.flatMap((w, i) => (w.richtig ? [{ i, ...w }] : []));
 export const solution = (task: Task): Answer =>
-  fehler(task).map((f) => `${f.i}|${f.richtig}|${f.art}|${PASST[f.art]![0]}`);
+  fehler(task).map((f) =>
+    task.nurFinden ? `${f.i}|${f.richtig}||` : `${f.i}|${f.richtig}|${f.art}|${PASST[f.art]![0]}`,
+  );
+/** Bei ß ist „langer Vokal“ so richtig wie „s-Laut“: ß steht ja wegen des langen Vokals. */
+const arten = (f: { art: string; richtig: string }) =>
+  f.art === "s" && f.richtig.includes("ß") ? ["s", "lang"] : [f.art];
 const zerlege = (a: string) => {
   const [i = "", wort = "", art = "", probe = ""] = a.split("|");
   return { i: Number(i), wort, art, probe };
@@ -70,7 +94,12 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   return (
     ist.length === soll.length &&
     soll.every((f) =>
-      ist.some((a) => a.i === f.i && a.wort === f.richtig && a.art === f.art && PASST[f.art]!.includes(a.probe)),
+      ist.some(
+        (a) =>
+          a.i === f.i &&
+          a.wort === f.richtig &&
+          (task.nurFinden || (arten(f).includes(a.art) && PASST[f.art]!.includes(a.probe))),
+      ),
     )
   );
 }
@@ -89,18 +118,20 @@ export function reason(task: Task, answer: Answer | undefined, p: Props, _lang?:
   for (const x of a) {
     const f = soll.find((s) => s.i === x.i)!;
     if (x.wort !== f.richtig) return t(`ft.wort.${f.art}`, { wort: f.zeigt });
-    if (x.art !== f.art) return t("ft.art", { wort: f.zeigt });
+    if (task.nurFinden) continue;
+    if (!arten(f).includes(x.art)) return t("ft.art", { wort: f.zeigt });
     if (!PASST[f.art]!.includes(x.probe)) return t("ft.probe", { wort: f.zeigt });
   }
-  return t("ft.weitere", { anzahl: String(soll.length - a.length) });
+  const offen = soll.length - a.length;
+  return offen === 1 ? t("ft.weitere.eins") : t("ft.weitere", { anzahl: String(offen) });
 }
 export const unanswered = (p: Props, _lang?: string): string => text(p.texte, "ft.fehlt");
 
 export function describe(task: Task, p: Props, _lang: string): { task: string; solution: string } {
   return {
-    task: `${text(p.texte, "ft.auftrag")} ${task.woerter.map((w) => w.zeigt + w.nach).join(" ")}`,
+    task: `${text(p.texte, task.nurFinden ? "ft.auftrag.finden" : "ft.auftrag")} ${task.woerter.map((w) => w.zeigt + w.nach).join(" ")}`,
     solution: fehler(task)
-      .map((f) => `${f.zeigt} → ${f.richtig} (${text(p.texte, `ft.art.${f.art}`)})`)
+      .map((f) => `${f.zeigt} → ${f.richtig}${task.nurFinden ? "" : ` (${text(p.texte, `ft.art.${f.art}`)})`}`)
       .join("; "),
   };
 }

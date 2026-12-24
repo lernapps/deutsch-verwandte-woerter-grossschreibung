@@ -179,3 +179,43 @@
     fuge: "-",
     bedeutung: "der Schlüssel für die Tür von einem Haus",
   }
+- {
+    id: kinderzimmer,
+    wort: "Kinderzimmer",
+    artikel: "das",
+    erst: "Kind",
+    erstArtikel: "das",
+    grund: "zimmer",
+    fuge: "er",
+    bedeutung: "das Zimmer für ein Kind",
+  }
+- {
+    id: bilderbuch,
+    wort: "Bilderbuch",
+    artikel: "das",
+    erst: "Bild",
+    erstArtikel: "das",
+    grund: "buch",
+    fuge: "er",
+    bedeutung: "ein Buch voller Bilder",
+  }
+- {
+    id: jahresanfang,
+    wort: "Jahresanfang",
+    artikel: "der",
+    erst: "Jahr",
+    erstArtikel: "das",
+    grund: "anfang",
+    fuge: "es",
+    bedeutung: "die ersten Tage eines Jahres",
+  }
+- {
+    id: tageslicht,
+    wort: "Tageslicht",
+    artikel: "das",
+    erst: "Tag",
+    erstArtikel: "der",
+    grund: "licht",
+    fuge: "es",
+    bedeutung: "das Licht am Tag",
+  }

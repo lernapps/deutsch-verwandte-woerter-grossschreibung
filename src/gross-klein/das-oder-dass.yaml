@@ -68,7 +68,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["dass", "das"]
+            - answer: ["Das", "das"]
               seed: 1
           rejected:
             - answer: ["", ""]

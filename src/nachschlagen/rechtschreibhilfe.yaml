@@ -17,10 +17,10 @@ blocks:
             info: "Sie kennt Wörter, aber nicht immer die Bedeutung im Satz."
           - text: "Nein, echte Wörter an der falschen Stelle übersieht sie leicht."
             correct: true
-            info: "„Das Buch ist auf das Sofa“ gibt es als Wörter, ist aber falsch."
-          - text: "Ja, wenn man langsam tippt."
+            info: "In „Wir sind seid gestern hier“ gibt es jedes Wort, aber „seid“ ist falsch."
+          - text: "Ja, wenn alle Nomen groß sind."
             correct: false
-            info: "Wie schnell du tippst, ändert nichts daran, was die Hilfe prüft."
+            info: "Auch dann kann ein falsches, aber echtes Wort im Satz stehen."
         explanation: "Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes."
   - type: section
     id: regel
@@ -56,7 +56,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["3"]
+            - answer: ["2"]
               seed: 1
           rejected:
             - answer: []
@@ -90,7 +90,7 @@ blocks:
         explanation: "Nur das Lesen zeigt, ob das Wort passt."
       - type: open-task
         id: nachschlagen
-        task: "Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf."
+        task: "Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Hast du kein Wörterbuch, nimm diesen Eintrag: „Kür|bis, der; die Kür|bis|se“, Leitwörter „Kur“ und „Kuss“, und erkläre, was er dir sagt. Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf."
         points:
           - { text: "Du hast die Grundform gesucht.", source: /nachschlagen/grundform/#regel }
           - { text: "Zu jedem Wort stehen Schreibung und Trennung.", source: /nachschlagen/woerterbuch/#regel }

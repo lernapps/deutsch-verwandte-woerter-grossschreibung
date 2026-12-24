@@ -54,6 +54,20 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
+        id: finden
+        component: Fehleranalyse
+        props:
+          stufe: finden
+          saetze: { data: fehlertexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["1|Vater||", "5|Samstag||", "17|Mütze||", "19|Brille||"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: vue-component
         id: fehlertext
         component: Fehleranalyse
         props:
@@ -61,7 +75,13 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["1|weiß|s|sprechen", "4|Zwerg|ende|verlaengern", "10|sehr|lang|sprechen"]
+            - answer:
+                [
+                  "1|Vater|merk|nachschlagen",
+                  "5|Samstag|gross|artikel",
+                  "17|Mütze|kurz|sprechen",
+                  "19|Brille|kurz|sprechen",
+                ]
               seed: 1
           rejected:
             - answer: []

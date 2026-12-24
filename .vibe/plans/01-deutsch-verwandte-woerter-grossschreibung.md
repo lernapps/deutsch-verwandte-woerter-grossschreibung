@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-verwandte-woerter-grossschreibung, first version

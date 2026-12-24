@@ -21,3 +21,11 @@
 - { id: v14, nicht: "-", grund: "stehen", v: "an", bedeutung: "in einer Schlange warten" }
 - { id: v15, nicht: "ab", grund: "geben", v: "zurück", bedeutung: "etwas, das du geliehen hast, wieder bringen" }
 - { id: v16, nicht: "-", grund: "kommen", v: "mit", bedeutung: "jemanden begleiten" }
+- { id: v17, nicht: "-", grund: "laufen", v: "ver", bedeutung: "den Weg nicht mehr finden" }
+- { id: v18, nicht: "-", grund: "malen", v: "be", bedeutung: "Farbe auf ein Ding auftragen" }
+- { id: v19, nicht: "-", grund: "decken", v: "ent", bedeutung: "etwas zum ersten Mal finden" }
+- { id: v20, nicht: "-", grund: "reißen", v: "zer", bedeutung: "etwas in Stücke ziehen" }
+- { id: v21, nicht: "-", grund: "verstehen", v: "miss", bedeutung: "etwas falsch auffassen" }
+- { id: v22, nicht: "-", grund: "laufen", v: "ent", bedeutung: "von zu Hause fortrennen" }
+- { id: v23, nicht: "-", grund: "steigen", v: "be", bedeutung: "auf einen Berg oder eine Leiter klettern" }
+- { id: v24, nicht: "-", grund: "schlafen", v: "ver", bedeutung: "zu spät aufwachen" }

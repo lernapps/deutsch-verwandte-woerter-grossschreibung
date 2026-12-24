@@ -86,6 +86,15 @@ const wort = computed(() =>
   [vor.value, (task.value.kern.stamm ?? "").toLowerCase(), nach.value].filter((x) => x && x !== "-").join(" + "),
 );
 
+// nach „Prüfen“: das echte Wort mit seiner richtigen Schreibung, sonst bleiben es Bausteine
+const treffer = computed(() =>
+  task.value.treffer.find(
+    (x) =>
+      (x.vor ?? "").toLowerCase() === (vor.value === "-" ? "" : vor.value) &&
+      (x.nach ?? "") === (nach.value === "-" ? "" : nach.value),
+  ),
+);
+
 function waehle(v: string): void {
   if (aktiv.value < 0) return;
   const neu = task.value.kandidaten.map((_, i) => wahl.value[i] ?? "");
@@ -162,10 +171,8 @@ function baue(): void {
       </fieldset>
       <p class="netz-gesteckt" aria-live="polite">
         {{ t("netz.bauen.wort") }}
-        <strong v-if="gezeigt"
-          ><span class="affix">{{ vor === "-" ? "" : vor }}</span
-          ><span class="stamm">{{ task.kern.stamm }}</span
-          ><span class="affix">{{ nach === "-" ? "" : nach }}</span></strong
+        <strong v-if="gezeigt && treffer"
+          ><span v-for="(s, i) in teile(treffer)" :key="i" :class="s.rolle">{{ s.text }}</span></strong
         >
         <strong v-else>{{ wort }}</strong>
       </p>

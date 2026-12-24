@@ -13,6 +13,9 @@ test("50 Aufgaben", () => {
     const f = fehler(t);
     expect(f.length).toBeGreaterThanOrEqual(2);
     expect(f.length).toBeLessThanOrEqual(5);
+    const saetzeZahl = t.woerter.filter((w) => w.nach.includes(".")).length;
+    expect(saetzeZahl).toBeGreaterThanOrEqual(3);
+    expect(saetzeZahl).toBeLessThanOrEqual(5);
     for (const x of f) {
       expect(x.richtig).not.toBe(x.zeigt);
       expect(PASST[x.art]).toBeTruthy();
@@ -26,5 +29,14 @@ test("50 Aufgaben", () => {
       expect(m).toBeTruthy();
       expect(m).not.toMatch(/ft\.|\{/);
     }
+  }
+});
+
+test("Stufe finden: ohne Einordnen", () => {
+  const q: Props = { ...p, stufe: "finden" };
+  for (let seed = 1; seed <= 20; seed++) {
+    const t = generate(seed, q);
+    expect(check(t, solution(t))).toBe(true);
+    expect(reason(t, wrong(t), q)).toBeTruthy();
   }
 });

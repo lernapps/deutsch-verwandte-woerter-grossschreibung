@@ -1,10 +1,11 @@
 <script setup lang="ts">
 // Woerterbuchseite: ordnen, Grundform, Leitwörter, Rechtschreibhilfe. Logik: Woerterbuchseite.ts.
 import { computed, ref, useId, watch } from "vue";
+import Wahl from "./Wahl.vue";
 import { generate, type Answer } from "./Woerterbuchseite.ts";
 
 const props = defineProps<{
-  /** ordnen, grundform, seite oder hilfe. @verbatim */
+  /** ordnen, grundform, finden, seite oder hilfe. @verbatim */
   modus: string;
   /** Die Aufgaben (src/data/woerterbuch.yaml). */
   daten: { id: string; modus: string; woerter: string[]; erstes: string; letztes: string }[];
@@ -20,11 +21,13 @@ const emit = defineEmits<{ answer: [Answer | undefined] }>();
 const task = computed(() => generate(props.seed, props));
 const gewaehlt = ref<string[]>([]);
 const eingabe = ref("");
+const lage = ref("");
 watch(
   () => props.seed,
   () => {
     gewaehlt.value = [];
     eingabe.value = "";
+    lage.value = "";
   },
 );
 const id = useId();
@@ -40,6 +43,10 @@ function tippe(v: string): void {
 function leeren(): void {
   gewaehlt.value = [];
   melde();
+}
+function finde(): void {
+  const g = eingabe.value.trim();
+  emit("answer", g || lage.value ? [g, lage.value] : undefined);
 }
 function schreibe(): void {
   emit("answer", eingabe.value.trim() ? [eingabe.value.trim()] : undefined);
@@ -72,8 +79,43 @@ function schreibe(): void {
 
     <label v-else-if="task.modus === 'grundform'" class="feld" :for="id">
       <span>{{ t("wb.grundform") }}</span>
-      <input :id="id" v-model="eingabe" type="text" autocomplete="off" spellcheck="false" @input="schreibe" />
+      <input
+        :id="id"
+        v-model="eingabe"
+        type="text"
+        autocomplete="off"
+        autocapitalize="none"
+        spellcheck="false"
+        @input="schreibe"
+      />
     </label>
+
+    <template v-else-if="task.modus === 'finden'">
+      <p class="leitwoerter">
+        <strong>{{ task.erstes }}</strong> <span>{{ t("wb.seite.bis") }}</span> <strong>{{ task.letztes }}</strong>
+      </p>
+      <label class="feld" :for="id">
+        <span>{{ t("wb.grundform") }}</span>
+        <input
+          :id="id"
+          v-model="eingabe"
+          type="text"
+          autocomplete="off"
+          autocapitalize="none"
+          spellcheck="false"
+          @input="finde"
+        />
+      </label>
+      <Wahl
+        :legende="t('wb.lage')"
+        :optionen="['davor', 'hier', 'danach'].map((x) => ({ id: x, text: t(`wb.lage.${x}`) }))"
+        :wert="lage"
+        @wahl="
+          lage = $event;
+          finde();
+        "
+      />
+    </template>
 
     <template v-else-if="task.modus === 'seite'">
       <p class="leitwoerter">

@@ -12,9 +12,9 @@ blocks:
         id: hoeren
         text: "„Berg“ klingt am Ende wie k. Wie prüfst du, was du schreibst?"
         options:
-          - text: "Ich sage das Wort lauter."
+          - text: "Ich suche ein Wort, das sich reimt."
             correct: false
-            info: "Auch laut klingt das Ende wie k. Du musst den Buchstaben hörbar machen."
+            info: "Ein Reimwort wie „Werk“ sagt nichts darüber, wie „Berg“ geschrieben wird."
           - text: "Ich schreibe, was ich höre."
             correct: false
             info: "Dann stünde „Berk“. Am Wortende hört man oft nicht den richtigen Buchstaben."

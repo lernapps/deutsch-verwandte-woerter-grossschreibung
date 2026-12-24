@@ -44,13 +44,23 @@ function nimm(k: Karte): void {
   sichere();
 }
 const inFach = (f: string) => karten.value.filter((k) => k.fach === f);
+const meiste = () => Math.max(0, ...ARTEN.map((a) => inFach(a).length));
+const voll = (f: string) => inFach(f).length > 0 && inFach(f).length === meiste();
 </script>
 
 <template>
   <div class="kartei">
     <label class="feld" :for="id">
       <span>{{ t("kartei.wort") }}</span>
-      <input :id="id" v-model="wort" type="text" maxlength="40" autocomplete="off" spellcheck="false" />
+      <input
+        :id="id"
+        v-model="wort"
+        type="text"
+        maxlength="40"
+        autocomplete="off"
+        autocapitalize="none"
+        spellcheck="false"
+      />
     </label>
     <Wahl
       :legende="t('ft.artwahl')"
@@ -62,10 +72,10 @@ const inFach = (f: string) => karten.value.filter((k) => k.fach === f);
     <p aria-live="polite">{{ hinweis }}</p>
 
     <ul class="faecher">
-      <li v-for="a in ARTEN" :key="a" class="fach">
+      <li v-for="a in ARTEN" :key="a" class="fach" :class="{ voll: voll(a) }">
         <p>
           <strong>{{ t(`ft.art.${a}`) }}</strong
-          >: {{ inFach(a).length }}
+          >: {{ inFach(a).length }}<span v-if="voll(a)"> {{ t("kartei.voll") }}</span>
         </p>
         <ul v-if="inFach(a).length">
           <li v-for="(k, i) in inFach(a)" :key="i">
@@ -114,6 +124,9 @@ const inFach = (f: string) => karten.value.filter((k) => k.fach === f);
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
   gap: 0.75rem;
+}
+.fach.voll {
+  border: 4px double var(--page-accent);
 }
 .fach {
   border: 2px solid var(--page-border);

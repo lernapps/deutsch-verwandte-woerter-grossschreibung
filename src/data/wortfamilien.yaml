@@ -61,13 +61,14 @@
       }
     - { wort: "Bach", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein kleiner Fluss" }
     - { wort: "Balken", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein langes, dickes Stück Holz" }
+    - { wort: "Backbord", art: "nomen", artikel: "das", verbindungen: [], hinweis: "die linke Seite eines Schiffes" }
 - id: hand
   kern: { wort: "Hand", art: "nomen", stamm: "Hand", artikel: "die" }
   nachbarn:
     - { wort: "Hände", art: "nomen", stamm: "Händ", artikel: "die", nach: "e", verbindungen: ["wortfamilie"] }
     - { wort: "handlich", art: "adjektiv", stamm: "hand", nach: "lich", verbindungen: ["wortfamilie"] }
     - { wort: "Händchen", art: "nomen", stamm: "Händ", artikel: "das", nach: "chen", verbindungen: ["wortfamilie"] }
-    - { wort: "einhändig", art: "adjektiv", stamm: "händ", vor: "ein", nach: "ig", verbindungen: ["wortfamilie"] }
+    - { wort: "behandeln", art: "verb", stamm: "hand", vor: "be", nach: "eln", verbindungen: ["wortfamilie"] }
     - { wort: "aushändigen", art: "verb", stamm: "händ", vor: "aus", nach: "igen", verbindungen: ["wortfamilie"] }
     - { wort: "Hanf", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze" }
     - { wort: "Hemd", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Kleidungsstück" }
@@ -79,7 +80,7 @@
   nachbarn:
     - { wort: "zählen", art: "verb", stamm: "zähl", nach: "en", verbindungen: ["wortfamilie"] }
     - { wort: "Zahlung", art: "nomen", stamm: "Zahl", artikel: "die", nach: "ung", verbindungen: ["wortfamilie"] }
-    - { wort: "zahlreich", art: "adjektiv", stamm: "zahl", nach: "reich", verbindungen: ["wortfamilie"] }
+    - { wort: "zahllos", art: "adjektiv", stamm: "zahl", nach: "los", verbindungen: ["wortfamilie"] }
     - { wort: "Anzahl", art: "nomen", stamm: "zahl", artikel: "die", vor: "An", verbindungen: ["wortfamilie"] }
     - { wort: "bezahlen", art: "verb", stamm: "zahl", vor: "be", nach: "en", verbindungen: ["wortfamilie"] }
     - { wort: "Zähler", art: "nomen", stamm: "Zähl", artikel: "der", nach: "er", verbindungen: ["wortfamilie"] }
@@ -100,6 +101,13 @@
     - { wort: "Schlaufe", art: "nomen", artikel: "die", verbindungen: [], hinweis: "eine Schlinge aus Band" }
     - { wort: "Schlange", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein Tier" }
     - { wort: "Schlamm", art: "nomen", artikel: "der", verbindungen: [], hinweis: "nasse, weiche Erde" }
+    - {
+        wort: "Schlafittchen",
+        art: "nomen",
+        artikel: "das",
+        verbindungen: [],
+        hinweis: "in „jemanden am Schlafittchen packen“: am Kragen",
+      }
 - id: land
   kern: { wort: "Land", art: "nomen", stamm: "Land", artikel: "das" }
   nachbarn:
@@ -119,6 +127,13 @@
         hinweis: "daran hält man sich an der Treppe fest",
       }
     - { wort: "Laden", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Geschäft" }
+    - {
+        wort: "Girlande",
+        art: "nomen",
+        artikel: "die",
+        verbindungen: [],
+        hinweis: "ein Schmuck aus Blättern oder Papier",
+      }
 - id: freund
   kern: { wort: "Freund", art: "nomen", stamm: "Freund", artikel: "der" }
   bauteile: { vor: ["-", "un", "be", "an"], nach: ["-", "lich", "schaft", "en"] }

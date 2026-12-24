@@ -77,9 +77,9 @@ blocks:
           - text: das Bücherregalkinderzimmer
             correct: false
             info: "Hier steht „Zimmer“ hinten. Das wäre ein Zimmer und kein Regal."
-          - text: der Regalbücherkinderzimmer
+          - text: das Kinderregalbücherzimmer
             correct: false
-            info: "Die Teile stehen durcheinander, und auch der Artikel passt nicht zum letzten Wort."
+            info: "Das letzte Wort ist „Zimmer“: Es wäre ein Zimmer."
         explanation: "Beim Aufbau zählt das Ende: Das Grundwort sagt, was es ist."
       - type: open-task
         id: erfinden

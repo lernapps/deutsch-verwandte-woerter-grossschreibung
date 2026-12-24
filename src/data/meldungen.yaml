@@ -65,7 +65,7 @@
 - { id: bau.zerlegen.fuge, text: "Ein Fugenzeichen gehört noch zum ersten Teil. Trenn erst dahinter." }
 - {
     id: bau.zerlegen.schnitt,
-    text: "Diese Trennung passt nicht zur Bedeutung. Hinten muss das Grundwort stehen, das sagt, was das Ding ist.",
+    text: "Diese Trennung passt nicht. Hinten steht das Grundwort, das sagt, was das Ding ist. Davor steht alles andere, auch wenn es selbst zusammengesetzt ist.",
   }
 - {
     id: bau.zerlegen.bestimmungswort,
@@ -127,10 +127,10 @@
     id: auftrag.probe.verlaengern,
     text: "Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger.",
   }
-- { id: frage.probe.verlaengern, text: "Welche längere Form sagt man wirklich?" }
+- { id: frage.probe.verlaengern, text: "Welche Form hilft dir, den Buchstaben zu hören?" }
 - {
     id: hinweis.probe.verlaengern,
-    text: "Sprich beide Formen laut: Welche gibt es? Die Probe muss dasselbe Wort verlängern.",
+    text: "Du brauchst dasselbe Wort, nur länger: Der Buchstabe muss nicht mehr am Ende stehen.",
   }
 - {
     id: schluss.falsch.verlaengern,
@@ -173,10 +173,7 @@
 - { id: gross.fehlt.m, text: "Namen von Menschen und Orten schreibt man groß. Einer fehlt noch." }
 - { id: gross.fehlt.n, text: "Ein Nomen fehlt noch. Prüfe: Kannst du der, die oder das davorsetzen?" }
 - { id: gross.fehlt.o, text: "Ein Nomen ohne Artikel fehlt noch. Setz probeweise der, die oder das davor." }
-- {
-    id: gross.fehlt.v,
-    text: "Ein Verb oder Adjektiv steht hier als Nomen. Achte auf Wörter wie beim, das, zum, vom oder nichts davor.",
-  }
+- { id: gross.fehlt.v, text: "Ein Verb oder Adjektiv steht hier als Nomen. Achte auf das oder ein davor." }
 - {
     id: gross.zuviel,
     text: "„{wort}“ schreibt man hier klein. Prüfe: Passt ein Artikel davor, und ist es dann ein Nomen im Satz?",
@@ -194,10 +191,7 @@
 - { id: wb.reihe, text: "Deine Reihenfolge:" }
 - { id: wb.neu, text: "Neu ordnen" }
 - { id: wb.fehlt.ordnen, text: "Tipp alle Wörter an." }
-- {
-    id: wb.ordnen.falsch,
-    text: "An Stelle {n} steht „{wort}“. Vergleiche Buchstabe für Buchstabe: erst den ersten, bei Gleichheit den zweiten, dann den dritten.",
-  }
+- { id: wb.ordnen.falsch, text: "Vergleiche „{wort}“ mit „{anderes}“: Der {n}. Buchstabe entscheidet." }
 - { id: wb.auftrag.grundform, text: "Du willst „{wort}“ nachschlagen. Unter welchem Wort steht es im Wörterbuch?" }
 - { id: wb.grundform, text: "Grundform" }
 - { id: wb.fehlt.grundform, text: "Schreib die Grundform." }
@@ -291,3 +285,19 @@
 - { id: bau.nach.igen, text: "Die Endung -igen macht aus einem Wort ein Verb." }
 - { id: bau.nach.ieren, text: "Die Endung -ieren macht aus einem Wort ein Verb." }
 - { id: bau.nach.eln, text: "Die Endung -eln macht aus einem Wort ein Verb." }
+- { id: ft.weitere.eins, text: "Was du notiert hast, stimmt. Es fehlt noch ein Fehler." }
+- { id: kartei.voll, text: "(hier liegt am meisten)" }
+- {
+    id: wb.auftrag.finden,
+    text: "Du hast „{wort}“ gelesen. Aufgeschlagen ist die Seite von „{erstes}“ bis „{letztes}“. Schreib die Grundform und sag, wo du sie findest.",
+  }
+- { id: wb.lage, text: "Wo steht das Wort?" }
+- { id: wb.lage.davor, text: "Weiter vorn: zurückblättern" }
+- { id: wb.lage.hier, text: "Auf dieser Seite" }
+- { id: wb.lage.danach, text: "Weiter hinten: vorblättern" }
+- { id: wb.fehlt.finden, text: "Schreib die Grundform und wähl, wo sie steht." }
+- {
+    id: wb.finden.lage,
+    text: "Die Grundform stimmt. Vergleiche „{wort}“ mit „{anderes}“: Der {n}. Buchstabe entscheidet.",
+  }
+- { id: ft.auftrag.finden, text: "In diesem Text stecken Fehler. Tipp jedes falsche Wort an und schreib es richtig." }

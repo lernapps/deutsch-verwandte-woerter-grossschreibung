@@ -8,10 +8,24 @@
 - { id: grund7, gruppe: grund, satz: "Unsere|a Lehrerin|n hat einen kleinen Papagei|n." }
 - { id: grund8, gruppe: grund, satz: "Hinter|a dem Haus|n steht ein riesiger Kürbis|n." }
 - { id: artikel1, gruppe: artikel, satz: "Der|a Hund|n mag Wurst|o und Käse|o." }
-- { id: artikel2, gruppe: artikel, satz: "Beim|a Essen|v darf niemand auf dem Stuhl|n stehen." }
+- { id: artikel2, gruppe: artikel, satz: "Das|a Schnarchen|v des Katers|n weckt alle." }
 - { id: artikel3, gruppe: artikel, satz: "Das|a Lachen|v der Ente|n hört man im ganzen Dorf|n." }
 - { id: artikel4, gruppe: artikel, satz: "Tom|m trinkt gern Milch|o mit Honig|o." }
-- { id: artikel5, gruppe: artikel, satz: "Zum|a Tanzen|v braucht man gute Laune|o." }
-- { id: artikel6, gruppe: artikel, satz: "Heute|a gibt es nichts Neues|v." }
-- { id: artikel7, gruppe: artikel, satz: "Vom|a vielen Rennen|v tun dem Pony|n die Beine|n weh." }
+- { id: artikel5, gruppe: artikel, satz: "Wir|a lieben das Tanzen|v und die Musik|o." }
+- { id: artikel6, gruppe: artikel, satz: "Ein|a Summen|v kommt aus dem Schrank|n." }
+- { id: artikel7, gruppe: artikel, satz: "Das|a Rennen|v macht dem Pony|n Spaß|o." }
 - { id: artikel8, gruppe: artikel, satz: "Opa|n kauft frisches Brot|o und Butter|o." }
+- { id: grund9, gruppe: grund, satz: "Am|a Abend|n liest Opa|n eine Geschichte|n vor." }
+- { id: grund10, gruppe: grund, satz: "Unser|a Hamster|n versteckt Nüsse|n im Bett|n." }
+- { id: grund11, gruppe: grund, satz: "Lena|m malt mit Ben|m ein großes Schiff|n." }
+- { id: grund12, gruppe: grund, satz: "Die|a Enten|n schwimmen langsam über den Teich|n." }
+- { id: grund13, gruppe: grund, satz: "Heute|a kocht Papa|n eine heiße Suppe|n." }
+- { id: grund14, gruppe: grund, satz: "Der|a Zirkus|n kommt nächste Woche|n nach Bremen|m." }
+- { id: grund15, gruppe: grund, satz: "Ein|a Frosch|n sitzt auf meinem Schuh|n." }
+- { id: artikel9, gruppe: artikel, satz: "Der|a Koch|n braucht Salz|o und Pfeffer|o." }
+- { id: artikel10, gruppe: artikel, satz: "Das|a Singen|v der Amsel|n klingt schön." }
+- { id: artikel11, gruppe: artikel, satz: "Ida|m isst Brot|o mit Käse|o." }
+- { id: artikel12, gruppe: artikel, satz: "Ein|a lautes Klopfen|v weckt den Hund|n." }
+- { id: artikel13, gruppe: artikel, satz: "Beide|a hören das Ticken|v der Uhr|n." }
+- { id: artikel14, gruppe: artikel, satz: "Oma|n trinkt Tee|o ohne Zucker|o." }
+- { id: artikel15, gruppe: artikel, satz: "Das|a Lesen|v im Zelt|n ist gemütlich." }

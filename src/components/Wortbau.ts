@@ -53,7 +53,7 @@ export interface Task {
 }
 export type Answer = string[];
 
-const FUGEN = ["-", "n", "s", "e", "en"];
+const FUGEN = ["-", "n", "s", "e", "en", "er", "es"];
 const ARTIKEL = ["der", "die", "das"];
 const gross = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);
 const nimm = <T>(liste: readonly T[] | undefined, seed: number): T => {

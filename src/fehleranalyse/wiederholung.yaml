@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Alle Proben auf einen Blick
+description: "Bevor du Fehler ordnest: Welche Probe beantwortet welche Frage?"
+competencies: [rechtschreibfehler-analysieren]
+scope: "Wiederholung der Proben: Verlängern (Wortende), Ableiten (ä, äu), Artikelprobe (groß), Ersatzprobe (das, dass) und Nachschlagen."
+blocks:
+  - type: text
+    text: "Kannst du das schon? Ich kann verlängern und ableiten. Ich kann mit der Artikelprobe Nomen erkennen. Ich kann mit der Ersatzprobe das und dass unterscheiden. Ich kann ein Wort nachschlagen."
+  - type: table
+    caption: Fünf Wege zur richtigen Schreibung.
+    header: [Frage, So prüfst du]
+    rows:
+      - ["b/p, d/t, g/k am Ende?", "Verlängern: Wald, die Wälder"]
+      - ["ä oder e, äu oder eu?", "Ableiten: die Bäume, der Baum"]
+      - ["groß oder klein?", "Artikelprobe: die Milch"]
+      - ["das oder dass?", "Ersatzprobe: dieses, welches"]
+      - ["keine Probe passt?", "Nachschlagen"]
+  - type: single-choice
+    id: probe-waehlen
+    text: "Wie prüfst du das g in „Zwerg“?"
+    options:
+      - { text: "Verlängern: die Zwerge", correct: true, info: "Du hörst das g." }
+      - { text: "Ableiten: ein Wort mit a suchen", correct: false, info: "Ableiten hilft bei ä und äu." }
+      - { text: "Ersatzprobe mit „dieses“", correct: false, info: "Die Ersatzprobe gehört zu das und dass." }
+    explanation: "Am Wortende hilft das Verlängern."

@@ -33,7 +33,7 @@ blocks:
           - ["-heit, -keit, -ung", "Nomen", "Freiheit, Heiterkeit, Meinung"]
           - ["-schaft, -nis", "Nomen", "Freundschaft, Zeugnis"]
           - ["-lich, -ig, -isch", "Adjektiv", "freundlich, sonnig, kindisch"]
-          - ["-bar, -los, -reich", "Adjektiv", "essbar, sorglos, zahlreich"]
+          - ["-bar, -los", "Adjektiv", "essbar, sorglos"]
           - ["-chen", "Nomen", "Händchen"]
           - ["-igen, -ieren, -eln", "Verb", "reinigen, halbieren, lächeln"]
       - type: note
@@ -45,7 +45,7 @@ blocks:
         title: So hilft die Nachsilbe
         blocks:
           - type: text
-            text: "**Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.\n\n**Gegenbeispiel:** „Der Teich“ endet nicht mit der Nachsilbe „-ich“: Ohne „ich“ bleibt kein Stamm übrig.\n\n**Typischer Fehler:** „die freundschaft“ klein schreiben."
+            text: "**Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.\n\n**Gegenbeispiel:** „Der Fisch“ hat nicht die Nachsilbe „-isch“: Ohne „isch“ bleibt kein Stamm übrig.\n\n**Typischer Fehler:** „die freundschaft“ klein schreiben."
   - type: section
     id: uebung
     title: Übung

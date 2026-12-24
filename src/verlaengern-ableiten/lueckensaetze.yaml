@@ -18,9 +18,9 @@ blocks:
           - text: "Verlängern: die Häuser"
             correct: false
             info: "Das Wort ist schon lang. Am Ende ist hier nichts unsicher."
-          - text: "Gar keine"
+          - text: "Verlängern: hoch, höher"
             correct: false
-            info: "äu und eu klingen gleich. Ohne Probe rätst du."
+            info: "„höher“ verlängert „hoch“, nicht das Wort mit der Lücke."
         explanation: "Am Wortende hilft Verlängern, beim Vokal Ableiten."
   - type: section
     id: regel

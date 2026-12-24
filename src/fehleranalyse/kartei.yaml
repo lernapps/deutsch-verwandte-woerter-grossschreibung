@@ -18,9 +18,9 @@ blocks:
           - text: "Die Fehlerart erkennen und die Probe üben."
             correct: true
             info: "So kannst du auch andere Wörter mit derselben Art prüfen."
-          - text: "Den Fehler vergessen."
+          - text: "Nur das eine Wort auswendig lernen."
             correct: false
-            info: "Dann kommt er wieder."
+            info: "Dann hilft es dir bei anderen Wörtern mit derselben Fehlerart nicht."
         explanation: "Die Kartei ordnet nach der Art des Fehlers."
   - type: section
     id: kartei
