@@ -95,13 +95,13 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 
 ### Aufgabe vorsilbe-finden
 
-- Aufgabe: Welcher Teil ist die Vorsilbe in „aussteigen“?
+- Aufgabe: In welchem Wort ist „ver“ eine Vorsilbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ aus – aus + steigen: „aus“ steht vor dem Stamm.
-  - ✗ steig – „steig“ ist der Stamm.
-  - ✗ en – „-en“ steht hinten. Das ist die Endung.
-- Lösung: aus
+  - ✓ verlaufen – ver + laufen: Ohne „ver“ bleibt ein Wort.
+  - ✗ Vers – Ohne „Ver“ bleibt nur ein s.
+  - ✗ Verb – Ohne „Ver“ bleibt nur ein b.
+- Lösung: verlaufen
 - Erklärung: Die Vorsilbe steht vor dem Stamm.
 - Link: [../?via=tutor#vorsilbe-finden](../?via=tutor#vorsilbe-finden)
 

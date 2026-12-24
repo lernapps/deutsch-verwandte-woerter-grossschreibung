@@ -96,9 +96,9 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 - Aufgabe: Welches Wort unterstreicht eine Rechtschreibhilfe sicher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ seid (statt „seit“) – „seid“ gibt es. Die Hilfe kann es übersehen.
+  - ✗ Rat (statt „Rad“) – „Rat“ gibt es. Die Hilfe kann es übersehen.
   - ✓ Hnud – Dieses Wort gibt es nicht.
-  - ✗ Mal (statt „Mahl“) – „Mal“ gibt es auch. Die Hilfe kann es übersehen.
+  - ✗ fiel (statt „viel“) – „fiel“ gibt es auch. Die Hilfe kann es übersehen.
 - Lösung: Hnud
 - Erklärung: Die Hilfe findet vor allem Wörter, die es nicht gibt.
 - Link: [../?via=tutor#unterstrichen](../?via=tutor#unterstrichen)

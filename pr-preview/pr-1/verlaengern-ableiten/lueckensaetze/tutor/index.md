@@ -182,10 +182,10 @@ Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft
 - Aufgabe: Bei „die W_lder im Wal_“: Wie gehst du vor?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zweimal verlängern – Beim ersten Loch fehlt ein Vokal. Dafür suchst du ein verwandtes Wort.
-  - ✓ Erst ableiten (Wald), dann verlängern (die Wälder) – ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe.
-  - ✗ Zweimal ableiten – Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen.
-- Lösung: Erst ableiten (Wald), dann verlängern (die Wälder)
+  - ✗ Erste Lücke verlängern, zweite ableiten – Umgekehrt: Der Vokal braucht ein verwandtes Wort mit a.
+  - ✓ Erste Lücke ableiten, zweite verlängern – ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe.
+  - ✗ Erste Lücke ableiten, zweite ableiten – Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen.
+- Lösung: Erste Lücke ableiten, zweite verlängern
 - Erklärung: Ein Wort kann beide Proben brauchen.
 - Link: [../?via=tutor#beide-proben](../?via=tutor#beide-proben)
 

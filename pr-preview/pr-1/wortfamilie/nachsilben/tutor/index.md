@@ -101,7 +101,7 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ frei – „frei“ ist der Stamm.
   - ✓ heit – frei + heit: „-heit“ macht ein Nomen.
-  - ✗ eit – Die Nachsilbe beginnt mit h: -heit.
+  - ✗ keit – „-keit“ steht in „Heiterkeit“. Hier steht „heit“.
 - Lösung: heit
 - Erklärung: Die Nachsilbe steht hinter dem Stamm.
 - Link: [../?via=tutor#nachsilbe-finden](../?via=tutor#nachsilbe-finden)

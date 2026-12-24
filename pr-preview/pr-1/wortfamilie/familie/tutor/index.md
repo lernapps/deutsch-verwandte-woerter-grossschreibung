@@ -102,13 +102,13 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
 
 ### Aufgabe gehoert
 
-- Aufgabe: Welches Wort gehört zur Familie von „spielen“?
+- Aufgabe: Welches Wort gehört zur Familie von „fahren“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ der Spiegel – Ein Spiegel hat mit spielen nichts zu tun.
-  - ✗ der Stiel – Ein Stiel ist ein Griff.
-  - ✓ der Spieler – Ein Spieler spielt: gleicher Stamm, passende Bedeutung.
-- Lösung: der Spieler
+  - ✗ die Farbe – „Farbe“ klingt ähnlich, hat aber mit fahren nichts zu tun.
+  - ✗ der Farn – Ein Farn ist eine Pflanze.
+  - ✓ der Fahrer – Ein Fahrer fährt: gleicher Stamm, passende Bedeutung.
+- Lösung: der Fahrer
 - Erklärung: Zur Familie gehören Stamm und Bedeutung.
 - Link: [../?via=tutor#gehoert](../?via=tutor#gehoert)
 

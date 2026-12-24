@@ -91,13 +91,13 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 
 ### Aufgabe nomen-finden
 
-- Aufgabe: Welches Wort ist ein Nomen?
+- Aufgabe: Alles ist hier groß gedruckt. Welches Wort ist ein Nomen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ schnell – „schnell“ sagt, wie etwas ist: ein Adjektiv.
-  - ✗ laufen – „laufen“ sagt, was man tut: ein Verb.
-  - ✓ Wiese – die Wiese: Es hat einen Artikel.
-- Lösung: Wiese
+  - ✗ SCHNELL – „schnell“ sagt, wie etwas ist: ein Adjektiv.
+  - ✗ LAUFEN – „laufen“ sagt, was man tut: ein Verb.
+  - ✓ WIESE – die Wiese: Es hat einen Artikel.
+- Lösung: WIESE
 - Erklärung: Vor ein Nomen passt ein Artikel.
 - Link: [../?via=tutor#nomen-finden](../?via=tutor#nomen-finden)
 

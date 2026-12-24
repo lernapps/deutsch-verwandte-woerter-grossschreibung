@@ -91,14 +91,14 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
 
 ### Aufgabe als-nomen
 
-- Aufgabe: In welchen Sätzen steht ein Verb als Nomen?
+- Aufgabe: Alles ist hier klein geschrieben. In welchen Sätzen steht ein Verb als Nomen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Lesen macht Spaß. – „das“ davor: das laute Lesen passt.
-  - ✗ Wir lesen ein Buch. – „lesen“ sagt, was wir tun.
-  - ✓ Ich höre ein Summen. – „ein“ davor: ein leises Summen.
-  - ✗ Das Buch, das ich lese, ist neu. – Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.
-- Lösung: Das Lesen macht Spaß.; Ich höre ein Summen.
+  - ✓ das lesen macht spaß. – „das“ davor: das laute Lesen passt.
+  - ✗ wir lesen ein buch. – „lesen“ sagt, was wir tun.
+  - ✓ ich höre ein summen. – „ein“ davor: ein leises Summen.
+  - ✗ das buch, das ich lese, ist neu. – Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.
+- Lösung: das lesen macht spaß.; ich höre ein summen.
 - Erklärung: Ein Artikel vor dem Verb macht daraus ein Nomen.
 - Link: [../?via=tutor#als-nomen](../?via=tutor#als-nomen)
 
