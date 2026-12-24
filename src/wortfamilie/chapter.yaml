@@ -1,3 +1,11 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortfamilie und Ableitung
 pages: [bausteine, stamm, familie, vorsilben, nachsilben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wortfamilie/stamm/#stamm-tippen
+        - /wortfamilie/familie/#netz
+    - exercises:
+        - /wortfamilie/vorsilben/#vorsilbe-waehlen
+        - /wortfamilie/nachsilben/#nachsilbe

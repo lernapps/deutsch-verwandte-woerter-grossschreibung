@@ -69,8 +69,9 @@ Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalis
 ## Adding a chapter or round
 
 1. Daten in `src/data/*.yaml` ergänzen (Format steht im Kopf der Datei). 2. Seite nach dem Muster anlegen, in
-`chapter.yaml` und ggf. `app.yaml` eintragen. 3. `scope` der App ergänzen. 4. `npx vp check --fix`,
-`npx vp build`, `npx vp test`, `npx --no -- lernapps check`. 5. Commit.
+`chapter.yaml` und ggf. `app.yaml` eintragen. 3. `scope` der App ergänzen. 4. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt. 5. `npx vp check --fix`,
+`npx vp build`, `npx vp test`, `npx --no -- lernapps check`. 6. Commit.
 
 ## Rules learned from mistakes
 

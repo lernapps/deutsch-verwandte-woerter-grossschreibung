@@ -1,3 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Verlängern und Ableiten
 pages: [verlaengern, ableiten, lueckensaetze]
+selfAssessment:
+  pages:
+    - exercises:
+        - /verlaengern-ableiten/verlaengern/#verlaengern
+        - /verlaengern-ableiten/ableiten/#ableiten
+        - /verlaengern-ableiten/lueckensaetze/#saetze
