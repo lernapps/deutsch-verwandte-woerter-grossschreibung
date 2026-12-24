@@ -45,12 +45,13 @@ Bevor du Fehler ordnest: Welche Probe beantwortet welche Frage?
 
 Kannst du das schon? Ich kann verlängern und ableiten. Ich kann mit der Artikelprobe Nomen erkennen. Ich kann mit der Ersatzprobe das und dass unterscheiden. Ich kann ein Wort nachschlagen.
 
-Fünf Wege zur richtigen Schreibung.:
+Sechs Wege zur richtigen Schreibung.:
 - Frage | So prüfst du
 - b/p, d/t, g/k am Ende? | Verlängern: Wald, die Wälder
 - ä oder e, äu oder eu? | Ableiten: die Bäume, der Baum
 - groß oder klein? | Artikelprobe: die Milch
 - das oder dass? | Ersatzprobe: dieses, welches
+- langer oder kurzer Vokal? | Deutlich sprechen
 - keine Probe passt? | Nachschlagen
 
 - Aufgabe `probe-waehlen` (unten)

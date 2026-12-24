@@ -57,7 +57,7 @@ Wann wird ein Wort groß?:
 
 **Merke: Merke**
 
-Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **ein**, prüfe: Passt ein Adjektiv dazwischen (das **laute** Lachen)? Dann ist es ein Nomen und wird groß.
+Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **ein**, prüfe: Passt ein Adjektiv mit Endung dazwischen (das laut**e** Lachen)? Dann ist es ein Nomen und wird groß.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
