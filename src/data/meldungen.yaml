@@ -125,12 +125,12 @@
 - { id: schluss.fehlt, text: "Wähl noch, was in die Lücke kommt." }
 - {
     id: auftrag.probe.verlaengern,
-    text: "Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger.",
+    text: "Am Wortende oder vor einem t hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger.",
   }
 - { id: frage.probe.verlaengern, text: "Schreib die längere Form und sprich sie dabei laut." }
 - {
     id: hinweis.probe.verlaengern,
-    text: "Das ist noch nicht dasselbe Wort, nur länger. Bilde die Mehrzahl, „wir …“ oder „ein …es …“.",
+    text: "Mach das Wort länger: aus einem viele (Hund, Hunde), mit „wir“ (liegt, wir liegen) oder vor ein Nomen (gelb, eine gelbe Ente).",
   }
 - {
     id: schluss.falsch.verlaengern,
@@ -302,6 +302,12 @@
 - { id: bau.teil1, text: "Erstes Wort" }
 - { id: bau.teil2, text: "Zweites Wort" }
 - { id: bau.teil3, text: "Drittes Wort (Grundwort)" }
-- { id: bau.wort, text: "So wird es geschrieben" }
+- { id: bau.fuge1, text: "Fuge nach dem ersten Wort" }
+- { id: bau.fuge2, text: "Fuge nach dem zweiten Wort" }
+- {
+    id: bau.drei.fuge,
+    text: "Die Wörter stimmen. Sprich das ganze Wort laut und prüf beide Nahtstellen: Fehlt dort etwas oder ist etwas zu viel?",
+  }
 - { id: bau.fehlt.drei, text: "Triff in jeder Gruppe eine Wahl." }
 - { id: bau.drei.reihenfolge, text: "Frag von hinten: Was ist es? Das steht am Ende. Davor steht, wozu oder wovon." }
+- { id: probe.verhoert, text: "Die Form ist richtig gebildet. Sprich sie laut: Welchen Buchstaben hörst du wirklich?" }

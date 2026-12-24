@@ -28,6 +28,13 @@ test("Zusammensetzung = erstes Wort + Fuge + Grundwort", () => {
   }
 });
 
+test("Dreiteiler = Wörter mit ihren Fugen", () => {
+  for (const d of daten("dreiteiler")) {
+    const f = (i: number) => (d.fugen[i] === "-" ? "" : d.fugen[i]);
+    expect(`${d.teile[0]}${f(0)}${d.teile[1]}${f(1)}${d.teile[2]}`.toLowerCase(), d.id).toBe(d.wort.toLowerCase());
+  }
+});
+
 test("Ableitung = Stamm + Nachsilbe", () => {
   for (const a of daten("ableitungen")) expect(`${a.stamm}${a.nach}`.toLowerCase(), a.id).toBe(a.wort.toLowerCase());
 });

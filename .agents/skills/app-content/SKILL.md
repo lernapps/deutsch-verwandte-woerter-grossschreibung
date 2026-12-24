@@ -31,7 +31,7 @@ Vorgabe: Issue lernapps/apps#1481 und die gemeinsamen Regeln des Epics lernapps/
 
 Jede Lernseite: Sektion `einstieg` (erst eine `single-choice` zum Ausprobieren), `regel` (Definition, Tabelle mit
 Frage in der Bildunterschrift, Kasten „Merke“, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht zu
-schwer). Die letzte Seite eines Kapitels endet mit einer `open-task` (Checkliste `points`, Musterlösung). Erste
+schwer: erkennen, anwenden, Grenzfall, offen). Jede Übungsseite endet mit einer `open-task` (Checkliste `points`, Musterlösung). Erste
 Seite eines Kapitels mit Vorwissen aus anderen Explainern: `recap`-Seite. Jede Seite hat `scope`. Muster:
 `src/wortfamilie/familie.yaml`.
 
@@ -47,7 +47,7 @@ Probe, Leitwort. Ein Ding heißt auf allen Seiten gleich.
   Stelle wechselt (`src/components/Loesungen.test.ts`). Jede `info` sagt, warum.
 - Eigene Bausteine (`src/components/`), jede Aufgabe aus Daten in `src/data/`, Texte für Kinder aus
   `meldungen.yaml` (`Wahl.vue` ist die gemeinsame Radiogruppe): `Wortnetz` (K-14; verbinden, bauen;
-  `wortfamilien.yaml`), `Wortbau` (stamm, zerlegen, zusammensetzen, vorsilbe, nachsilbe; `zusammensetzungen.yaml`,
+  `wortfamilien.yaml`), `Wortbau` (stamm, zerlegen, zusammensetzen, drei, vorsilbe, nachsilbe; `zusammensetzungen.yaml`, `dreiteiler.yaml`,
   `vorsilben.yaml`, `ableitungen.yaml`), `WortProbe` (K-03; verlaengern, ableiten, ersetzen-das; `proben.yaml`),
   `Lueckensatz` (`luecken.yaml`, `dassaetze.yaml`), `Grossschreibung` (`gross.yaml`), `Woerterbuchseite`
   (ordnen, grundform, finden, seite, hilfe; `woerterbuch.yaml`), `Fehleranalyse` (auch Stufe `finden`;
@@ -79,6 +79,7 @@ Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalis
 - Fremde müssen glaubhaft klingen und am DWDS geprüft sein („schlaff“ ist mit „schlafen“ verwandt).
 - Markierungen in Datenzeilen („Wort|f“) gelten auch mit Satzzeichen dahinter.
 - Neue Vorsilbe in `vorsilben.yaml`: bei jedem Datensatz prüfen, ob sie dort auch passt (`nicht`).
+- Verlängern: Das Kind schreibt die Form selbst (`formen` in `proben.yaml`: nur Formen mit Vokal nach dem Buchstaben).
 - Falsche Proben dürfen den gesuchten Buchstaben nicht zeigen („der Hund“ verrät das d).
 - das/dass-Sätze: Folge der beiden Wörter wechseln, sonst ist sie ohne Probe lösbar.
 - Nominalisierung nur nach Artikel; „beim“, „zum“, „etwas“ gehören nicht hierher (E18).

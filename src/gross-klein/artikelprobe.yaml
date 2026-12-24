@@ -49,13 +49,13 @@ blocks:
     blocks:
       - type: multiple-choice
         id: als-nomen
-        text: "In welchen Sätzen steht ein Verb als Nomen?"
+        text: "Alles ist hier klein geschrieben. In welchen Sätzen steht ein Verb als Nomen?"
         options:
-          - { text: "Das Lesen macht Spaß.", correct: true, info: "„das“ davor: das laute Lesen passt." }
-          - { text: "Wir lesen ein Buch.", correct: false, info: "„lesen“ sagt, was wir tun." }
-          - { text: "Ich höre ein Summen.", correct: true, info: "„ein“ davor: ein leises Summen." }
+          - { text: "das lesen macht spaß.", correct: true, info: "„das“ davor: das laute Lesen passt." }
+          - { text: "wir lesen ein buch.", correct: false, info: "„lesen“ sagt, was wir tun." }
+          - { text: "ich höre ein summen.", correct: true, info: "„ein“ davor: ein leises Summen." }
           - {
-              text: "Das Buch, das ich lese, ist neu.",
+              text: "das buch, das ich lese, ist neu.",
               correct: false,
               info: "Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.",
             }

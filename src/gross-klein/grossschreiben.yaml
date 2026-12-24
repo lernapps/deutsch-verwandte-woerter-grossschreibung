@@ -49,15 +49,15 @@ blocks:
     blocks:
       - type: single-choice
         id: nomen-finden
-        text: "Welches Wort ist ein Nomen?"
+        text: "Alles ist hier groß gedruckt. Welches Wort ist ein Nomen?"
         options:
-          - text: "schnell"
+          - text: "SCHNELL"
             correct: false
             info: "„schnell“ sagt, wie etwas ist: ein Adjektiv."
-          - text: "laufen"
+          - text: "LAUFEN"
             correct: false
             info: "„laufen“ sagt, was man tut: ein Verb."
-          - text: "Wiese"
+          - text: "WIESE"
             correct: true
             info: "die Wiese: Es hat einen Artikel."
         explanation: "Vor ein Nomen passt ein Artikel."

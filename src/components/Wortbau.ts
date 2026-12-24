@@ -35,8 +35,8 @@ export interface Dreiteiler {
   artikel: string;
   /** Die drei Wörter in der Reihenfolge, in der sie im Wort stehen. */
   teile: string[];
-  /** Zwei falsche Schreibungen (Fugenzeichen falsch). */
-  falsch: string[];
+  /** Fugenzeichen nach dem ersten und dem zweiten Wort, "-" = keines. */
+  fugen: string[];
   bedeutung: string;
 }
 export interface Props {
@@ -191,28 +191,28 @@ const zusammensetzen: Modus = {
 const drei: Modus = {
   generate(z, p, seed, t) {
     const w = runde(p.dreiteiler, seed);
-    const woerter = z.mische(w.teile).map((x) => ({ id: x, text: x }));
+    // ein viertes Wort, das nicht hineingehört
+    const zuviel = z.wahl((p.dreiteiler ?? []).flatMap((x) => x.teile).filter((x) => !w.teile.includes(x)));
+    const woerter = z.mische([...w.teile, zuviel]).map((x) => ({ id: x, text: x }));
+    const fugen = FUGEN.map((f) => ({ id: f, text: f === "-" ? t("bau.keine") : `-${f}-` }));
     return {
       modus: "drei",
       auftrag: t("bau.auftrag.drei", { bedeutung: w.bedeutung }),
       buchstaben: [],
       gruppen: [
         ...[1, 2, 3].map((n) => ({ id: `t${n}`, legende: t(`bau.teil${n}`), optionen: woerter })),
-        {
-          id: "wort",
-          legende: t("bau.wort"),
-          optionen: z.mische([w.wort, ...w.falsch]).map((x) => ({ id: x, text: x })),
-        },
+        { id: "f1", legende: t("bau.fuge1"), optionen: fugen },
+        { id: "f2", legende: t("bau.fuge2"), optionen: fugen },
         artikelGruppe(t),
       ],
-      loesung: [...w.teile, w.wort, w.artikel],
+      loesung: [...w.teile, ...w.fugen, w.artikel],
       info: {},
     };
   },
   check: gleich,
   reason(task, a, t) {
     if ([0, 1, 2].some((i) => a[i] !== task.loesung[i])) return t("bau.drei.reihenfolge");
-    if (a[3] !== task.loesung[3]) return t("bau.zusammen.fuge");
+    if (a[3] !== task.loesung[3] || a[4] !== task.loesung[4]) return t("bau.drei.fuge");
     return t("bau.zusammen.artikel");
   },
 };

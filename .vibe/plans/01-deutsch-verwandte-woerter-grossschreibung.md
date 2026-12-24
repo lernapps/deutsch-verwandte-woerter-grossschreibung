@@ -57,10 +57,13 @@ erneut auf den geänderten Seiten. Behoben: falsche oder zu weite Regeln, abgele
 Vorsilben, falsche Schreibung beim Wörterbauen, ohne Nachdenken lösbare Aufgaben, fehlende Teile aus dem Issue
 (Grundform und Seite, Fugenzeichen -er-/-es-, Stufe „nur finden“, Proben-Übersicht).
 
-Offen: kein Satzbaukasten (Sätze als Daten, vom Orchestrator angenommen); Zusammensetzen ist leicht (beide Teile stehen
-in der Bedeutung); Probe „Verlängern“ zeigt in der richtigen Form den Buchstaben; Aufgaben werden innerhalb einer
-Seite nicht durchgehend schwerer; Trennung langer Wörter am Handy bricht um; die Kartei prüft die Schreibung nicht und
-übernimmt keine Fehler aus der Fehlersuche; Wiederholung beim Vorrat nach etwa 20 Aufgaben je Übung.
+Danach auf Bitte des Orchestrators: Probe „Verlängern“ zum Selberschreiben, jede Übungsseite erkennen, anwenden,
+Grenzfall, offen, Runde mit drei Wörtern; einmal vom Abschlussprüfer angesehen, seine Funde behoben (diese Korrekturen
+nicht erneut geprüft).
+
+Offen: kein Satzbaukasten (Sätze als Daten, vom Orchestrator angenommen); Zweier-Zusammensetzen ist leicht; Trennung
+langer Wörter am Handy bricht um; die Kartei prüft die Schreibung nicht und übernimmt keine Fehler aus der Fehlersuche;
+Vorrat wiederholt sich nach etwa 10 bis 20 Aufgaben je Übung.
 
 ## Explore
 

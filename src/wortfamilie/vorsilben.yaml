@@ -54,17 +54,17 @@ blocks:
     blocks:
       - type: single-choice
         id: vorsilbe-finden
-        text: "Welcher Teil ist die Vorsilbe in „aussteigen“?"
+        text: "In welchem Wort ist „ver“ eine Vorsilbe?"
         options:
-          - text: "aus"
+          - text: "verlaufen"
             correct: true
-            info: "aus + steigen: „aus“ steht vor dem Stamm."
-          - text: "steig"
+            info: "ver + laufen: Ohne „ver“ bleibt ein Wort."
+          - text: "Vers"
             correct: false
-            info: "„steig“ ist der Stamm."
-          - text: "en"
+            info: "Ohne „Ver“ bleibt nur ein s."
+          - text: "Verb"
             correct: false
-            info: "„-en“ steht hinten. Das ist die Endung."
+            info: "Ohne „Ver“ bleibt nur ein b."
         explanation: "Die Vorsilbe steht vor dem Stamm."
       - type: vue-component
         id: vorsilbe-waehlen

@@ -51,15 +51,15 @@ blocks:
         id: unterstrichen
         text: "Welches Wort unterstreicht eine Rechtschreibhilfe sicher?"
         options:
-          - text: "seid (statt „seit“)"
+          - text: "Rat (statt „Rad“)"
             correct: false
-            info: "„seid“ gibt es. Die Hilfe kann es übersehen."
+            info: "„Rat“ gibt es. Die Hilfe kann es übersehen."
           - text: "Hnud"
             correct: true
             info: "Dieses Wort gibt es nicht."
-          - text: "Mal (statt „Mahl“)"
+          - text: "fiel (statt „viel“)"
             correct: false
-            info: "„Mal“ gibt es auch. Die Hilfe kann es übersehen."
+            info: "„fiel“ gibt es auch. Die Hilfe kann es übersehen."
         explanation: "Die Hilfe findet vor allem Wörter, die es nicht gibt."
       - type: vue-component
         id: hilfe

@@ -90,7 +90,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["Liebling", "Buch", "Laden", "Lieblingsbuchladen", "der"]
+            - answer: ["Liebling", "Buch", "Laden", "s", "-", "der"]
               seed: 1
           rejected:
             - answer: []

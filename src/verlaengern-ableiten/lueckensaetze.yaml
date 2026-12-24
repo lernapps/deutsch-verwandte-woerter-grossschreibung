@@ -77,13 +77,13 @@ blocks:
         id: beide-proben
         text: "Bei „die W_lder im Wal_“: Wie gehst du vor?"
         options:
-          - text: "Zweimal verlängern"
+          - text: "Erste Lücke verlängern, zweite ableiten"
             correct: false
-            info: "Beim ersten Loch fehlt ein Vokal. Dafür suchst du ein verwandtes Wort."
-          - text: "Erst ableiten (Wald), dann verlängern (die Wälder)"
+            info: "Umgekehrt: Der Vokal braucht ein verwandtes Wort mit a."
+          - text: "Erste Lücke ableiten, zweite verlängern"
             correct: true
             info: "ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe."
-          - text: "Zweimal ableiten"
+          - text: "Erste Lücke ableiten, zweite ableiten"
             correct: false
             info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."
         explanation: "Ein Wort kann beide Proben brauchen."

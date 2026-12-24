@@ -47,15 +47,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: matching
+      - type: single-choice
         id: partner
-        text: "Ordne jedem Wort die Form zu, die du zum Prüfen brauchst."
-        pairs:
-          - { left: "der Kor_", right: die Körbe }
-          - { left: "das Bil_", right: die Bilder }
-          - { left: "er lie_t", right: wir liegen }
-          - { left: "star_", right: eine starke Ameise }
-        explanation: "Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark."
+        text: "Du bist bei „das Ra_“ unsicher: d oder t? Welche Form hilft dir?"
+        options:
+          - text: "der Rat"
+            correct: false
+            info: "Das ist ein anderes Wort, und auch hier steht der Laut am Ende."
+          - text: "die Räder"
+            correct: true
+            info: "Dasselbe Wort, nur länger: Du hörst das d."
+          - text: "die Ratte"
+            correct: false
+            info: "Eine Ratte ist ein Tier und gehört nicht zu „Rad“."
+        explanation: "Verlängern geht nur mit demselben Wort."
       - type: vue-component
         id: verlaengern
         component: WortProbe
@@ -96,4 +101,4 @@ blocks:
               text: "Der Buchstabe im kurzen Wort passt zur längeren Form.",
               source: /verlaengern-ableiten/verlaengern/#regel,
             }
-        solution: "Zum Beispiel: der Sieb oder Siep? die Siebe, also Sieb. Der Mund: die Münder, also d. Er trägt: wir tragen, also g."
+        solution: "Zum Beispiel: Das Sieb: die Siebe, also b. Der Mund: die Münder, also d. Er trägt: wir tragen, also g."

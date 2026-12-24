@@ -35,7 +35,7 @@ const props = defineProps<{
     bedeutung: string;
   }[];
   /** Zusammensetzungen aus drei Wörtern (src/data/dreiteiler.yaml). */
-  dreiteiler?: { id: string; wort: string; artikel: string; teile: string[]; falsch: string[]; bedeutung: string }[];
+  dreiteiler?: { id: string; wort: string; artikel: string; teile: string[]; fugen: string[]; bedeutung: string }[];
   /** Die Verben mit Vorsilben (src/data/). */
   vorsilben?: { id: string; grund: string; v: string; bedeutung: string; nicht: string }[];
   /** Die abgeleiteten Wörter (src/data/). */

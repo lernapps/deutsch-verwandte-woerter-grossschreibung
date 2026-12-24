@@ -45,3 +45,16 @@ test("Verlängern: die Probe verrät nichts, das Kind schreibt die Form selbst",
   expect(t.ergebnisse).toEqual([]);
   expect(check(t, { ergebnis: `${t.formen[0]!.toUpperCase()}!`, schluss: t.schluss })).toBe(true);
 });
+
+test("Verlängern: Umlaut-Ersatz zählt, ein verhörter Buchstabe bekommt eine eigene Meldung", () => {
+  const p: Props = { probe: "verlaengern", saetze, texte };
+  for (let seed = 1; seed <= 16; seed++) {
+    const t = generate(seed, p);
+    const form = t.formen[0]!.replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue");
+    expect(check(t, { ergebnis: form, schluss: t.schluss })).toBe(true);
+  }
+  const t = generate(1, p);
+  const verhoert = t.formen[0]!.replace(t.schluss, t.schluesse.find((s) => s.id !== t.schluss)!.id);
+  if (!t.formen.includes(verhoert))
+    expect(reason(t, { ergebnis: verhoert, schluss: t.schluss }, p)).toContain("richtig gebildet");
+});

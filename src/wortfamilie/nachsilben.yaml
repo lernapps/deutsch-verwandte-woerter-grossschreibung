@@ -60,9 +60,9 @@ blocks:
           - text: "heit"
             correct: true
             info: "frei + heit: „-heit“ macht ein Nomen."
-          - text: "eit"
+          - text: "keit"
             correct: false
-            info: "Die Nachsilbe beginnt mit h: -heit."
+            info: "„-keit“ steht in „Heiterkeit“. Hier steht „heit“."
         explanation: "Die Nachsilbe steht hinter dem Stamm."
       - type: vue-component
         id: nachsilbe

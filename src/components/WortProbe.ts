@@ -58,7 +58,7 @@ export function generate(seed: number, p: Props): Task {
     auftrag: t(`auftrag.probe.${p.probe}`),
     frage: t(`frage.probe.${p.probe}`),
     ergebnisse: s.formen ? [] : z.mische(s.versuche.map((v, i) => ({ id: `e${i}`, text: v }))),
-    schluesse: z.mische(s.wahl.map((w) => ({ id: w, text: w }))),
+    schluesse: zufall(seed * 7919).mische(s.wahl.map((w) => ({ id: w, text: w }))),
     ergebnis: s.formen ? (s.versuche[0] as string) : "e0",
     formen: s.formen ?? [],
     schluss: s.wahl[0] as string,
@@ -71,11 +71,19 @@ export function generate(seed: number, p: Props): Task {
 /** Getippte Probe: Eines der Wörter ist eine gültige längere Form („die Hunde“, „wir liegen“). */
 export const probeStimmt = (task: Task, ergebnis: string): boolean =>
   task.formen.length
-    ? ergebnis
-        .toLowerCase()
-        .split(/[^a-zäöüß]+/)
-        .some((w) => task.formen.includes(w))
+    ? woerter(ergebnis).some((w) => task.formen.map(ohneUmlaut).includes(w))
     : ergebnis === task.ergebnis;
+// „Koerbe“ zählt wie „Körbe“: Nicht jede Tastatur hat Umlaute
+const ohneUmlaut = (w: string) => w.replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue");
+const woerter = (e: string) =>
+  e
+    .toLowerCase()
+    .split(/[^a-zäöüß]+/)
+    .map(ohneUmlaut);
+/** Richtig verlängert, nur b/p, d/t oder g/k verwechselt: „die Hunte“. */
+const hart = (w: string) => w.replaceAll("b", "p").replaceAll("d", "t").replaceAll("g", "k");
+const nurVerhoert = (task: Task, e: string) =>
+  woerter(e).some((w) => task.formen.some((f) => hart(ohneUmlaut(f)) === hart(w)));
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   return !!answer && probeStimmt(task, answer.ergebnis) && answer.schluss === task.schluss;
@@ -91,9 +99,10 @@ export function wrong(task: Task): Answer {
 }
 
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
-  if (!answer?.ergebnis) return text(props.texte, "probe.fehlt");
+  if (!answer?.ergebnis.trim()) return text(props.texte, "probe.fehlt");
   if (!answer.schluss) return text(props.texte, "schluss.fehlt");
-  if (!probeStimmt(task, answer.ergebnis)) return task.hinweis;
+  if (!probeStimmt(task, answer.ergebnis))
+    return nurVerhoert(task, answer.ergebnis) ? text(props.texte, "probe.verhoert") : task.hinweis;
   if (answer.schluss !== task.schluss) return task.falsch;
   return undefined;
 }

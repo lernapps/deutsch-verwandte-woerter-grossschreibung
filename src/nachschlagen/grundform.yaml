@@ -91,4 +91,4 @@ blocks:
           - { text: "Verben stehen in der Grundform mit „wir … heute“.", source: /nachschlagen/grundform/#regel }
           - { text: "Nomen stehen in der Einzahl, Adjektive ohne Vergleich.", source: /nachschlagen/grundform/#regel }
           - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen)"
+        solution: "Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen) „Sie aß schnell.“ (essen)"

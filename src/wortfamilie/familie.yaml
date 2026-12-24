@@ -58,17 +58,17 @@ blocks:
     blocks:
       - type: single-choice
         id: gehoert
-        text: "Welches Wort gehört zur Familie von „spielen“?"
+        text: "Welches Wort gehört zur Familie von „fahren“?"
         options:
-          - text: "der Spiegel"
+          - text: "die Farbe"
             correct: false
-            info: "Ein Spiegel hat mit spielen nichts zu tun."
-          - text: "der Stiel"
+            info: "„Farbe“ klingt ähnlich, hat aber mit fahren nichts zu tun."
+          - text: "der Farn"
             correct: false
-            info: "Ein Stiel ist ein Griff."
-          - text: "der Spieler"
+            info: "Ein Farn ist eine Pflanze."
+          - text: "der Fahrer"
             correct: true
-            info: "Ein Spieler spielt: gleicher Stamm, passende Bedeutung."
+            info: "Ein Fahrer fährt: gleicher Stamm, passende Bedeutung."
         explanation: "Zur Familie gehören Stamm und Bedeutung."
       - type: vue-component
         id: netz
