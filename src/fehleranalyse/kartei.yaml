@@ -34,3 +34,10 @@ blocks:
         props:
           texte: { data: meldungen }
         nojs: "Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier machen: ein Fach je Fehlerart (Groß oder klein, das oder dass, Wortende, ä oder e, langer Vokal, kurzer Vokal, s-Laut, Merkwort)."
+      - type: open-task
+        id: drei-woerter
+        task: "Such in eigenen Texten drei Fehler. Leg die Wörter richtig geschrieben in die Fächer und erkläre zu einem, welche Probe dir beim nächsten Mal hilft."
+        points:
+          - { text: "Jedes Wort liegt im passenden Fach.", source: /fehleranalyse/fehler-finden/#regel }
+          - { text: "Die genannte Probe passt zur Fehlerart.", source: /fehleranalyse/fehler-finden/#regel }
+        solution: "Zum Beispiel: „Wald“ im Fach Wortende. Beim nächsten Mal verlängere ich: die Wälder."

@@ -55,6 +55,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: familie-sehen
+        text: "In welchem Wort steckt der Stamm „spiel“?"
+        options:
+          - text: "Spiegel"
+            correct: false
+            info: "„Spiegel“ fängt ähnlich an, aber „spiel“ steckt nicht darin."
+          - text: "verspielt"
+            correct: true
+            info: "ver + spiel + t: Der Stamm ist „spiel“."
+          - text: "Stiel"
+            correct: false
+            info: "Ein Stiel ist ein Griff. Der Stamm „spiel“ fehlt."
+        explanation: "Der Stamm steht ganz im Wort."
       - type: vue-component
         id: stamm-tippen
         component: Wortbau
@@ -83,3 +97,14 @@ blocks:
             correct: true
             info: "„Bäck“ passt zu „backen“, mit Umlaut."
         explanation: "Der Stamm „back“ wird hier zu „bäck“."
+      - type: open-task
+        id: eigene-staemme
+        task: "Wähl einen Stamm, zum Beispiel „lauf“. Schreib drei Wörter mit diesem Stamm auf und unterstreiche auf Papier jedes Mal den Stamm. Erkläre in einem Satz, was sich an einem der Wörter ändert."
+        points:
+          - { text: "Alle drei Wörter haben denselben Stamm.", source: /wortfamilie/stamm/#regel }
+          - {
+              text: "Du hast erklärt, was vor oder hinter dem Stamm steht oder wie er sich ändert.",
+              source: /wortfamilie/stamm/#regel,
+            }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: laufen, der Läufer, verlaufen. In „Läufer“ wird aus au ein äu, hinten steht -er."

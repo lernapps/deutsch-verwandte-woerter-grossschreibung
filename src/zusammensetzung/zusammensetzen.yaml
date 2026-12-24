@@ -53,6 +53,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: fuge-erkennen
+        text: "Wo steht ein Fugenzeichen zwischen den beiden Wörtern?"
+        options:
+          - text: "Haustür"
+            correct: false
+            info: "Haus + Tür: nichts dazwischen."
+          - text: "Apfelbaum"
+            correct: false
+            info: "Apfel + Baum: nichts dazwischen."
+          - text: "Geburtstag"
+            correct: true
+            info: "Geburt + s + Tag: Das s ist die Fuge."
+        explanation: "Das Fugenzeichen verbindet die beiden Wörter."
       - type: vue-component
         id: bauen
         component: Wortbau
@@ -66,6 +80,20 @@ blocks:
               seed: 1
           rejected:
             - answer: ["", "", "", ""]
+              seed: 1
+      - type: vue-component
+        id: drei-teile
+        component: Wortbau
+        props:
+          modus: drei
+          dreiteiler: { data: dreiteiler }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Liebling", "Buch", "Laden", "Lieblingsbuchladen", "der"]
+              seed: 1
+          rejected:
+            - answer: []
               seed: 1
       - type: single-choice
         id: drei

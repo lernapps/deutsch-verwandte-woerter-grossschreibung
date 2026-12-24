@@ -46,19 +46,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: saetze
-        component: Lueckensatz
-        props:
-          saetze: { data: luecken }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["eu", "e"]
-              seed: 1
-          rejected:
-            - answer: ["", "", ""]
-              seed: 1
       - type: single-choice
         id: welche-probe
         text: "Bei welchem Wort brauchst du Verlängern?"
@@ -73,6 +60,33 @@ blocks:
             correct: false
             info: "Hier ist der Vokal unsicher: Ableiten mit „backen“."
         explanation: "Die Lücke am Ende verlangt Verlängern."
+      - type: vue-component
+        id: saetze
+        component: Lueckensatz
+        props:
+          saetze: { data: luecken }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["eu", "e"]
+              seed: 1
+          rejected:
+            - answer: ["", "", ""]
+              seed: 1
+      - type: single-choice
+        id: beide-proben
+        text: "Bei „die W_lder im Wal_“: Wie gehst du vor?"
+        options:
+          - text: "Zweimal verlängern"
+            correct: false
+            info: "Beim ersten Loch fehlt ein Vokal. Dafür suchst du ein verwandtes Wort."
+          - text: "Erst ableiten (Wald), dann verlängern (die Wälder)"
+            correct: true
+            info: "ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe."
+          - text: "Zweimal ableiten"
+            correct: false
+            info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."
+        explanation: "Ein Wort kann beide Proben brauchen."
       - type: open-task
         id: erklaeren
         task: "Schreib drei Sätze mit je einer Lücke für eine andere Person: einen mit einem Buchstaben am Wortende, einen mit ä oder äu, den dritten wie du willst. Schreib zu jeder Lücke die Probe dazu."

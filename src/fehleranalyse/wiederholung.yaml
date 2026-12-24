@@ -24,3 +24,10 @@ blocks:
       - { text: "Ableiten: ein Wort mit a suchen", correct: false, info: "Ableiten hilft bei ä und äu." }
       - { text: "Ersatzprobe mit „dieses“", correct: false, info: "Die Ersatzprobe gehört zu das und dass." }
     explanation: "Am Wortende hilft das Verlängern."
+  - type: open-task
+    id: proben-erklaeren
+    task: "Erkläre einem anderen Kind in zwei Sätzen, welche Probe bei „Hände“ hilft und warum."
+    points:
+      - { text: "Du nennst das Ableiten und das verwandte Wort „Hand“.", source: /verlaengern-ableiten/ableiten/#regel }
+      - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+    solution: "„Hände“ schreibe ich mit ä, weil „Hand“ ein a hat. Das ist die Probe Ableiten."

@@ -3,97 +3,113 @@
   probe: verlaengern
   satz: "Der Zwer_ sucht seine Mütze."
   wahl: ["g", "k"]
-  versuche: ["die Zwerge", "zwicken", "der Zweck"]
+  versuche: ["die Zwerge"]
+  formen: ["zwerge", "zwerges", "zwergen"]
   erklaerung: "Zwerg: die Zwerge, also g."
 - id: v-wald
   probe: verlaengern
   satz: "Im Wal_ steht eine alte Hütte."
   wahl: ["d", "t"]
-  versuche: ["die Wälder", "wählen", "die Wahl"]
+  versuche: ["die Wälder"]
+  formen: ["wälder", "walde", "waldes", "wäldern"]
   erklaerung: "Wald: die Wälder, also d."
 - id: v-berg
   probe: verlaengern
   satz: "Hinter dem Ber_ geht die Sonne unter."
   wahl: ["g", "k"]
-  versuche: ["die Berge", "bergab", "das Werk"]
+  versuche: ["die Berge"]
+  formen: ["berge", "berges", "bergen"]
   erklaerung: "Berg: die Berge, also g."
 - id: v-hund
   probe: verlaengern
   satz: "Der Hun_ trägt eine Sonnenbrille."
   wahl: ["d", "t"]
-  versuche: ["die Hunde", "hundert", "der Hunger"]
+  versuche: ["die Hunde"]
+  formen: ["hunde", "hundes", "hunden"]
   erklaerung: "Hund: die Hunde, also d."
 - id: v-korb
   probe: verlaengern
   satz: "Im Kor_ liegen Äpfel."
   wahl: ["b", "p"]
-  versuche: ["die Körbe", "der Körper", "der Korken"]
+  versuche: ["die Körbe"]
+  formen: ["körbe", "korbes", "körben"]
   erklaerung: "Korb: die Körbe, also b."
 - id: v-dieb
   probe: verlaengern
   satz: "Der Die_ klaut eine Gurke."
   wahl: ["b", "p"]
-  versuche: ["die Diebe", "tief", "die Diele"]
+  versuche: ["die Diebe"]
+  formen: ["diebe", "diebes", "dieben", "diebin", "diebinnen"]
   erklaerung: "Dieb: die Diebe, also b."
 - id: v-zelt
   probe: verlaengern
   satz: "Das Zel_ steht im Garten."
   wahl: ["t", "d"]
-  versuche: ["die Zelte", "die Zelle", "der Zeh"]
+  versuche: ["die Zelte"]
+  formen: ["zelte", "zeltes", "zelten"]
   erklaerung: "Zelt: die Zelte, also t."
 - id: v-zug
   probe: verlaengern
   satz: "Der Zu_ fährt um acht."
   wahl: ["g", "k"]
-  versuche: ["die Züge", "der Zucker", "zu"]
+  versuche: ["die Züge"]
+  formen: ["züge", "zuges", "zügen"]
   erklaerung: "Zug: die Züge, also g."
 - id: v-bild
   probe: verlaengern
   satz: "Das Bil_ hängt schief."
   wahl: ["d", "t"]
-  versuche: ["die Bilder", "billig", "die Biene"]
+  versuche: ["die Bilder"]
+  formen: ["bilder", "bildes", "bildern", "bilde"]
   erklaerung: "Bild: die Bilder, also d."
 - id: v-gelb
   probe: verlaengern
   satz: "Die Ente ist gel_."
   wahl: ["b", "p"]
-  versuche: ["eine gelbe Ente", "das Gelächter", "gellen"]
+  versuche: ["eine gelbe Ente"]
+  formen: ["gelbe", "gelben", "gelber", "gelbes", "gelbem"]
   erklaerung: "gelb: eine gelbe Ente, also b."
 - id: v-stark
   probe: verlaengern
   satz: "Die Ameise ist star_."
   wahl: ["k", "g"]
-  versuche: ["eine starke Ameise", "der Start", "der Star"]
+  versuche: ["eine starke Ameise"]
+  formen: ["starke", "starken", "starker", "starkes", "starkem", "stärker", "stärke"]
   erklaerung: "stark: eine starke Ameise, also k."
 - id: v-rund
   probe: verlaengern
   satz: "Der Käse ist run_."
   wahl: ["d", "t"]
-  versuche: ["ein runder Käse", "rennen", "der Rumpf"]
+  versuche: ["ein runder Käse"]
+  formen: ["runde", "runden", "runder", "rundes", "rundem"]
   erklaerung: "rund: ein runder Käse, also d."
 - id: v-lieb
   probe: verlaengern
   satz: "Das Schaf ist lie_."
   wahl: ["b", "p"]
-  versuche: ["ein liebes Schaf", "liefern", "die Liege"]
+  versuche: ["ein liebes Schaf"]
+  formen: ["liebe", "lieben", "lieber", "liebes", "liebem"]
   erklaerung: "lieb: ein liebes Schaf, also b."
 - id: v-liegt
   probe: verlaengern
   satz: "Die Katze lie_t auf dem Klavier."
   wahl: ["g", "k"]
-  versuche: ["wir liegen", "das Licht", "die Liste"]
+  versuche: ["wir liegen"]
+  formen: ["liegen", "liege"]
   erklaerung: "liegt: liegen, also g."
 - id: v-lobt
   probe: verlaengern
   satz: "Der Koch lo_t die Suppe."
   wahl: ["b", "p"]
-  versuche: ["wir loben", "die Lok", "das Los"]
+  versuche: ["wir loben"]
+  formen: ["loben", "lobe"]
   erklaerung: "lobt: loben, also b."
 - id: v-kind
   probe: verlaengern
   satz: "Das Kin_ baut eine Burg."
   wahl: ["d", "t"]
-  versuche: ["die Kinder", "das Kinn", "das Kino"]
+  versuche: ["die Kinder"]
+  formen: ["kinder", "kindes", "kindern", "kinde", "kindchen", "kindlich"]
   erklaerung: "Kind: die Kinder, also d."
 - id: a-baeume
   probe: ableiten

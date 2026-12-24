@@ -50,6 +50,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: nachsilbe-finden
+        text: "Welche Nachsilbe steckt in „Freiheit“?"
+        options:
+          - text: "frei"
+            correct: false
+            info: "„frei“ ist der Stamm."
+          - text: "heit"
+            correct: true
+            info: "frei + heit: „-heit“ macht ein Nomen."
+          - text: "eit"
+            correct: false
+            info: "Die Nachsilbe beginnt mit h: -heit."
+        explanation: "Die Nachsilbe steht hinter dem Stamm."
       - type: vue-component
         id: nachsilbe
         component: Wortbau

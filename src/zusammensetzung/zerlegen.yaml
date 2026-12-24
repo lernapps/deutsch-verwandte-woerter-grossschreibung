@@ -53,6 +53,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: zusammen-erkennen
+        text: "Welches Wort besteht aus zwei Wörtern?"
+        options:
+          - text: "Gartenzaun"
+            correct: true
+            info: "Garten + Zaun: zwei Wörter, die es allein gibt."
+          - text: "Garage"
+            correct: false
+            info: "„Garage“ lässt sich nicht in zwei Wörter teilen."
+          - text: "Gärtner"
+            correct: false
+            info: "„-ner“ ist kein Wort, sondern eine Nachsilbe."
+        explanation: "Beide Teile gibt es auch allein."
       - type: vue-component
         id: zerlegen
         component: Wortbau
@@ -81,3 +95,11 @@ blocks:
             correct: false
             info: "Umgekehrt: Das letzte Wort ist das Grundwort."
         explanation: "Das Grundwort steht hinten."
+      - type: open-task
+        id: eigene-zerlegung
+        task: "Such in deinem Zimmer zwei Dinge mit zusammengesetzten Namen. Zerlege jedes Wort, schreib die Artikel dazu und erkläre in einem Satz, woher der Artikel kommt."
+        points:
+          - { text: "Jedes Wort ist in zwei Wörter zerlegt.", source: /zusammensetzung/zerlegen/#regel }
+          - { text: "Der Artikel kommt vom letzten Wort.", source: /zusammensetzung/zerlegen/#regel }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: die Schreibtischlampe = der Schreibtisch + die Lampe. Der Artikel „die“ kommt vom Grundwort „Lampe“."

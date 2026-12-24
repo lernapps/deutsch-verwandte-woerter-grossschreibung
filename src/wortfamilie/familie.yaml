@@ -56,6 +56,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: gehoert
+        text: "Welches Wort gehört zur Familie von „spielen“?"
+        options:
+          - text: "der Spiegel"
+            correct: false
+            info: "Ein Spiegel hat mit spielen nichts zu tun."
+          - text: "der Stiel"
+            correct: false
+            info: "Ein Stiel ist ein Griff."
+          - text: "der Spieler"
+            correct: true
+            info: "Ein Spieler spielt: gleicher Stamm, passende Bedeutung."
+        explanation: "Zur Familie gehören Stamm und Bedeutung."
       - type: vue-component
         id: netz
         component: Wortnetz

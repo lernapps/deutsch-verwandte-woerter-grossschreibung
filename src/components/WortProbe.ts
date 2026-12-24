@@ -15,6 +15,8 @@ export interface Satz {
   /** Die Ergebnisse der Probe; das erste ist richtig. */
   versuche: string[];
   erklaerung: string;
+  /** Verlängern: alle Formen, die als Probe gelten (klein, ohne Artikel). Dann schreibt das Kind die Form selbst. */
+  formen?: string[] | undefined;
 }
 export interface Props {
   /** verlaengern, ableiten oder ersetzen-das. */
@@ -35,6 +37,8 @@ export interface Task {
   erklaerung: string;
   hinweis: string;
   falsch: string;
+  /** Gesetzt, wenn die Probe getippt wird. */
+  formen: string[];
 }
 export interface Answer {
   ergebnis: string;
@@ -53,9 +57,10 @@ export function generate(seed: number, p: Props): Task {
     satz: s.satz,
     auftrag: t(`auftrag.probe.${p.probe}`),
     frage: t(`frage.probe.${p.probe}`),
-    ergebnisse: z.mische(s.versuche.map((v, i) => ({ id: `e${i}`, text: v }))),
+    ergebnisse: s.formen ? [] : z.mische(s.versuche.map((v, i) => ({ id: `e${i}`, text: v }))),
     schluesse: z.mische(s.wahl.map((w) => ({ id: w, text: w }))),
-    ergebnis: "e0",
+    ergebnis: s.formen ? (s.versuche[0] as string) : "e0",
+    formen: s.formen ?? [],
     schluss: s.wahl[0] as string,
     erklaerung: s.erklaerung,
     hinweis: t(`hinweis.probe.${p.probe}`),
@@ -63,8 +68,17 @@ export function generate(seed: number, p: Props): Task {
   };
 }
 
+/** Getippte Probe: Eines der Wörter ist eine gültige längere Form („die Hunde“, „wir liegen“). */
+export const probeStimmt = (task: Task, ergebnis: string): boolean =>
+  task.formen.length
+    ? ergebnis
+        .toLowerCase()
+        .split(/[^a-zäöüß]+/)
+        .some((w) => task.formen.includes(w))
+    : ergebnis === task.ergebnis;
+
 export function check(task: Task, answer: Answer | undefined): boolean {
-  return !!answer && answer.ergebnis === task.ergebnis && answer.schluss === task.schluss;
+  return !!answer && probeStimmt(task, answer.ergebnis) && answer.schluss === task.schluss;
 }
 
 export function solution(task: Task): Answer {
@@ -79,7 +93,7 @@ export function wrong(task: Task): Answer {
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props.texte, "probe.fehlt");
   if (!answer.schluss) return text(props.texte, "schluss.fehlt");
-  if (answer.ergebnis !== task.ergebnis) return task.hinweis;
+  if (!probeStimmt(task, answer.ergebnis)) return task.hinweis;
   if (answer.schluss !== task.schluss) return task.falsch;
   return undefined;
 }
@@ -91,9 +105,11 @@ export function unanswered(props: Props, _lang?: string): string {
 export function describe(task: Task, _props: Props, _lang: string): { task: string; solution: string } {
   const angebote = task.ergebnisse.map((o) => o.text).join(" · ");
   const schluesse = task.schluesse.map((o) => o.text).join(" · ");
-  const richtig = task.ergebnisse.find((o) => o.id === task.ergebnis)?.text ?? "";
+  const richtig = task.formen.length
+    ? task.ergebnis
+    : (task.ergebnisse.find((o) => o.id === task.ergebnis)?.text ?? "");
   return {
-    task: `${task.auftrag}\n\n${task.satz.replace("_", "▢")}\n\n${task.frage} (${angebote})\n\nSchluss: ${schluesse}`,
+    task: `${task.auftrag}\n\n${task.satz.replace("_", "▢")}\n\n${task.frage}${angebote ? ` (${angebote})` : ""}\n\nSchluss: ${schluesse}`,
     solution: `Probe: ${richtig}. Schluss: ${task.schluss}. ${task.erklaerung}`,
   };
 }

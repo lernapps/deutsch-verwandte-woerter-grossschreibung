@@ -29,6 +29,16 @@ export interface Ableitung {
   stamm: string;
   nach: string;
 }
+export interface Dreiteiler {
+  id: string;
+  wort: string;
+  artikel: string;
+  /** Die drei Wörter in der Reihenfolge, in der sie im Wort stehen. */
+  teile: string[];
+  /** Zwei falsche Schreibungen (Fugenzeichen falsch). */
+  falsch: string[];
+  bedeutung: string;
+}
 export interface Props {
   modus: string;
   netze?:
@@ -37,6 +47,7 @@ export interface Props {
   zusammensetzungen?: Zusammensetzung[] | undefined;
   vorsilben?: Vorsilbe[] | undefined;
   ableitungen?: Ableitung[] | undefined;
+  dreiteiler?: Dreiteiler[] | undefined;
   texte: { id: string; text: string }[];
 }
 
@@ -177,6 +188,35 @@ const zusammensetzen: Modus = {
   },
 };
 
+const drei: Modus = {
+  generate(z, p, seed, t) {
+    const w = runde(p.dreiteiler, seed);
+    const woerter = z.mische(w.teile).map((x) => ({ id: x, text: x }));
+    return {
+      modus: "drei",
+      auftrag: t("bau.auftrag.drei", { bedeutung: w.bedeutung }),
+      buchstaben: [],
+      gruppen: [
+        ...[1, 2, 3].map((n) => ({ id: `t${n}`, legende: t(`bau.teil${n}`), optionen: woerter })),
+        {
+          id: "wort",
+          legende: t("bau.wort"),
+          optionen: z.mische([w.wort, ...w.falsch]).map((x) => ({ id: x, text: x })),
+        },
+        artikelGruppe(t),
+      ],
+      loesung: [...w.teile, w.wort, w.artikel],
+      info: {},
+    };
+  },
+  check: gleich,
+  reason(task, a, t) {
+    if ([0, 1, 2].some((i) => a[i] !== task.loesung[i])) return t("bau.drei.reihenfolge");
+    if (a[3] !== task.loesung[3]) return t("bau.zusammen.fuge");
+    return t("bau.zusammen.artikel");
+  },
+};
+
 const vorsilbe: Modus = {
   generate(z, p, seed, t) {
     const w = runde(p.vorsilben, seed);
@@ -242,7 +282,7 @@ const nachsilbe: Modus = {
   },
 };
 
-export const MODI: Record<string, Modus> = { stamm, zerlegen, zusammensetzen, vorsilbe, nachsilbe };
+export const MODI: Record<string, Modus> = { stamm, zerlegen, zusammensetzen, drei, vorsilbe, nachsilbe };
 const tx = (p: Props) => (id: string, w?: Record<string, string>) => text(p.texte, id, w);
 const modus = (t: { modus: string }) => MODI[t.modus] as Modus;
 

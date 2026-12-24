@@ -5,7 +5,7 @@ import Wahl from "./Wahl.vue";
 import { generate, type Answer } from "./Wortbau.ts";
 
 const props = defineProps<{
-  /** stamm, zerlegen, zusammensetzen, vorsilbe oder nachsilbe. @verbatim */
+  /** stamm, zerlegen, zusammensetzen, drei, vorsilbe oder nachsilbe. @verbatim */
   modus: string;
   /** Die Netze mit Bausteinen (src/data/wortfamilien.yaml). */
   netze?: {
@@ -34,6 +34,8 @@ const props = defineProps<{
     fuge: string;
     bedeutung: string;
   }[];
+  /** Zusammensetzungen aus drei Wörtern (src/data/dreiteiler.yaml). */
+  dreiteiler?: { id: string; wort: string; artikel: string; teile: string[]; falsch: string[]; bedeutung: string }[];
   /** Die Verben mit Vorsilben (src/data/). */
   vorsilben?: { id: string; grund: string; v: string; bedeutung: string; nicht: string }[];
   /** Die abgeleiteten Wörter (src/data/). */

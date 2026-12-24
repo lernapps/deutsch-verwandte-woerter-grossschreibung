@@ -121,16 +121,16 @@
 - { id: probe.titel, text: "Die Probe" }
 - { id: schluss.titel, text: "Was kommt in die Lücke?" }
 - { id: probe.luecke, text: "Lücke " }
-- { id: probe.fehlt, text: "Führe zuerst die Probe aus: Wähl ein Ergebnis." }
+- { id: probe.fehlt, text: "Mach zuerst die Probe." }
 - { id: schluss.fehlt, text: "Wähl noch, was in die Lücke kommt." }
 - {
     id: auftrag.probe.verlaengern,
     text: "Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger.",
   }
-- { id: frage.probe.verlaengern, text: "Welche Form hilft dir, den Buchstaben zu hören?" }
+- { id: frage.probe.verlaengern, text: "Schreib die längere Form und sprich sie dabei laut." }
 - {
     id: hinweis.probe.verlaengern,
-    text: "Du brauchst dasselbe Wort, nur länger: Der Buchstabe muss nicht mehr am Ende stehen.",
+    text: "Das ist noch nicht dasselbe Wort, nur länger. Bilde die Mehrzahl, „wir …“ oder „ein …es …“.",
   }
 - {
     id: schluss.falsch.verlaengern,
@@ -298,3 +298,10 @@
     text: "Die Grundform stimmt. Vergleiche „{wort}“ mit „{anderes}“: Der {n}. Buchstabe entscheidet.",
   }
 - { id: ft.auftrag.finden, text: "In diesem Text stecken Fehler. Tipp jedes falsche Wort an und schreib es richtig." }
+- { id: bau.auftrag.drei, text: "Baue ein Wort aus drei Wörtern: {bedeutung}." }
+- { id: bau.teil1, text: "Erstes Wort" }
+- { id: bau.teil2, text: "Zweites Wort" }
+- { id: bau.teil3, text: "Drittes Wort (Grundwort)" }
+- { id: bau.wort, text: "So wird es geschrieben" }
+- { id: bau.fehlt.drei, text: "Triff in jeder Gruppe eine Wahl." }
+- { id: bau.drei.reihenfolge, text: "Frag von hinten: Was ist es? Das steht am Ende. Davor steht, wozu oder wovon." }

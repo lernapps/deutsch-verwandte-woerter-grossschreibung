@@ -50,6 +50,29 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: matching
+        id: eintrag
+        text: "Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?"
+        pairs:
+          - { left: "das Zeichen |", right: Trennstelle }
+          - { left: "die", right: Artikel }
+          - { left: "-n", right: Mehrzahl (die Blumen) }
+          - { left: "Blume", right: Schreibung }
+        explanation: "So liest man einen Eintrag."
+      - type: single-choice
+        id: trennen
+        text: "Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?"
+        options:
+          - text: Kat-er
+            correct: false
+            info: "Der Trennstrich steht zwischen Ka und ter."
+          - text: K-ater
+            correct: false
+            info: "Ein einzelner Buchstabe wird nicht abgetrennt."
+          - text: Ka-ter
+            correct: true
+            info: "Wie im Eintrag."
+        explanation: "Die Trennstellen zeigt das Wörterbuch."
       - type: vue-component
         id: seite
         component: Woerterbuchseite
@@ -78,26 +101,10 @@ blocks:
           rejected:
             - answer: []
               seed: 1
-      - type: matching
-        id: eintrag
-        text: "Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?"
-        pairs:
-          - { left: "das Zeichen |", right: Trennstelle }
-          - { left: "die", right: Artikel }
-          - { left: "-n", right: Mehrzahl (die Blumen) }
-          - { left: "Blume", right: Schreibung }
-        explanation: "So liest man einen Eintrag."
-      - type: single-choice
-        id: trennen
-        text: "Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?"
-        options:
-          - text: Kat-er
-            correct: false
-            info: "Der Trennstrich steht zwischen Ka und ter."
-          - text: K-ater
-            correct: false
-            info: "Ein einzelner Buchstabe wird nicht abgetrennt."
-          - text: Ka-ter
-            correct: true
-            info: "Wie im Eintrag."
-        explanation: "Die Trennstellen zeigt das Wörterbuch."
+      - type: open-task
+        id: eigener-eintrag
+        task: "Erfinde einen Wörterbucheintrag für „Eule“: Schreibung mit Trennstrich, Artikel und Mehrzahl. Erkläre, unter welchen Leitwörtern du sie suchen würdest."
+        points:
+          - { text: "Trennstelle, Artikel und Mehrzahl stehen im Eintrag.", source: /nachschlagen/woerterbuch/#regel }
+          - { text: "„Eule“ liegt zwischen deinen beiden Leitwörtern.", source: /nachschlagen/woerterbuch/#regel }
+        solution: "Zum Beispiel: „Eu|le, die; die Eu|len“. Leitwörter „Etui“ und „Euter“."

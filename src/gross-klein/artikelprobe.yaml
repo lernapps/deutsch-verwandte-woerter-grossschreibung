@@ -47,6 +47,19 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: als-nomen
+        text: "In welchen Sätzen steht ein Verb als Nomen?"
+        options:
+          - { text: "Das Lesen macht Spaß.", correct: true, info: "„das“ davor: das laute Lesen passt." }
+          - { text: "Wir lesen ein Buch.", correct: false, info: "„lesen“ sagt, was wir tun." }
+          - { text: "Ich höre ein Summen.", correct: true, info: "„ein“ davor: ein leises Summen." }
+          - {
+              text: "Das Buch, das ich lese, ist neu.",
+              correct: false,
+              info: "Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.",
+            }
+        explanation: "Ein Artikel vor dem Verb macht daraus ein Nomen."
       - type: vue-component
         id: artikelantippen
         component: Grossschreibung
@@ -61,19 +74,6 @@ blocks:
           rejected:
             - answer: []
               seed: 1
-      - type: multiple-choice
-        id: als-nomen
-        text: "In welchen Sätzen steht ein Verb als Nomen?"
-        options:
-          - { text: "Das Lesen macht Spaß.", correct: true, info: "„das“ davor: das laute Lesen passt." }
-          - { text: "Wir lesen ein Buch.", correct: false, info: "„lesen“ sagt, was wir tun." }
-          - { text: "Ich höre ein Summen.", correct: true, info: "„ein“ davor: ein leises Summen." }
-          - {
-              text: "Das Buch, das ich lese, ist neu.",
-              correct: false,
-              info: "Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.",
-            }
-        explanation: "Ein Artikel vor dem Verb macht daraus ein Nomen."
       - type: single-choice
         id: neues
         text: "Wie schreibst du richtig?"

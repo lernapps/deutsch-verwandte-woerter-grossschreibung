@@ -47,6 +47,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: erster
+        text: "Welches Wort steht im Wörterbuch zuerst?"
+        options:
+          - text: "Nest"
+            correct: false
+            info: "N kommt nach M und L."
+          - text: "Maus"
+            correct: false
+            info: "M kommt nach L."
+          - text: "Löwe"
+            correct: true
+            info: "L kommt vor M und N."
+        explanation: "Zuerst zählt der erste Buchstabe."
       - type: vue-component
         id: ordnen
         component: Woerterbuchseite
@@ -80,3 +94,10 @@ blocks:
             correct: true
             info: "Bär zählt wie Bar: nach Ball, vor Bart."
         explanation: "Ä wird beim Ordnen wie a behandelt."
+      - type: open-task
+        id: eigene-ordnung
+        task: "Schreib fünf Wörter auf, die alle mit demselben Buchstaben beginnen, und ordne sie. Erkläre bei zwei Nachbarn, welcher Buchstabe entscheidet."
+        points:
+          - { text: "Die Wörter stehen in der richtigen Reihenfolge.", source: /nachschlagen/alphabet/#regel }
+          - { text: "Du hast den entscheidenden Buchstaben genannt.", source: /nachschlagen/alphabet/#regel }
+        solution: "Zum Beispiel: Sack, Saft, Salz, Sand, Sofa. Bei „Saft“ und „Salz“ entscheidet der 3. Buchstabe: f vor l."

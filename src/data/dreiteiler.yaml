@@ -1,0 +1,81 @@
+# Zusammensetzungen aus drei Wörtern: teile in der Reihenfolge im Wort, falsch = falsche Fugen.
+- {
+    id: d1,
+    wort: "Geburtstagskuchen",
+    artikel: "der",
+    teile: ["Geburt", "Tag", "Kuchen"],
+    falsch: ["Geburtstagkuchen", "Geburttagskuchen"],
+    bedeutung: "was man isst, wenn jemand ein Jahr älter wird",
+  }
+- {
+    id: d2,
+    wort: "Arbeitszimmertür",
+    artikel: "die",
+    teile: ["Arbeit", "Zimmer", "Tür"],
+    falsch: ["Arbeitzimmertür", "Arbeitszimmerstür"],
+    bedeutung: "die Tür zu dem Raum, in dem man arbeitet",
+  }
+- {
+    id: d3,
+    wort: "Lieblingsbuchladen",
+    artikel: "der",
+    teile: ["Liebling", "Buch", "Laden"],
+    falsch: ["Lieblingbuchladen", "Lieblingsbuchsladen"],
+    bedeutung: "das Geschäft für Lesestoff, in das du am liebsten gehst",
+  }
+- {
+    id: d4,
+    wort: "Handtuchhalter",
+    artikel: "der",
+    teile: ["Hand", "Tuch", "Halter"],
+    falsch: ["Handtuchshalter", "Handstuchhalter"],
+    bedeutung: "die Stange, an der das Tuch zum Abtrocknen hängt",
+  }
+- {
+    id: d5,
+    wort: "Hundehüttendach",
+    artikel: "das",
+    teile: ["Hund", "Hütte", "Dach"],
+    falsch: ["Hundhüttendach", "Hundehüttedach"],
+    bedeutung: "das Oberste am kleinen Haus, in dem Bello schläft",
+  }
+- {
+    id: d6,
+    wort: "Baumhausleiter",
+    artikel: "die",
+    teile: ["Baum", "Haus", "Leiter"],
+    falsch: ["Baumhaussleiter", "Baumshausleiter"],
+    bedeutung: "darauf steigst du zur Bude oben in der Eiche",
+  }
+- {
+    id: d7,
+    wort: "Bahnhofsuhr",
+    artikel: "die",
+    teile: ["Bahn", "Hof", "Uhr"],
+    falsch: ["Bahnhofuhr", "Bahnshofuhr"],
+    bedeutung: "sie zeigt dort die Zeit, wo die Züge halten",
+  }
+- {
+    id: d8,
+    wort: "Kindergartenfest",
+    artikel: "das",
+    teile: ["Kind", "Garten", "Fest"],
+    falsch: ["Kindgartenfest", "Kindsgartenfest"],
+    bedeutung: "eine Feier dort, wo die Kleinen vor der Schule spielen",
+  }
+- {
+    id: d9,
+    wort: "Schildkrötenpanzer",
+    artikel: "der",
+    teile: ["Schild", "Kröte", "Panzer"],
+    falsch: ["Schildkrötepanzer", "Schildskrötenpanzer"],
+    bedeutung: "die harte Hülle eines langsamen Tieres",
+  }
+- {
+    id: d10,
+    wort: "Geburtstagsgeschenk",
+    artikel: "das",
+    teile: ["Geburt", "Tag", "Geschenk"],
+    falsch: ["Geburtstaggeschenk", "Geburttagsgeschenk"],
+    bedeutung: "was du mitbringst, wenn jemand ein Jahr älter wird",
+  }

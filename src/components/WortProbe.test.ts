@@ -23,7 +23,7 @@ for (const probe of ["verlaengern", "ableiten", "ersetzen-das"]) {
       const t = generate(seed, p);
       expect(check(t, solution(t))).toBe(true);
       expect(check(t, wrong(t))).toBe(false);
-      for (const a of [wrong(t), { ergebnis: "e1", schluss: t.schluss }]) {
+      for (const a of [wrong(t), { ergebnis: "Hunger", schluss: t.schluss }]) {
         const m = reason(t, a, p);
         expect(m).toBeTruthy();
         expect(m).not.toMatch(/probe\.|\{/);
@@ -31,3 +31,17 @@ for (const probe of ["verlaengern", "ableiten", "ersetzen-das"]) {
     }
   });
 }
+
+test("Verlängern: die Probe verrät nichts, das Kind schreibt die Form selbst", () => {
+  const p: Props = { probe: "verlaengern", saetze, texte };
+  for (const s of saetze.filter((x) => x.probe === "verlaengern")) {
+    expect(s.formen, s.id).toContain(
+      s.versuche[0]!.toLowerCase()
+        .split(" ")
+        .find((w) => s.formen!.includes(w)),
+    );
+  }
+  const t = generate(1, p);
+  expect(t.ergebnisse).toEqual([]);
+  expect(check(t, { ergebnis: `${t.formen[0]!.toUpperCase()}!`, schluss: t.schluss })).toBe(true);
+});

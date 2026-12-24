@@ -2,13 +2,14 @@
 import { parse } from "yaml";
 import { expect, test } from "vite-plus/test";
 import ableitungen from "../data/ableitungen.yaml?raw";
+import dreiteiler from "../data/dreiteiler.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import vorsilben from "../data/vorsilben.yaml?raw";
 import wortfamilien from "../data/wortfamilien.yaml?raw";
 import zusammensetzungen from "../data/zusammensetzungen.yaml?raw";
 import { check, generate, reason, solution, wrong, type Props } from "./Wortbau.ts";
 
-const roh: Record<string, string> = { ableitungen, meldungen, vorsilben, wortfamilien, zusammensetzungen };
+const roh: Record<string, string> = { ableitungen, dreiteiler, meldungen, vorsilben, wortfamilien, zusammensetzungen };
 const daten = (f: string) => parse(roh[f] as string);
 const props = (modus: string): Props => ({
   modus,
@@ -16,6 +17,7 @@ const props = (modus: string): Props => ({
   zusammensetzungen: daten("zusammensetzungen"),
   vorsilben: daten("vorsilben"),
   ableitungen: daten("ableitungen"),
+  dreiteiler: daten("dreiteiler"),
   texte: daten("meldungen"),
 });
 
@@ -30,7 +32,7 @@ test("Ableitung = Stamm + Nachsilbe", () => {
   for (const a of daten("ableitungen")) expect(`${a.stamm}${a.nach}`.toLowerCase(), a.id).toBe(a.wort.toLowerCase());
 });
 
-for (const m of ["stamm", "zerlegen", "zusammensetzen", "vorsilbe", "nachsilbe"]) {
+for (const m of ["stamm", "zerlegen", "zusammensetzen", "drei", "vorsilbe", "nachsilbe"]) {
   test(`${m}: 100 Aufgaben`, () => {
     const p = props(m);
     for (let seed = 1; seed <= 100; seed++) {

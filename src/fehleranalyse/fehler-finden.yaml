@@ -53,6 +53,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: fehlerart
+        text: "Jemand schreibt „hund“. Welche Fehlerart ist das?"
+        options:
+          - text: "Wortende"
+            correct: false
+            info: "Das d stimmt."
+          - text: "Groß oder klein"
+            correct: true
+            info: "„Hund“ ist ein Nomen."
+          - text: "s-Laut"
+            correct: false
+            info: "Ein s kommt nicht vor."
+        explanation: "Erst schauen, was anders ist."
       - type: vue-component
         id: finden
         component: Fehleranalyse

@@ -47,20 +47,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: verlaengern
-        component: WortProbe
-        props:
-          probe: verlaengern
-          saetze: { data: proben }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: { ergebnis: "e0", schluss: "k" }
-              seed: 1
-          rejected:
-            - answer: { ergebnis: "", schluss: "" }
-              seed: 1
       - type: matching
         id: partner
         text: "Ordne jedem Wort die Form zu, die du zum Prüfen brauchst."
@@ -70,6 +56,20 @@ blocks:
           - { left: "er lie_t", right: wir liegen }
           - { left: "star_", right: eine starke Ameise }
         explanation: "Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark."
+      - type: vue-component
+        id: verlaengern
+        component: WortProbe
+        props:
+          probe: verlaengern
+          saetze: { data: proben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: { "ergebnis": "eine starke Ameise", "schluss": "k" }
+              seed: 1
+          rejected:
+            - answer: { ergebnis: "", schluss: "" }
+              seed: 1
       - type: single-choice
         id: wald
         text: "Lea ist bei „sie schreibt“ unsicher: b oder p? Welches Wort beweist es?"
@@ -84,3 +84,16 @@ blocks:
             correct: true
             info: "Du hörst deutlich ein b."
         explanation: "Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet."
+      - type: open-task
+        id: eigene-proben
+        task: "Schreib drei Wörter auf, bei denen man den letzten Buchstaben nicht sicher hört. Schreib zu jedem die längere Form und entscheide dann."
+        points:
+          - {
+              text: "Zu jedem Wort steht eine längere Form desselben Wortes da.",
+              source: /verlaengern-ableiten/verlaengern/#regel,
+            }
+          - {
+              text: "Der Buchstabe im kurzen Wort passt zur längeren Form.",
+              source: /verlaengern-ableiten/verlaengern/#regel,
+            }
+        solution: "Zum Beispiel: der Sieb oder Siep? die Siebe, also Sieb. Der Mund: die Münder, also d. Er trägt: wir tragen, also g."

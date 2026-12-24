@@ -47,6 +47,15 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: matching
+        id: paare
+        text: "Welche Grundform gehört zu welcher Form?"
+        pairs:
+          - { left: "er sah", right: sehen }
+          - { left: "die Nüsse", right: die Nuss }
+          - { left: "er isst", right: essen }
+          - { left: "am liebsten", right: gern }
+        explanation: "Die Grundformen sind: sehen, die Nuss, essen, gern."
       - type: vue-component
         id: grundform
         component: Woerterbuchseite
@@ -61,15 +70,6 @@ blocks:
           rejected:
             - answer: ["xxx"]
               seed: 1
-      - type: matching
-        id: paare
-        text: "Welche Grundform gehört zu welcher Form?"
-        pairs:
-          - { left: "er sah", right: sehen }
-          - { left: "die Nüsse", right: die Nuss }
-          - { left: "er isst", right: essen }
-          - { left: "am liebsten", right: gern }
-        explanation: "Die Grundformen sind: sehen, die Nuss, essen, gern."
       - type: single-choice
         id: fand
         text: "Welches ist die Grundform von „fand“?"
@@ -84,3 +84,11 @@ blocks:
             correct: false
             info: "Auch das ist eine gebeugte Form."
         explanation: "Die Grundform eines Verbs ist der Infinitiv."
+      - type: open-task
+        id: eigene-grundformen
+        task: "Schreib drei Sätze mit je einem veränderten Wort (zum Beispiel „sang“) und gib dahinter die Grundform an."
+        points:
+          - { text: "Verben stehen in der Grundform mit „wir … heute“.", source: /nachschlagen/grundform/#regel }
+          - { text: "Nomen stehen in der Einzahl, Adjektive ohne Vergleich.", source: /nachschlagen/grundform/#regel }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen)"

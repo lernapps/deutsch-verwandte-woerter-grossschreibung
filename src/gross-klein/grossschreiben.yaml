@@ -47,6 +47,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: nomen-finden
+        text: "Welches Wort ist ein Nomen?"
+        options:
+          - text: "schnell"
+            correct: false
+            info: "„schnell“ sagt, wie etwas ist: ein Adjektiv."
+          - text: "laufen"
+            correct: false
+            info: "„laufen“ sagt, was man tut: ein Verb."
+          - text: "Wiese"
+            correct: true
+            info: "die Wiese: Es hat einen Artikel."
+        explanation: "Vor ein Nomen passt ein Artikel."
       - type: vue-component
         id: antippen
         component: Grossschreibung
@@ -75,3 +89,10 @@ blocks:
             correct: false
             info: "„ruft“ sagt, was die Katze tut. Verben bleiben klein."
         explanation: "Prüfe jedes Wort: Passt ein Artikel davor?"
+      - type: open-task
+        id: eigene-grossschreibung
+        task: "Schreib zwei Sätze, in denen ein Name und mindestens ein Nomen ohne Artikel vorkommen."
+        points:
+          - { text: "Jeder Satzanfang und der Name sind groß.", source: /gross-klein/grossschreiben/#regel }
+          - { text: "Auch das Nomen ohne Artikel ist groß.", source: /gross-klein/grossschreiben/#regel }
+        solution: "Zum Beispiel: „Heute trinkt Mira Kakao. Morgen backt sie Kuchen.“"
