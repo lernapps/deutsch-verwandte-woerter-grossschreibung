@@ -1,0 +1,81 @@
+# Zusammensetzungen aus drei Wörtern: teile in der Reihenfolge im Wort, fugen nach dem ersten und zweiten ("-" = keine).
+- {
+    id: d1,
+    wort: "Geburtstagskuchen",
+    artikel: "der",
+    teile: ["Geburt", "Tag", "Kuchen"],
+    fugen: ["s", "s"],
+    bedeutung: "was man isst, wenn jemand ein Jahr älter wird",
+  }
+- {
+    id: d2,
+    wort: "Arbeitszimmertür",
+    artikel: "die",
+    teile: ["Arbeit", "Zimmer", "Tür"],
+    fugen: ["s", "-"],
+    bedeutung: "der Eingang zu dem Raum, in dem man seine Aufgaben am Schreibtisch erledigt",
+  }
+- {
+    id: d3,
+    wort: "Lieblingsbuchladen",
+    artikel: "der",
+    teile: ["Liebling", "Buch", "Laden"],
+    fugen: ["s", "-"],
+    bedeutung: "das Geschäft für Lesestoff, in das du am liebsten gehst",
+  }
+- {
+    id: d4,
+    wort: "Handtuchhalter",
+    artikel: "der",
+    teile: ["Hand", "Tuch", "Halter"],
+    fugen: ["-", "-"],
+    bedeutung: "die Stange für den Lappen zum Abtrocknen",
+  }
+- {
+    id: d5,
+    wort: "Hundehüttendach",
+    artikel: "das",
+    teile: ["Hund", "Hütte", "Dach"],
+    fugen: ["e", "n"],
+    bedeutung: "das Oberste am kleinen Haus, in dem Bello schläft",
+  }
+- {
+    id: d6,
+    wort: "Baumhausleiter",
+    artikel: "die",
+    teile: ["Baum", "Haus", "Leiter"],
+    fugen: ["-", "-"],
+    bedeutung: "darauf steigst du zur Bude oben in der Eiche",
+  }
+- {
+    id: d7,
+    wort: "Schweinebratensoße",
+    artikel: "die",
+    teile: ["Schwein", "Braten", "Soße"],
+    fugen: ["e", "-"],
+    bedeutung: "das Flüssige zum Fleisch aus dem Ofen, vom Tier mit dem Rüssel",
+  }
+- {
+    id: d8,
+    wort: "Kindergartenfest",
+    artikel: "das",
+    teile: ["Kind", "Garten", "Fest"],
+    fugen: ["er", "-"],
+    bedeutung: "eine Feier dort, wo die Kleinen vor der Schule spielen",
+  }
+- {
+    id: d9,
+    wort: "Schildkrötenpanzer",
+    artikel: "der",
+    teile: ["Schild", "Kröte", "Panzer"],
+    fugen: ["-", "n"],
+    bedeutung: "die harte Hülle eines langsamen Tieres",
+  }
+- {
+    id: d10,
+    wort: "Sonnenblumenfeld",
+    artikel: "das",
+    teile: ["Sonne", "Blume", "Feld"],
+    fugen: ["n", "n"],
+    bedeutung: "ein Acker voller hoher gelber Blüten",
+  }

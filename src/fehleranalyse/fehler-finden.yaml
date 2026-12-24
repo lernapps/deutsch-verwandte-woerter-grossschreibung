@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fehler finden und berichtigen
+description: "Fehler in einem Text finden, berichtigen und nach Art und Probe einordnen."
+competencies: [rechtschreibfehler-analysieren]
+scope: "Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Art von Fehler?
+    blocks:
+      - type: single-choice
+        id: art-erst
+        text: "Jemand hat „Walt“ statt „Wald“ geschrieben. Welche Probe hätte geholfen?"
+        options:
+          - text: "Die Artikelprobe"
+            correct: false
+            info: "Die Artikelprobe sagt, ob ein Wort groß wird, nicht welcher Buchstabe am Ende steht."
+          - text: "Die Ersatzprobe"
+            correct: false
+            info: "Die Ersatzprobe entscheidet zwischen das und dass."
+          - text: "Das Verlängern"
+            correct: true
+            info: "die Wälder: Du hörst das d."
+        explanation: "Wer weiß, welche Art Fehler es ist, findet die Probe."
+  - type: section
+    id: regel
+    title: Fehlerarten und Proben
+    blocks:
+      - type: table
+        caption: Welche Probe gehört zu welchem Fehler?
+        header: [Fehlerart, Probe]
+        rows:
+          - ["Groß oder klein", "Artikelprobe"]
+          - ["das oder dass", "Ersatzprobe"]
+          - ["Wortende", "Verlängern"]
+          - ["ä oder e", "Ableiten"]
+          - ["langer oder kurzer Vokal", "deutlich sprechen"]
+          - ["s-Laut", "sprechen, verlängern"]
+          - ["Merkwort", "nachschlagen"]
+      - type: text
+        text: "**Langer Vokal:** klingt gedehnt, oft mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser)."
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die Probe."
+      - type: example
+        title: Ein Fehler, drei Schritte
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Epfel“: berichtigen „Äpfel“, Fehlerart „ä oder e“, Probe „Ableiten“ (Apfel).\n\n**Gegenbeispiel:** „Welt“ sieht aus wie ein ä-Fehler, ist aber richtig.\n\n**Typischer Fehler:** berichtigen, aber nicht einordnen. Dann passiert derselbe Fehler wieder."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: fehlerart
+        text: "Jemand schreibt „hund“. Welche Fehlerart ist das?"
+        options:
+          - text: "Wortende"
+            correct: false
+            info: "Das d stimmt."
+          - text: "Groß oder klein"
+            correct: true
+            info: "„Hund“ ist ein Nomen."
+          - text: "s-Laut"
+            correct: false
+            info: "Ein s kommt nicht vor."
+        explanation: "Erst schauen, was anders ist."
+      - type: vue-component
+        id: finden
+        component: Fehleranalyse
+        props:
+          stufe: finden
+          saetze: { data: fehlertexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["1|Vater||", "5|Samstag||", "17|Mütze||", "19|Brille||"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: vue-component
+        id: fehlertext
+        component: Fehleranalyse
+        props:
+          saetze: { data: fehlertexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                [
+                  "1|Vater|merk|nachschlagen",
+                  "5|Samstag|gross|artikel",
+                  "17|Mütze|kurz|sprechen",
+                  "19|Brille|kurz|sprechen",
+                ]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: single-choice
+        id: zuordnen
+        text: "Mia ist bei „Wälder“ unsicher und setzt „der“ davor. Warum hilft ihr das nicht?"
+        options:
+          - text: "Die Artikelprobe zeigt nur, ob es ein Nomen ist, nicht ob ä oder e."
+            correct: true
+            info: "Für ä oder e braucht sie das Ableiten: der Wald."
+          - text: "Sie hätte „dieses“ einsetzen müssen."
+            correct: false
+            info: "„dieses“ gehört zur Ersatzprobe für das oder dass."
+          - text: "Vor „Wälder“ passt kein Artikel."
+            correct: false
+            info: "„die Wälder“ geht. Die Probe prüft nur etwas anderes."
+        explanation: "Jede Probe beantwortet nur eine Frage."
+      - type: single-choice
+        id: merk
+        text: "Welchen Fehler kannst du mit keiner Probe lösen und musst du dir merken?"
+        options:
+          - text: "„Fater“ statt „Vater“"
+            correct: true
+            info: "Es gibt keine Regel für das V. Nachschlagen und merken."
+          - text: "„Kint“"
+            correct: false
+            info: "Verlängern hilft: die Kinder."
+          - text: "„Beum“"
+            correct: false
+            info: "Ableiten hilft: Baum."
+        explanation: "Merkwörter sammelt man und übt sie."
+      - type: open-task
+        id: eigener-text
+        task: "Schreib drei bis fünf Sätze über ein Erlebnis. Lies deinen Text dann wie ein Fehlerdetektiv: Prüfe jedes Wort am Ende, die Nomen und jedes das."
+        points:
+          - { text: "Du hast bei unsicheren Wortenden verlängert.", source: /verlaengern-ableiten/verlaengern/#regel }
+          - { text: "Nomen sind groß, auch ohne Artikel.", source: /gross-klein/artikelprobe/#regel }
+          - {
+              text: "Bei jedem das oder dass hast du die Ersatzprobe gemacht.",
+              source: /gross-klein/das-oder-dass/#regel,
+            }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Ein gutes Ergebnis ist ein Text, in dem du zu jedem unsicheren Wort die Probe nennen kannst. Beispiel: „Am Sonntag waren wir im Zoo. Ich glaube, dass der Affe lachte. Das Lachen klang laut.“"

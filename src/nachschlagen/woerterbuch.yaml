@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Im Wörterbuch nachschlagen
+description: "Mit den Leitwörtern suchen und einen Wörterbucheintrag lesen."
+competencies: [im-woerterbuch-nachschlagen]
+scope: "Oben auf jeder Seite stehen Leitwörter: das erste und das letzte Stichwort. Ein Eintrag zeigt Schreibung, Silbentrennung, bei Nomen Artikel und Mehrzahl. Nachschlagen in der Grundform."
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Seite finden
+    blocks:
+      - type: single-choice
+        id: leit
+        text: "Auf einer Seite stehen oben „Kamm“ und „Kiste“. Wo ist „Katze“?"
+        options:
+          - text: "Auf dieser Seite"
+            correct: true
+            info: "Ka… nach Kam, weil t nach m kommt, und vor Ki."
+          - text: "Vor dieser Seite"
+            correct: false
+            info: "Ka-t kommt nach Ka-m, nicht davor."
+          - text: "Nach dieser Seite"
+            correct: false
+            info: "Ka kommt vor Ki."
+        explanation: "Liegt das Wort zwischen den Leitwörtern, steht es auf der Seite."
+  - type: section
+    id: regel
+    title: Ein Eintrag
+    blocks:
+      - type: definition
+        term: Leitwörter
+        explanation: "Die Wörter ganz oben auf der Seite: das erste und das letzte Wort, das auf ihr steht."
+      - type: table
+        caption: Was verrät dir ein Eintrag?
+        header: [Teil des Eintrags, Bedeutung]
+        rows:
+          - ["Baum, der; Bäu|me", "Schreibung, Artikel, Mehrzahl"]
+          - ["Trennstrich |", "Hier darfst du trennen"]
+          - ["ge|hen; du gehst, er ging", "Trennung und Formen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreibung, Artikel, Mehrzahl** und die Trennstellen."
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** Eintrag „Ap|fel, der; Äp|fel“: Du schreibst Apfel, der Artikel ist „der“, die Mehrzahl „Äpfel“.\n\n**Gegenbeispiel:** Die Mehrzahl ist nicht immer mit -e: „Kind, die Kinder“.\n\n**Typischer Fehler:** unter der falschen Form suchen (erst die Grundform bilden)."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: eintrag
+        text: "Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?"
+        pairs:
+          - { left: "das Zeichen |", right: Trennstelle }
+          - { left: "die", right: Artikel }
+          - { left: "-n", right: Mehrzahl (die Blumen) }
+          - { left: "Blume", right: Schreibung }
+        explanation: "So liest man einen Eintrag."
+      - type: single-choice
+        id: trennen
+        text: "Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?"
+        options:
+          - text: Kat-er
+            correct: false
+            info: "Der Trennstrich steht zwischen Ka und ter."
+          - text: K-ater
+            correct: false
+            info: "Ein einzelner Buchstabe wird nicht abgetrennt."
+          - text: Ka-ter
+            correct: true
+            info: "Wie im Eintrag."
+        explanation: "Die Trennstellen zeigt das Wörterbuch."
+      - type: vue-component
+        id: seite
+        component: Woerterbuchseite
+        props:
+          modus: seite
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Farbe", "Fass"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: vue-component
+        id: finden
+        component: Woerterbuchseite
+        props:
+          modus: finden
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Maus", "hier"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: open-task
+        id: eigener-eintrag
+        task: "Erfinde einen Wörterbucheintrag für „Eule“: Schreibung mit Trennstrich, Artikel und Mehrzahl. Erkläre, unter welchen Leitwörtern du sie suchen würdest."
+        points:
+          - { text: "Trennstelle, Artikel und Mehrzahl stehen im Eintrag.", source: /nachschlagen/woerterbuch/#regel }
+          - { text: "„Eule“ liegt zwischen deinen beiden Leitwörtern.", source: /nachschlagen/woerterbuch/#regel }
+        solution: "Zum Beispiel: „Eu|le, die; die Eu|len“. Leitwörter „Etui“ und „Euter“."

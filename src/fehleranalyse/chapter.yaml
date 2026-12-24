@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fehler finden und ordnen
+pages: [wiederholung, fehler-finden, kartei]
+selfAssessment:
+  pages:
+    - exercises:
+        - /fehleranalyse/fehler-finden/#finden
+        - /fehleranalyse/fehler-finden/#fehlertext

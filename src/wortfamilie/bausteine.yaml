@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/silben-und-wortbausteine
+recapTitles: { deutsch/silben-und-wortbausteine: Silben und Wortbausteine }
+scope: "Wiederholung: Wörter lassen sich in Bausteine zerlegen. Eine Vorsilbe steht vorn (ge-, ver-, un-), der Stamm trägt die Bedeutung, eine Nachsilbe oder Endung steht hinten (-er, -ung, -en). Beispiel: ver-kauf-en."
+blocks:
+  - type: text
+    text: "Kannst du das schon? Ich kann Wörter in Silben und Bausteine zerlegen, um sie richtig zu schreiben."
+  - type: table
+    caption: Viele Wörter bestehen aus Vorsilbe, Stamm und Nachsilbe oder Endung. Manche haben noch mehr Bausteine.
+    header: [Vorsilbe, Stamm, Nachsilbe oder Endung]
+    rows:
+      - ["ver", "kauf", "en"]
+      - ["Ge", "fähr", "t"]
+      - ["un", "freund", "lich"]
+  - type: self-test
+    question: "Was ist der Stamm in „unverkäuflich“?"
+    options:
+      - { text: "käuf", correct: true, info: "un-ver-käuf-lich: zwei Vorsilben, der Stamm „käuf“, eine Nachsilbe." }
+      - { text: "verkäuf", correct: false, info: "„ver“ ist eine Vorsilbe und gehört nicht zum Stamm." }
+      - { text: "käuflich", correct: false, info: "„lich“ ist eine Nachsilbe und gehört nicht zum Stamm." }

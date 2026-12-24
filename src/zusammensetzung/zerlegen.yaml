@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zusammensetzungen zerlegen
+description: "Grundwort und Bestimmungswort finden und den richtigen Artikel wählen."
+competencies: [zusammensetzung]
+scope: "Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (zum Beispiel -n-, -s-, -e-, -en-, -er-, -es-)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Welcher Artikel?
+    blocks:
+      - type: single-choice
+        id: art-erst
+        text: "Wie heißt es richtig: ___ Haustür?"
+        options:
+          - text: die
+            correct: true
+            info: "Die Tür bestimmt den Artikel. Es heißt die Tür, also die Haustür."
+          - text: das
+            correct: false
+            info: "„das“ gehört zu „Haus“. Haus steht aber vorn und gibt nicht den Artikel."
+          - text: der
+            correct: false
+            info: "Weder „Haus“ noch „Tür“ haben „der“."
+        explanation: "Das letzte Wort bestimmt den Artikel."
+  - type: section
+    id: regel
+    title: Zwei Wörter, ein Wort
+    blocks:
+      - type: definition
+        term: Grundwort
+        explanation: "Das letzte Wort. Es sagt, was das Ding ist, und gibt den Artikel: Haus**tür** ist eine Tür."
+      - type: definition
+        term: Bestimmungswort
+        explanation: "Das Wort davor. Es beschreibt das Grundwort näher: **Haus**tür ist eine Tür am Haus."
+      - type: table
+        caption: Wie setzen sich diese Wörter zusammen?
+        header: [Wort, Teile]
+        rows:
+          - ["die Sonnenblume", "die Sonne + n + die Blume"]
+          - ["der Geburtstag", "die Geburt + s + der Tag"]
+          - ["der Haustürschlüssel", "die Haustür + der Schlüssel"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "**Der Artikel kommt vom Grundwort.** Die Buchstaben dazwischen (Fugenzeichen) gehören zum ersten Teil: Sonne**n**blume."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** Taschenlampe = Tasche + n + Lampe: die Lampe, also die Taschenlampe.\n\n**Gegenbeispiel:** „Gardine“ sieht lang aus, ist aber kein zusammengesetztes Wort: „Gar“ und „Dine“ sind keine Teile davon.\n\n**Typischer Fehler:** den Artikel des ersten Wortes nehmen: *das* Haustür."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: zusammen-erkennen
+        text: "Welches Wort besteht aus zwei Wörtern?"
+        options:
+          - text: "Gartenzaun"
+            correct: true
+            info: "Garten + Zaun: zwei Wörter, die es allein gibt."
+          - text: "Garage"
+            correct: false
+            info: "„Garage“ lässt sich nicht in zwei Wörter teilen."
+          - text: "Gärtner"
+            correct: false
+            info: "„-ner“ ist kein Wort, sondern eine Nachsilbe."
+        explanation: "Beide Teile gibt es auch allein."
+      - type: vue-component
+        id: zerlegen
+        component: Wortbau
+        props:
+          modus: zerlegen
+          zusammensetzungen: { data: zusammensetzungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["6", "der"]
+              seed: 1
+          rejected:
+            - answer: ["", ""]
+              seed: 1
+      - type: single-choice
+        id: grundwort
+        text: "Worin liegt der Unterschied zwischen „Glasfenster“ und „Fensterglas“?"
+        options:
+          - text: "Es gibt keinen Unterschied."
+            correct: false
+            info: "Die Reihenfolge ändert, was das Ding ist."
+          - text: "Ein Glasfenster ist ein Fenster, Fensterglas ist Glas."
+            correct: true
+            info: "Das Grundwort hinten sagt, was es ist."
+          - text: "Ein Glasfenster ist Glas, Fensterglas ist ein Fenster."
+            correct: false
+            info: "Umgekehrt: Das letzte Wort ist das Grundwort."
+        explanation: "Das Grundwort steht hinten."
+      - type: open-task
+        id: eigene-zerlegung
+        task: "Such in deinem Zimmer zwei Dinge mit zusammengesetzten Namen. Zerlege jedes Wort, schreib die Artikel dazu und erkläre in einem Satz, woher der Artikel kommt."
+        points:
+          - { text: "Jedes Wort ist in zwei Wörter zerlegt.", source: /zusammensetzung/zerlegen/#regel }
+          - { text: "Der Artikel kommt vom letzten Wort.", source: /zusammensetzung/zerlegen/#regel }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: die Schreibtischlampe = der Schreibtisch + die Lampe. Der Artikel „die“ kommt vom Grundwort „Lampe“."

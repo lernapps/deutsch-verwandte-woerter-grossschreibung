@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nach dem Alphabet ordnen
+description: "Wörter alphabetisch ordnen, auch bis zum zweiten und dritten Buchstaben."
+competencies: [alphabet-und-grundform]
+scope: "Man ordnet nach dem ersten Buchstaben, bei Gleichheit nach dem zweiten, dann dem dritten. Umlaute ä, ö, ü stehen wie a, o, u (Duden-Ordnung in Wörterbüchern)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was kommt zuerst?
+    blocks:
+      - type: single-choice
+        id: zuerst
+        text: "Welches Wort steht im Wörterbuch ganz vorn?"
+        options:
+          - text: Haus
+            correct: false
+            info: "„Haus“ und „Hahn“ beginnen beide mit Ha. Beim dritten Buchstaben kommt h vor u."
+          - text: Hund
+            correct: false
+            info: "Hu kommt nach Ha."
+          - text: Hahn
+            correct: true
+            info: "Ha und dann h: h kommt im Alphabet vor u."
+        explanation: "Vergleiche Buchstabe für Buchstabe."
+  - type: section
+    id: regel
+    title: So ordnest du
+    blocks:
+      - type: table
+        caption: Welcher Buchstabe entscheidet?
+        header: [Wörter, Entscheidung]
+        rows:
+          - ["Ball, Dach", "1. Buchstabe: B vor D"]
+          - ["Bach, Ball", "3. Buchstabe: c vor l"]
+          - ["Bär, Bart", "ä wie a: Bär vor Bart"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so weiter. Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule)."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** Stadt, Stall, Stein: Sta vor Ste.\n\n**Gegenbeispiel:** Ein langes Wort steht nicht automatisch hinten: „Zahnbürste“ steht vor „Zug“.\n\n**Typischer Fehler:** nur auf den ersten Buchstaben achten."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: erster
+        text: "Welches Wort steht im Wörterbuch zuerst?"
+        options:
+          - text: "Nest"
+            correct: false
+            info: "N kommt nach M und L."
+          - text: "Maus"
+            correct: false
+            info: "M kommt nach L."
+          - text: "Löwe"
+            correct: true
+            info: "L kommt vor M und N."
+        explanation: "Zuerst zählt der erste Buchstabe."
+      - type: vue-component
+        id: ordnen
+        component: Woerterbuchseite
+        props:
+          modus: ordnen
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Obst", "Ofen", "Ohr", "Öl", "Oma"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: ordering
+        id: vier
+        text: "Ordne wie im Wörterbuch."
+        items: ["Sand", "Sattel", "Sau", "Säule"]
+        explanation: "Sa ist gleich. Dann entscheidet der dritte Buchstabe: n, t, u. Bei „Sau“ und „Säule“ ist a wie ä, und „Sau“ endet früher."
+      - type: single-choice
+        id: ae
+        text: "Wo steht „Bär“ im Wörterbuch?"
+        options:
+          - text: "Nach „Bart“"
+            correct: false
+            info: "ä wird wie a behandelt: Bär wie Bar, und das kommt vor Bart."
+          - text: "Ganz am Ende bei Z"
+            correct: false
+            info: "Umlaute stehen beim Grundbuchstaben, nicht am Schluss."
+          - text: "Zwischen „Ball“ und „Bart“"
+            correct: true
+            info: "Bär zählt wie Bar: nach Ball, vor Bart."
+        explanation: "Ä wird beim Ordnen wie a behandelt."
+      - type: open-task
+        id: eigene-ordnung
+        task: "Schreib fünf Wörter auf, die alle mit demselben Buchstaben beginnen, und ordne sie. Erkläre bei zwei Nachbarn, welcher Buchstabe entscheidet."
+        points:
+          - { text: "Die Wörter stehen in der richtigen Reihenfolge.", source: /nachschlagen/alphabet/#regel }
+          - { text: "Du hast den entscheidenden Buchstaben genannt.", source: /nachschlagen/alphabet/#regel }
+        solution: "Zum Beispiel: Sack, Saft, Salz, Sand, Sofa. Bei „Saft“ und „Salz“ entscheidet der 3. Buchstabe: f vor l."

@@ -1,0 +1,27 @@
+# Abgeleitete Wörter: Nachsilbe bestimmt die Wortart.
+- { id: sauberkeit, wort: "sauberkeit", art: nomen, stamm: "sauber", nach: "keit" }
+- { id: freiheit, wort: "freiheit", art: nomen, stamm: "frei", nach: "heit" }
+- { id: wohnung, wort: "Wohnung", art: nomen, stamm: "wohn", nach: "ung" }
+- { id: freundschaft, wort: "Freundschaft", art: nomen, stamm: "freund", nach: "schaft" }
+- { id: ereignis, wort: "Ereignis", art: nomen, stamm: "ereig", nach: "nis" }
+- { id: gesundheit, wort: "Gesundheit", art: nomen, stamm: "gesund", nach: "heit" }
+- { id: heiterkeit, wort: "Heiterkeit", art: nomen, stamm: "heiter", nach: "keit" }
+- { id: meinung, wort: "Meinung", art: nomen, stamm: "mein", nach: "ung" }
+- { id: mannschaft, wort: "Mannschaft", art: nomen, stamm: "mann", nach: "schaft" }
+- { id: zeugnis, wort: "Zeugnis", art: nomen, stamm: "zeug", nach: "nis" }
+- { id: freundlich, wort: "freundlich", art: adjektiv, stamm: "freund", nach: "lich" }
+- { id: lustig, wort: "lustig", art: adjektiv, stamm: "lust", nach: "ig" }
+- { id: kindisch, wort: "kindisch", art: adjektiv, stamm: "kind", nach: "isch" }
+- { id: essbar, wort: "essbar", art: adjektiv, stamm: "ess", nach: "bar" }
+- { id: sorglos, wort: "sorglos", art: adjektiv, stamm: "sorg", nach: "los" }
+- { id: sonnig, wort: "sonnig", art: adjektiv, stamm: "sonn", nach: "ig" }
+- { id: herzlich, wort: "herzlich", art: adjektiv, stamm: "herz", nach: "lich" }
+- { id: trinkbar, wort: "trinkbar", art: adjektiv, stamm: "trink", nach: "bar" }
+- { id: erfolglos, wort: "erfolglos", art: adjektiv, stamm: "erfolg", nach: "los" }
+- { id: stuermisch, wort: "stürmisch", art: adjektiv, stamm: "stürm", nach: "isch" }
+- { id: reinigen, wort: "reinigen", art: verb, stamm: "rein", nach: "igen" }
+- { id: aengstigen, wort: "ängstigen", art: verb, stamm: "ängst", nach: "igen" }
+- { id: buchstabieren, wort: "buchstabieren", art: verb, stamm: "buchstab", nach: "ieren" }
+- { id: halbieren, wort: "halbieren", art: verb, stamm: "halb", nach: "ieren" }
+- { id: laecheln, wort: "lächeln", art: verb, stamm: "läch", nach: "eln" }
+- { id: kraeuseln, wort: "kräuseln", art: verb, stamm: "kräus", nach: "eln" }

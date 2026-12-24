@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beide Proben gemischt
+description: "In ganzen Sätzen entscheiden, welche Probe hilft, und Lücken richtig füllen."
+competencies: [verlaengern-und-ableiten]
+scope: "Verlängern prüft den Buchstaben am Wortende (b/p, d/t, g/k), Ableiten prüft ä/e und äu/eu. Man wählt die Probe je nach Lücke."
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Probe?
+    blocks:
+      - type: single-choice
+        id: welche
+        text: "„Die H_ser sind hoch.“ Welche Probe brauchst du?"
+        options:
+          - text: "Ableiten: das Haus"
+            correct: true
+            info: "Die Lücke ist der Vokal in der Mitte. Ein verwandtes Wort entscheidet."
+          - text: "Verlängern: die Häuser"
+            correct: false
+            info: "Das Wort ist schon lang. Am Ende ist hier nichts unsicher."
+          - text: "Verlängern: hoch, höher"
+            correct: false
+            info: "„höher“ verlängert „hoch“, nicht das Wort mit der Lücke."
+        explanation: "Am Wortende hilft Verlängern, beim Vokal Ableiten."
+  - type: section
+    id: regel
+    title: Zwei Proben im Überblick
+    blocks:
+      - type: table
+        caption: Wann hilft welche Probe?
+        header: [Stelle, Probe]
+        rows:
+          - ["Wortende: b/p, d/t, g/k", "Verlängern"]
+          - ["Vokal: ä/e, äu/eu", "Ableiten"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft."
+      - type: example
+        title: Ein Satz
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Der Zwer_ putzt die B_me im Wal_.“: die Zwerge (g), der Baum (äu), die Wälder (d).\n\n**Gegenbeispiel:** „Stuhl“ am Ende: Hier gibt es nichts zu prüfen, man hört das l.\n\n**Typischer Fehler:** nur die erste Lücke prüfen und den Rest raten."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: welche-probe
+        text: "Bei welchem Wort brauchst du Verlängern?"
+        options:
+          - text: "M_se"
+            correct: false
+            info: "Hier ist der Vokal unsicher: Ableiten mit „Maus“."
+          - text: "Kin_"
+            correct: true
+            info: "Am Ende ist unsicher, ob d oder t: „die Kinder“."
+          - text: "B_cker"
+            correct: false
+            info: "Hier ist der Vokal unsicher: Ableiten mit „backen“."
+        explanation: "Die Lücke am Ende verlangt Verlängern."
+      - type: vue-component
+        id: saetze
+        component: Lueckensatz
+        props:
+          saetze: { data: luecken }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["eu", "e"]
+              seed: 1
+          rejected:
+            - answer: ["", "", ""]
+              seed: 1
+      - type: single-choice
+        id: beide-proben
+        text: "Bei „die W_lder im Wal_“: Wie gehst du vor?"
+        options:
+          - text: "Erste Lücke verlängern, zweite ableiten"
+            correct: false
+            info: "Umgekehrt: Der Vokal braucht ein verwandtes Wort mit a."
+          - text: "Erste Lücke ableiten, zweite verlängern"
+            correct: true
+            info: "ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe."
+          - text: "Erste Lücke ableiten, zweite ableiten"
+            correct: false
+            info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."
+        explanation: "Ein Wort kann beide Proben brauchen."
+      - type: open-task
+        id: erklaeren
+        task: "Schreib drei Sätze mit je einer Lücke für eine andere Person: einen mit einem Buchstaben am Wortende, einen mit ä oder äu, den dritten wie du willst. Schreib zu jeder Lücke die Probe dazu."
+        points:
+          - {
+              text: "Bei Lücken am Wortende steht eine längere Form desselben Wortes.",
+              source: /verlaengern-ableiten/verlaengern/#regel,
+            }
+          - {
+              text: "Bei Lücken mit ä oder äu steht ein verwandtes Wort mit a oder au.",
+              source: /verlaengern-ableiten/ableiten/#regel,
+            }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: „Der Frosch hat eine grüne Han_.“ (verlängern: die Hände, also d). „Die Gl_ser stehen im Schrank.“ (ableiten: das Glas, also ä). „Der Kor_ ist leer.“ (verlängern: die Körbe, also b)."

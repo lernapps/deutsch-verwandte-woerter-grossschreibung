@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Wortstamm finden
+description: "Den Stamm eines Wortes finden und Vorsilben, Nachsilben und Endungen abtrennen."
+competencies: [wortfamilie]
+scope: "Der Wortstamm ist der Teil, der in verwandten Wörtern gleich bleibt. Vorsilben stehen davor (ab-, ge-, ver-), Nachsilben und Endungen dahinter (-er, -lich, -chen, -en). Der Stamm kann einen Umlaut bekommen (fahr, Fähr)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was bleibt gleich?
+    blocks:
+      - type: single-choice
+        id: gleich
+        text: "Was bleibt in „spielen“, „Spieler“ und „verspielt“ gleich?"
+        options:
+          - text: spiel
+            correct: true
+            info: "Die Buchstaben „spiel“ kommen in allen drei Wörtern vor und tragen die Bedeutung."
+          - text: spiele
+            correct: false
+            info: "„spiele“ steckt nicht in „Spieler“ als eigener Teil, und „verspielt“ hat kein e nach „spiel“."
+          - text: ver
+            correct: false
+            info: "„ver“ kommt nur in „verspielt“ vor. Es ist eine Vorsilbe."
+        explanation: "Der gleiche Teil heißt Wortstamm."
+  - type: section
+    id: regel
+    title: Bausteine
+    blocks:
+      - type: definition
+        term: Vorsilbe
+        explanation: "Ein Baustein vor dem Stamm: **ab**fahren, **ge**spielt."
+      - type: definition
+        term: Nachsilbe
+        explanation: "Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten."
+      - type: text
+        text: "Alle Wörter mit demselben Stamm bilden eine **Wortfamilie**, zum Beispiel spielen, Spieler, verspielt."
+      - type: table
+        caption: Welche Teile stecken in diesen Wörtern?
+        header: [Wort, Vorsilbe, Stamm und Rest]
+        rows:
+          - ["abfahren", "ab", "fahr + en"]
+          - ["Gebäck", "Ge", "bäck"]
+          - ["freundlich", "keine", "freund + lich"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bleibt, ist der **Stamm**."
+      - type: example
+        title: So gehst du vor
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.\n\n**Gegenbeispiel:** „Geld“ fängt mit „Ge“ an, aber der Rest „ld“ ist kein Stamm. Also ist „Ge“ hier keine Vorsilbe.\n\n**Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: familie-sehen
+        text: "In welchem Wort steckt der Stamm „spiel“?"
+        options:
+          - text: "Spiegel"
+            correct: false
+            info: "„Spiegel“ fängt ähnlich an, aber „spiel“ steckt nicht darin."
+          - text: "verspielt"
+            correct: true
+            info: "ver + spiel + t: Der Stamm ist „spiel“."
+          - text: "Stiel"
+            correct: false
+            info: "Ein Stiel ist ein Griff. Der Stamm „spiel“ fehlt."
+        explanation: "Der Stamm steht ganz im Wort."
+      - type: vue-component
+        id: stamm-tippen
+        component: Wortbau
+        props:
+          modus: stamm
+          netze: { data: wortfamilien }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["2", "3", "4", "5"]
+              seed: 1
+          rejected:
+            - answer: ["0"]
+              seed: 1
+      - type: single-choice
+        id: stamm-gebaeck
+        text: "Welcher Teil ist der Stamm in „Bäckerei“?"
+        options:
+          - text: Bäcker
+            correct: false
+            info: "„-er“ ist eine Nachsilbe: In „backen“ gibt es kein „er“."
+          - text: ei
+            correct: false
+            info: "„-ei“ steht hinten und macht aus dem Wort einen Ort. Es ist nicht der Stamm."
+          - text: Bäck
+            correct: true
+            info: "„Bäck“ passt zu „backen“, mit Umlaut."
+        explanation: "Der Stamm „back“ wird hier zu „bäck“."
+      - type: open-task
+        id: eigene-staemme
+        task: "Wähl einen Stamm, zum Beispiel „lauf“. Schreib drei Wörter mit diesem Stamm auf und unterstreiche auf Papier jedes Mal den Stamm. Erkläre in einem Satz, was sich an einem der Wörter ändert."
+        points:
+          - { text: "Alle drei Wörter haben denselben Stamm.", source: /wortfamilie/stamm/#regel }
+          - {
+              text: "Du hast erklärt, was vor oder hinter dem Stamm steht oder wie er sich ändert.",
+              source: /wortfamilie/stamm/#regel,
+            }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: laufen, der Läufer, verlaufen. In „Läufer“ wird aus au ein äu, hinten steht -er."

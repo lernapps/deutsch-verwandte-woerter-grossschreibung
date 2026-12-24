@@ -1,0 +1,200 @@
+# Wortfamilien (Netze für K-14 Wortnetz): Kernwort, Nachbarn mit Bausteinen (vor + stamm + nach = wort).
+# verbindungen: [wortfamilie] gehört dazu, [] klingt nur ähnlich (hinweis: was das Wort bedeutet).
+# bauteile: was Modus „bauen“ anbietet („-“ = keine). Andere Nutzer (E07) füllen ihre Netze im selben Format.
+- id: fahr
+  kern: { wort: "fahren", art: "verb", stamm: "fahr", nach: "en" }
+  nachbarn:
+    - { wort: "Fahrt", art: "nomen", stamm: "Fahr", artikel: "die", nach: "t", verbindungen: ["wortfamilie"] }
+    - { wort: "Fahrer", art: "nomen", stamm: "Fahr", artikel: "der", nach: "er", verbindungen: ["wortfamilie"] }
+    - { wort: "Fähre", art: "nomen", stamm: "Fähr", artikel: "die", nach: "e", verbindungen: ["wortfamilie"] }
+    - {
+        wort: "Gefährt",
+        art: "nomen",
+        stamm: "fähr",
+        artikel: "das",
+        vor: "Ge",
+        nach: "t",
+        verbindungen: ["wortfamilie"],
+      }
+    - { wort: "abfahren", art: "verb", stamm: "fahr", vor: "ab", nach: "en", verbindungen: ["wortfamilie"] }
+    - {
+        wort: "Vorfahrt",
+        art: "nomen",
+        stamm: "fahr",
+        artikel: "die",
+        vor: "Vor",
+        nach: "t",
+        verbindungen: ["wortfamilie"],
+      }
+    - {
+        wort: "Farbe",
+        art: "nomen",
+        artikel: "die",
+        verbindungen: [],
+        hinweis: "Rot oder Blau: hat nichts mit Fahren zu tun",
+      }
+    - { wort: "Farn", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze im Wald" }
+    - { wort: "Fahne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein Tuch an einer Stange" }
+    - { wort: "Fach", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Teil im Regal" }
+- id: back
+  kern: { wort: "backen", art: "verb", stamm: "back", nach: "en" }
+  nachbarn:
+    - { wort: "Bäcker", art: "nomen", stamm: "Bäck", artikel: "der", nach: "er", verbindungen: ["wortfamilie"] }
+    - { wort: "Bäckerei", art: "nomen", stamm: "Bäck", artikel: "die", nach: "erei", verbindungen: ["wortfamilie"] }
+    - { wort: "Gebäck", art: "nomen", stamm: "bäck", artikel: "das", vor: "Ge", verbindungen: ["wortfamilie"] }
+    - { wort: "aufbacken", art: "verb", stamm: "back", vor: "auf", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "einbacken", art: "verb", stamm: "back", vor: "ein", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "ausbacken", art: "verb", stamm: "back", vor: "aus", nach: "en", verbindungen: ["wortfamilie"] }
+    - {
+        wort: "Backe",
+        art: "nomen",
+        artikel: "die",
+        verbindungen: [],
+        hinweis: "die Wange im Gesicht, sie hat nichts mit Backen zu tun",
+      }
+    - {
+        wort: "Becken",
+        art: "nomen",
+        artikel: "das",
+        verbindungen: [],
+        hinweis: "eine große Schale oder ein Schwimmbecken",
+      }
+    - { wort: "Bach", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein kleiner Fluss" }
+    - { wort: "Balken", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein langes, dickes Stück Holz" }
+    - { wort: "Backbord", art: "nomen", artikel: "das", verbindungen: [], hinweis: "die linke Seite eines Schiffes" }
+- id: hand
+  kern: { wort: "Hand", art: "nomen", stamm: "Hand", artikel: "die" }
+  nachbarn:
+    - { wort: "Hände", art: "nomen", stamm: "Händ", artikel: "die", nach: "e", verbindungen: ["wortfamilie"] }
+    - { wort: "handlich", art: "adjektiv", stamm: "hand", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "Händchen", art: "nomen", stamm: "Händ", artikel: "das", nach: "chen", verbindungen: ["wortfamilie"] }
+    - { wort: "behandeln", art: "verb", stamm: "hand", vor: "be", nach: "eln", verbindungen: ["wortfamilie"] }
+    - { wort: "aushändigen", art: "verb", stamm: "händ", vor: "aus", nach: "igen", verbindungen: ["wortfamilie"] }
+    - { wort: "Hanf", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine Pflanze" }
+    - { wort: "Hemd", art: "nomen", artikel: "das", verbindungen: [], hinweis: "ein Kleidungsstück" }
+    - { wort: "Henne", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein weibliches Huhn" }
+    - { wort: "Hang", art: "nomen", artikel: "der", verbindungen: [], hinweis: "eine schräge Fläche am Berg" }
+    - { wort: "ganz", art: "adjektiv", verbindungen: [], hinweis: "alles, nicht nur ein Teil" }
+- id: zahl
+  kern: { wort: "Zahl", art: "nomen", stamm: "Zahl", artikel: "die" }
+  nachbarn:
+    - { wort: "zählen", art: "verb", stamm: "zähl", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "Zahlung", art: "nomen", stamm: "Zahl", artikel: "die", nach: "ung", verbindungen: ["wortfamilie"] }
+    - { wort: "zahllos", art: "adjektiv", stamm: "zahl", nach: "los", verbindungen: ["wortfamilie"] }
+    - { wort: "Anzahl", art: "nomen", stamm: "zahl", artikel: "die", vor: "An", verbindungen: ["wortfamilie"] }
+    - { wort: "bezahlen", art: "verb", stamm: "zahl", vor: "be", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "Zähler", art: "nomen", stamm: "Zähl", artikel: "der", nach: "er", verbindungen: ["wortfamilie"] }
+    - { wort: "Zahn", art: "nomen", artikel: "der", verbindungen: [], hinweis: "sitzt im Mund" }
+    - { wort: "zahm", art: "adjektiv", verbindungen: [], hinweis: "nicht wild" }
+    - { wort: "Ziel", art: "nomen", artikel: "das", verbindungen: [], hinweis: "da will man hin" }
+    - { wort: "Zaun", art: "nomen", artikel: "der", verbindungen: [], hinweis: "er steht um den Garten" }
+- id: schlaf
+  kern: { wort: "schlafen", art: "verb", stamm: "schlaf", nach: "en" }
+  nachbarn:
+    - { wort: "Schläfer", art: "nomen", stamm: "Schläf", artikel: "der", nach: "er", verbindungen: ["wortfamilie"] }
+    - { wort: "Schläfchen", art: "nomen", stamm: "Schläf", artikel: "das", nach: "chen", verbindungen: ["wortfamilie"] }
+    - { wort: "verschlafen", art: "verb", stamm: "schlaf", vor: "ver", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "ausschlafen", art: "verb", stamm: "schlaf", vor: "aus", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "einschlafen", art: "verb", stamm: "schlaf", vor: "ein", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "schlaflos", art: "adjektiv", stamm: "schlaf", nach: "los", verbindungen: ["wortfamilie"] }
+    - { wort: "Schlauch", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Rohr aus Gummi" }
+    - { wort: "Schlaufe", art: "nomen", artikel: "die", verbindungen: [], hinweis: "eine Schlinge aus Band" }
+    - { wort: "Schlange", art: "nomen", artikel: "die", verbindungen: [], hinweis: "ein Tier" }
+    - { wort: "Schlamm", art: "nomen", artikel: "der", verbindungen: [], hinweis: "nasse, weiche Erde" }
+    - {
+        wort: "Schlafittchen",
+        art: "nomen",
+        artikel: "das",
+        verbindungen: [],
+        hinweis: "in „jemanden am Schlafittchen packen“: am Kragen",
+      }
+- id: land
+  kern: { wort: "Land", art: "nomen", stamm: "Land", artikel: "das" }
+  nachbarn:
+    - { wort: "Länder", art: "nomen", stamm: "Länd", artikel: "die", nach: "er", verbindungen: ["wortfamilie"] }
+    - { wort: "landen", art: "verb", stamm: "land", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "Landung", art: "nomen", stamm: "Land", artikel: "die", nach: "ung", verbindungen: ["wortfamilie"] }
+    - { wort: "Ausland", art: "nomen", stamm: "land", artikel: "das", vor: "Aus", verbindungen: ["wortfamilie"] }
+    - { wort: "ländlich", art: "adjektiv", stamm: "länd", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "Landschaft", art: "nomen", stamm: "Land", artikel: "die", nach: "schaft", verbindungen: ["wortfamilie"] }
+    - { wort: "Lanze", art: "nomen", artikel: "die", verbindungen: [], hinweis: "eine lange Waffe der Ritter" }
+    - { wort: "Lampe", art: "nomen", artikel: "die", verbindungen: [], hinweis: "sie macht Licht" }
+    - {
+        wort: "Geländer",
+        art: "nomen",
+        artikel: "das",
+        verbindungen: [],
+        hinweis: "daran hält man sich an der Treppe fest",
+      }
+    - { wort: "Laden", art: "nomen", artikel: "der", verbindungen: [], hinweis: "ein Geschäft" }
+    - {
+        wort: "Girlande",
+        art: "nomen",
+        artikel: "die",
+        verbindungen: [],
+        hinweis: "ein Schmuck aus Blättern oder Papier",
+      }
+- id: freund
+  kern: { wort: "Freund", art: "nomen", stamm: "Freund", artikel: "der" }
+  bauteile: { vor: ["-", "un", "be", "an"], nach: ["-", "lich", "schaft", "en"] }
+  nachbarn:
+    - {
+        wort: "Freundschaft",
+        art: "nomen",
+        stamm: "Freund",
+        artikel: "die",
+        nach: "schaft",
+        verbindungen: ["wortfamilie"],
+      }
+    - { wort: "freundlich", art: "adjektiv", stamm: "freund", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "unfreundlich", art: "adjektiv", stamm: "freund", vor: "un", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "befreunden", art: "verb", stamm: "freund", vor: "be", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "anfreunden", art: "verb", stamm: "freund", vor: "an", nach: "en", verbindungen: ["wortfamilie"] }
+- id: sicher
+  kern: { wort: "sicher", art: "adjektiv", stamm: "sicher" }
+  bauteile: { vor: ["-", "un", "ab", "ver"], nach: ["-", "heit", "ung", "n"] }
+  nachbarn:
+    - { wort: "unsicher", art: "adjektiv", stamm: "sicher", vor: "un", verbindungen: ["wortfamilie"] }
+    - { wort: "Sicherheit", art: "nomen", stamm: "Sicher", artikel: "die", nach: "heit", verbindungen: ["wortfamilie"] }
+    - {
+        wort: "Unsicherheit",
+        art: "nomen",
+        stamm: "sicher",
+        artikel: "die",
+        vor: "Un",
+        nach: "heit",
+        verbindungen: ["wortfamilie"],
+      }
+    - { wort: "Sicherung", art: "nomen", stamm: "Sicher", artikel: "die", nach: "ung", verbindungen: ["wortfamilie"] }
+    - {
+        wort: "Versicherung",
+        art: "nomen",
+        stamm: "sicher",
+        artikel: "die",
+        vor: "Ver",
+        nach: "ung",
+        verbindungen: ["wortfamilie"],
+      }
+    - {
+        wort: "Absicherung",
+        art: "nomen",
+        stamm: "sicher",
+        artikel: "die",
+        vor: "Ab",
+        nach: "ung",
+        verbindungen: ["wortfamilie"],
+      }
+    - { wort: "sichern", art: "verb", stamm: "sicher", nach: "n", verbindungen: ["wortfamilie"] }
+    - { wort: "absichern", art: "verb", stamm: "sicher", vor: "ab", nach: "n", verbindungen: ["wortfamilie"] }
+    - { wort: "versichern", art: "verb", stamm: "sicher", vor: "ver", nach: "n", verbindungen: ["wortfamilie"] }
+- id: glueck
+  kern: { wort: "Glück", art: "nomen", stamm: "Glück", artikel: "das" }
+  bauteile: { vor: ["-", "un", "be", "miss"], nach: ["-", "lich", "en", "los"] }
+  nachbarn:
+    - { wort: "Unglück", art: "nomen", stamm: "glück", artikel: "das", vor: "Un", verbindungen: ["wortfamilie"] }
+    - { wort: "glücklich", art: "adjektiv", stamm: "glück", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "unglücklich", art: "adjektiv", stamm: "glück", vor: "un", nach: "lich", verbindungen: ["wortfamilie"] }
+    - { wort: "glücklos", art: "adjektiv", stamm: "glück", nach: "los", verbindungen: ["wortfamilie"] }
+    - { wort: "glücken", art: "verb", stamm: "glück", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "beglücken", art: "verb", stamm: "glück", vor: "be", nach: "en", verbindungen: ["wortfamilie"] }
+    - { wort: "missglücken", art: "verb", stamm: "glück", vor: "miss", nach: "en", verbindungen: ["wortfamilie"] }

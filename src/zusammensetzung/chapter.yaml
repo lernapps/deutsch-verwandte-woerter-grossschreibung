@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zusammensetzungen
+pages: [nomen, zerlegen, zusammensetzen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammensetzung/zerlegen/#zerlegen
+        - /zusammensetzung/zusammensetzen/#bauen

@@ -1,0 +1,17 @@
+# Sätze mit das und dass, Format wie luecken.yaml (d = Ersatzprobe). Die Folge von das und dass wechselt.
+- { id: ds1, satz: "Ich glaube, {dass|das~d} {das|dass~d} Pferd einen Hut trägt." }
+- { id: ds2, satz: "{Das|Dass~d} Buch, {das|dass~d} du suchst, liegt auf dem Tisch." }
+- { id: ds3, satz: "{Das|Dass~d} Kind, {das|dass~d} dort lacht, weiß, {dass|das~d} Ferien sind." }
+- { id: ds4, satz: "{Dass|Das~d} das Eis schmilzt, sieht jeder." }
+- { id: ds5, satz: "Ich sehe {das|dass~d}, und ich weiß, {dass|das~d} es stimmt." }
+- { id: ds6, satz: "Mia hofft, {dass|das~d} ihr Hamster zurückkommt." }
+- { id: ds7, satz: "{Das|Dass~d} Auto, {das|dass~d} hupt, ist gelb." }
+- { id: ds8, satz: "Oma sagt, {dass|das~d} sie {das|dass~d} Rezept verloren hat." }
+- { id: ds9, satz: "{Dass|Das~d} du kommst, freut {das|dass~d} ganze Haus." }
+- { id: ds10, satz: "Er meint, {dass|das~d} {das|dass~d} Huhn, {das|dass~d} dort sitzt, singen kann." }
+- { id: ds11, satz: "{Das|Dass~d} weiß ich, {dass|das~d} Fische nicht bellen." }
+- { id: ds12, satz: "Ich nehme {das|dass~d} Glas, {das|dass~d} voll ist." }
+- { id: ds13, satz: "Alle merken, {dass|das~d} der Kuchen fehlt. {Das|Dass~d} war der Hund." }
+- { id: ds14, satz: "{Das|Dass~d} Lama spuckt, ohne {dass|das~d} jemand es ärgert." }
+- { id: ds15, satz: "Sie zeigt uns {das|dass~d} Bild, {das|dass~d} sie gemalt hat." }
+- { id: ds16, satz: "Es ist klar, {dass|das~d} ein Schwein nicht fliegt." }

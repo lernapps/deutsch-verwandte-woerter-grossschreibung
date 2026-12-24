@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/nomen-und-artikel
+recapTitles: { deutsch/nomen-und-artikel: Nomen und Artikel }
+scope: "Wiederholung: Nomen schreibt man groß und sie haben einen Artikel (der, die, das). Beispiele: der Hund, die Tür, das Haus."
+blocks:
+  - type: text
+    text: "Kannst du das schon? Ich kann Nomen erkennen und ihnen den passenden Artikel zuordnen."
+  - type: table
+    caption: Jedes Nomen hat in der Einzahl einen Artikel.
+    header: [Artikel, Nomen]
+    rows:
+      - ["der", "Hund, Baum, Schuh"]
+      - ["die", "Tür, Blume, Lampe"]
+      - ["das", "Haus, Boot, Kissen"]
+  - type: self-test
+    question: "Welchen Artikel hat „Boot“?"
+    options:
+      - { text: "der", correct: false, info: "Es heißt nicht „der Boot“." }
+      - { text: "die", correct: false, info: "„die Boote“ ist die Mehrzahl. In der Einzahl heißt es anders." }
+      - { text: "das", correct: true, info: "das Boot." }

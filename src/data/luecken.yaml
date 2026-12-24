@@ -1,0 +1,21 @@
+# Lückensätze: {richtig|falsch~v} v = Verlängern, a = Ableiten.
+- { id: l1, satz: "Der Zwer{g|k~v} putzt die B{äu|eu~a}me im Wal{d|t~v}." }
+- { id: l2, satz: "Der Hun{d|t~v} vergräbt seine Schätze unter dem Zel{t|d~v}." }
+- { id: l3, satz: "Die L{eu|äu~a}te tanzen auf dem F{e|ä~a}ld herum." }
+- { id: l4, satz: "Am Abend lie{g|k~v}t das Kin{d|t~v} unter den B{äu|eu~a}men." }
+- { id: l5, satz: "Der B{ä|e~a}cker trägt einen Hu{t|d~v}, der gel{b|p~v} ist." }
+- { id: l6, satz: "Im Kor{b|p~v} liegen die {Ä|E~a}pfel aus der W{e|ä~a}lt." }
+- { id: l7, satz: "H{eu|äu~a}te fliegt der Zu{g|k~v} über den Ber{g|k~v} hinweg." }
+- { id: l8, satz: "Der L{äu|eu~a}fer ist star{k|g~v} und lie{b|p~v}." }
+- { id: l9, satz: "Die {Eu|Äu~a}le trin{k|g~v}t im N{e|ä~a}st einen Tee." }
+- { id: l10, satz: "Das Brot im Schran{k|g~v} ist har{t|d~v}, die M{äu|eu~a}se freut das." }
+- { id: l11, satz: "Der San{d|t~v} am Stran{d|t~v} ist weich." }
+- { id: l12, satz: "Der Ko{rb|rp~v} h{ä|e~a}ngt am Zaun." }
+- { id: l13, satz: "Er zei{g|k~v}t auf den höchsten Zwei{g|k~v}." }
+- { id: l14, satz: "Die M{ä|e~a}gde fe{g|k~v}en den Hof." }
+- { id: l15, satz: "Der Schmie{d|t~v} h{ä|e~a}mmert laut." }
+- { id: l16, satz: "Am Ran{d|t~v} der W{ä|e~a}lder wohnt ein Uhu." }
+- { id: l17, satz: "Das Sie{b|p~v} h{ä|e~a}ngt an der Wan{d|t~v}." }
+- { id: l18, satz: "Die B{ä|e~a}nder flattern im Win{d|t~v}." }
+- { id: l19, satz: "Ihr Hem{d|t~v} hat kurze {Ä|E~a}rmel." }
+- { id: l20, satz: "Der Wir{t|d~v} trä{g|k~v}t das Tablett." }

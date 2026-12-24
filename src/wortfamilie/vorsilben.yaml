@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vorsilben ändern die Bedeutung
+description: "Verben mit Vorsilben bilden und die neue Bedeutung verstehen."
+competencies: [ableitung]
+scope: "Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück-, ver-, be-, ent-, zer-, un-, miss- ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren)."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier zuerst
+    blocks:
+      - type: single-choice
+        id: vorsilbe-erst
+        text: "Du holst ein Geschenk aus dem Papier. Welches Wort passt?"
+        options:
+          - text: einpacken
+            correct: false
+            info: "Beim Einpacken steckst du etwas hinein, in Papier oder in eine Tasche."
+          - text: auspacken
+            correct: true
+            info: "„aus“ heißt hier: heraus aus der Verpackung."
+          - text: anpacken
+            correct: false
+            info: "„anpacken“ heißt, etwas fest anfassen oder kräftig mithelfen."
+        explanation: "Die Vorsilbe macht aus demselben Verb ein neues Wort mit neuer Bedeutung."
+  - type: section
+    id: regel
+    title: Vorsilbe plus Stamm
+    blocks:
+      - type: table
+        caption: Was macht die Vorsilbe mit „schreiben“?
+        header: [Wort, Bedeutung]
+        rows:
+          - ["schreiben", "Wörter aufs Papier bringen"]
+          - ["abschreiben", "etwas, das schon dasteht, übertragen"]
+          - ["aufschreiben", "auf einen Zettel schreiben"]
+          - ["sich verschreiben", "aus Versehen falsch schreiben"]
+          - ["beschreiben", "sagen, wie etwas ist"]
+      - type: definition
+        term: Ableitung
+        explanation: "Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er."
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**. Auch **ver-, be-, ent-, zer-, un-, miss-** sind Vorsilben: entdecken, unklar, missverstehen."
+      - type: example
+        title: Achtung
+        blocks:
+          - type: text
+            text: "**Beispiel:** vor + lesen = vorlesen (laut für andere).\n\n**Gegenbeispiel:** „Ampel“ hat keine Vorsilbe „am“: Ohne sie bleibt kein Wort.\n\n**Typischer Fehler:** die Vorsilbe einzeln schreiben: ich muss *ab schreiben*. Richtig: abschreiben."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: vorsilbe-finden
+        text: "In welchem Wort ist „ver“ eine Vorsilbe?"
+        options:
+          - text: "verlaufen"
+            correct: true
+            info: "ver + laufen: Ohne „ver“ bleibt ein Wort."
+          - text: "Vers"
+            correct: false
+            info: "Ohne „Ver“ bleibt nur ein s."
+          - text: "Verb"
+            correct: false
+            info: "Ohne „Ver“ bleibt nur ein b."
+        explanation: "Die Vorsilbe steht vor dem Stamm."
+      - type: vue-component
+        id: vorsilbe-waehlen
+        component: Wortbau
+        props:
+          modus: vorsilbe
+          vorsilben: { data: vorsilben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["auf"]
+              seed: 1
+          rejected:
+            - answer: [""]
+              seed: 1
+      - type: single-choice
+        id: vorsilbe-satz
+        text: "Der Zug steht am Bahnsteig. Gleich wird er ___. Welches Wort passt?"
+        options:
+          - text: abfahren
+            correct: true
+            info: "„ab“ heißt hier: weg vom Bahnsteig."
+          - text: mitfahren
+            correct: false
+            info: "„mitfahren“ heißt, mit anderen zusammen fahren. Hier geht es um den Zug selbst."
+          - text: auffahren
+            correct: false
+            info: "„auffahren“ heißt, von hinten gegen etwas fahren oder auf die Autobahn fahren."
+        explanation: "Alle drei Wörter haben den Stamm „fahr“. Die Vorsilbe entscheidet, was gemeint ist."
+      - type: open-task
+        id: eigene-vorsilben
+        task: "Nimm das Verb „stellen“ und bilde zwei Wörter mit verschiedenen Vorsilben. Schreib zu jedem einen Satz, der die Bedeutung zeigt."
+        points:
+          - { text: "Beide Wörter beginnen mit einer anderen Vorsilbe.", source: /wortfamilie/vorsilben/#regel }
+          - { text: "Jeder Satz zeigt, was das Wort bedeutet.", source: /wortfamilie/vorsilben/#regel }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: „Ich **bestelle** ein Eis.“ und „Wir **verstellen** den Sitz.“"

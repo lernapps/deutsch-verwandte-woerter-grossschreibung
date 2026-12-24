@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was schreibst du groß?
+description: "Satzanfänge, Namen und Nomen groß schreiben."
+competencies: [grossschreibung]
+scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang."
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist groß?
+    blocks:
+      - type: single-choice
+        id: welches-gross
+        text: "Welches Wort gehört in „der kleine hund läuft“ groß geschrieben (ohne Satzanfang)?"
+        options:
+          - text: kleine
+            correct: false
+            info: "„kleine“ beschreibt den Hund. Es ist ein Adjektiv."
+          - text: läuft
+            correct: false
+            info: "„läuft“ sagt, was der Hund tut. Es ist ein Verb."
+          - text: hund
+            correct: true
+            info: "„Hund“ ist ein Nomen: der Hund."
+        explanation: "Nomen schreibt man groß."
+  - type: section
+    id: regel
+    title: Die Großschreibung
+    blocks:
+      - type: table
+        caption: Was schreibst du groß?
+        header: [Was, Beispiel]
+        rows:
+          - ["Satzanfang", "Heute regnet es."]
+          - ["Namen", "Mila, Köln"]
+          - ["Nomen", "der Kürbis, die Katze"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst (die Artikelprobe, die du gleich genauer übst). Wörter mit -heit, -keit oder -ung sind auch Nomen."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Der Hund rennt.“: „Der“ (Satzanfang) und „Hund“ (Nomen).\n\n**Gegenbeispiel:** „schnell“ beschreibt, wie etwas geschieht, und bleibt klein.\n\n**Typischer Fehler:** ein Adjektiv groß schreiben, weil es wichtig wirkt."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: nomen-finden
+        text: "Alles ist hier groß gedruckt. Welches Wort ist ein Nomen?"
+        options:
+          - text: "SCHNELL"
+            correct: false
+            info: "„schnell“ sagt, wie etwas ist: ein Adjektiv."
+          - text: "LAUFEN"
+            correct: false
+            info: "„laufen“ sagt, was man tut: ein Verb."
+          - text: "WIESE"
+            correct: true
+            info: "die Wiese: Es hat einen Artikel."
+        explanation: "Vor ein Nomen passt ein Artikel."
+      - type: vue-component
+        id: antippen
+        component: Grossschreibung
+        props:
+          gruppe: grund
+          saetze: { data: gross }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["0", "2", "6"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: single-choice
+        id: namen
+        text: "Finde den Fehler: „Am Abend ruft die kleine katze.“"
+        options:
+          - text: "„kleine“ muss groß sein."
+            correct: false
+            info: "„kleine“ beschreibt die Katze und bleibt klein."
+          - text: "„katze“ muss groß sein."
+            correct: true
+            info: "„Katze“ ist ein Nomen: die Katze."
+          - text: "„ruft“ muss groß sein."
+            correct: false
+            info: "„ruft“ sagt, was die Katze tut. Verben bleiben klein."
+        explanation: "Prüfe jedes Wort: Passt ein Artikel davor?"
+      - type: open-task
+        id: eigene-grossschreibung
+        task: "Schreib zwei Sätze, in denen ein Name und mindestens ein Nomen ohne Artikel vorkommen."
+        points:
+          - { text: "Jeder Satzanfang und der Name sind groß.", source: /gross-klein/grossschreiben/#regel }
+          - { text: "Auch das Nomen ohne Artikel ist groß.", source: /gross-klein/grossschreiben/#regel }
+        solution: "Zum Beispiel: „Heute trinkt Mira Kakao. Morgen backt sie Kuchen.“"

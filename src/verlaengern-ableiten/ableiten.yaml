@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ableiten
+description: "Mit verwandten Wörtern entscheiden, ob du ä, äu oder e, eu schreibst."
+competencies: [verlaengern-und-ableiten]
+scope: "Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man e oder eu (Welt, Leute, heute). Ausnahmen lernt man als Merkwörter."
+blocks:
+  - type: section
+    id: einstieg
+    title: ä oder e?
+    blocks:
+      - type: single-choice
+        id: ae-erst
+        text: "Warum schreibst du „Gläser“ mit ä?"
+        options:
+          - text: "Weil man ein e hört."
+            correct: false
+            info: "Ein e-Klang sagt nicht, ob du e oder ä schreibst."
+          - text: "Weil es von „Glas“ kommt."
+            correct: true
+            info: "„Glas“ hat ein a, im Plural wird daraus ä."
+          - text: "Weil es ein Nomen ist."
+            correct: false
+            info: "Ob ein Wort ein Nomen ist, ändert nicht den Vokal."
+        explanation: "Das verwandte Wort entscheidet."
+  - type: section
+    id: regel
+    title: So leitest du ab
+    blocks:
+      - type: table
+        caption: Welches Wort hilft weiter?
+        header: [Wort, Verwandtes Wort, Also]
+        rows:
+          - ["Häuser", "Haus", "äu"]
+          - ["Äpfel", "Apfel", "Ä"]
+          - ["Leute", "keins mit au", "eu"]
+          - ["Welt", "keins mit a", "e"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e oder eu. Verwandt heißt: gleicher Stamm und verwandte Bedeutung."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Bäcker“ kommt von „backen“, also ä.\n\n**Gegenbeispiel:** „Eltern“ kommt von „alt“, wird aber mit e geschrieben. Solche Merkwörter musst du dir merken.\n\n**Typischer Fehler:** ein Wort nehmen, das nur ähnlich klingt: „Becken“ und „backen“."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: mit-ae
+        text: "Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?"
+        options:
+          - { text: "Gärten", correct: true, info: "Von „Garten“." }
+          - { text: "Bälle", correct: true, info: "Von „Ball“." }
+          - { text: "Fenster", correct: false, info: "Es gibt kein verwandtes Wort mit a. Du schreibst e." }
+          - { text: "Nächte", correct: true, info: "Von „Nacht“." }
+          - { text: "Zettel", correct: false, info: "Kein verwandtes Wort mit a, du schreibst e." }
+          - {
+              text: "Eltern",
+              correct: false,
+              info: "Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.",
+            }
+        explanation: "Gärten, Bälle und Nächte haben ein Wort mit a neben sich."
+      - type: vue-component
+        id: ableiten
+        component: WortProbe
+        props:
+          probe: ableiten
+          saetze: { data: proben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: { ergebnis: "e0", schluss: "eu" }
+              seed: 1
+          rejected:
+            - answer: { ergebnis: "", schluss: "" }
+              seed: 1
+      - type: single-choice
+        id: heute
+        text: "Warum schreibt man „heute“ mit eu?"
+        options:
+          - text: "Weil es von „Haut“ kommt."
+            correct: false
+            info: "„Haut“ hat eine andere Bedeutung. Gleicher Klang macht nicht verwandt."
+          - text: "Weil man es kurz spricht."
+            correct: false
+            info: "Die Länge des Lauts entscheidet nicht über eu oder äu."
+          - text: "Weil es kein verwandtes Wort mit au gibt."
+            correct: true
+            info: "Ohne verwandtes au-Wort schreibst du eu."
+        explanation: "Ableiten hilft nur, wenn es wirklich ein verwandtes Wort gibt."
+      - type: open-task
+        id: eigene-ableitung
+        task: "Schreib zwei Wörter mit ä oder äu auf und zu jedem das verwandte Wort mit a oder au. Erkläre in einem Satz, warum man „neu“ und „Feld“ nicht mit äu und ä schreibt."
+        points:
+          - {
+              text: "Zu jedem Wort mit ä oder äu steht ein verwandtes mit a oder au.",
+              source: /verlaengern-ableiten/ableiten/#regel,
+            }
+          - {
+              text: "Du hast gesagt, dass es ohne verwandtes Wort bei e oder eu bleibt.",
+              source: /verlaengern-ableiten/ableiten/#regel,
+            }
+          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
+        solution: "Zum Beispiel: die Kälte – kalt, die Räume – der Raum. „neu“ und „Feld“ haben kein verwandtes Wort mit au oder a."

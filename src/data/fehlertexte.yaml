@@ -1,0 +1,24 @@
+# Einzelne Sätze; Fehler als {richtig~falsch~art}. Die Aufgabe setzt 3 bis 5 Sätze mit 2 bis 5 Fehlern zusammen.
+# art: gross, dass, ende, umlaut, lang, kurz, s, merk.
+- { id: t1, text: "Am {Samstag~samstag~gross} fährt Oma mit dem Fahrrad los." }
+- { id: t2, text: "Sie will in den {Wald~Walt~ende}." }
+- { id: t3, text: "Dort pflückt sie {Äpfel~Epfel~umlaut} für den Kuchen." }
+- { id: t4, text: "Der {Hund~Hunt~ende} bellt sehr laut." }
+- { id: t5, text: "Alle hören, {dass~das~dass} er Hunger hat." }
+- { id: t6, text: "Er will {Wurst~wurst~gross} haben." }
+- { id: t7, text: "Mein {Bruder~bruder~gross} liest im Bett." }
+- { id: t8, text: "Das Buch hat {viele~fiele~merk} Seiten." }
+- { id: t9, text: "Im Winter trage ich eine {Mütze~Müze~kurz}." }
+- { id: t10, text: "Jetzt {kommt~komt~kurz} der Frost." }
+- { id: t11, text: "Der Schal ist {gelb~gelp~ende}." }
+- { id: t12, text: "Die {Bäume~Beume~umlaut} stehen im Garten." }
+- { id: t13, text: "Der Kürbis ist {groß~gros~s}." }
+- { id: t14, text: "Die {Brille~Brile~kurz} liegt auf dem Tisch." }
+- { id: t15, text: "Wir fahren an den {See~Se~lang}." }
+- { id: t16, text: "Am Ufer liegt ein {Stein~stein~gross}." }
+- { id: t17, text: "Ich {weiß~weis~s}, wo die Gurke liegt." }
+- { id: t18, text: "Der Zwerg ist {sehr~ser~lang} klein." }
+- { id: t19, text: "Die Katze schläft auf dem Sofa." }
+- { id: t20, text: "Danach gehen wir nach Hause." }
+- { id: t21, text: "Am Abend gibt es Suppe." }
+- { id: t22, text: "Mein {Vater~Fater~merk} kocht gern." }

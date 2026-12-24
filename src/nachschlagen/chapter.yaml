@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nachschlagen
+pages: [wiederholung, alphabet, grundform, woerterbuch, rechtschreibhilfe]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nachschlagen/alphabet/#ordnen
+        - /nachschlagen/grundform/#grundform
+        - /nachschlagen/woerterbuch/#finden

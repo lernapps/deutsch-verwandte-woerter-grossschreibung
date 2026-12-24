@@ -1,0 +1,287 @@
+# Sätze für WortProbe: „_“ ist die befragte Stelle; wahl[0] gehört hinein, versuche[0] ist die richtige Probe.
+- id: v-zwerg
+  probe: verlaengern
+  satz: "Der Zwer_ sucht seine Mütze."
+  wahl: ["g", "k"]
+  versuche: ["die Zwerge"]
+  formen: ["zwerge", "zwerges", "zwergen", "zwergin"]
+  erklaerung: "Zwerg: die Zwerge, also g."
+- id: v-wald
+  probe: verlaengern
+  satz: "Im Wal_ steht eine alte Hütte."
+  wahl: ["d", "t"]
+  versuche: ["die Wälder"]
+  formen: ["wälder", "walde", "waldes", "wäldern", "waldig"]
+  erklaerung: "Wald: die Wälder, also d."
+- id: v-berg
+  probe: verlaengern
+  satz: "Hinter dem Ber_ geht die Sonne unter."
+  wahl: ["g", "k"]
+  versuche: ["die Berge"]
+  formen: ["berge", "berges", "bergen", "bergig"]
+  erklaerung: "Berg: die Berge, also g."
+- id: v-hund
+  probe: verlaengern
+  satz: "Der Hun_ trägt eine Sonnenbrille."
+  wahl: ["d", "t"]
+  versuche: ["die Hunde"]
+  formen: ["hunde", "hundes", "hunden", "hündin"]
+  erklaerung: "Hund: die Hunde, also d."
+- id: v-korb
+  probe: verlaengern
+  satz: "Im Kor_ liegen Äpfel."
+  wahl: ["b", "p"]
+  versuche: ["die Körbe"]
+  formen: ["körbe", "korbes", "körben", "korbe"]
+  erklaerung: "Korb: die Körbe, also b."
+- id: v-dieb
+  probe: verlaengern
+  satz: "Der Die_ klaut eine Gurke."
+  wahl: ["b", "p"]
+  versuche: ["die Diebe"]
+  formen: ["diebe", "diebes", "dieben", "diebin", "diebinnen", "diebisch"]
+  erklaerung: "Dieb: die Diebe, also b."
+- id: v-zelt
+  probe: verlaengern
+  satz: "Das Zel_ steht im Garten."
+  wahl: ["t", "d"]
+  versuche: ["die Zelte"]
+  formen: ["zelte", "zeltes", "zelten"]
+  erklaerung: "Zelt: die Zelte, also t."
+- id: v-zug
+  probe: verlaengern
+  satz: "Der Zu_ fährt um acht."
+  wahl: ["g", "k"]
+  versuche: ["die Züge"]
+  formen: ["züge", "zuges", "zügen", "zuge", "zügig"]
+  erklaerung: "Zug: die Züge, also g."
+- id: v-bild
+  probe: verlaengern
+  satz: "Das Bil_ hängt schief."
+  wahl: ["d", "t"]
+  versuche: ["die Bilder"]
+  formen: ["bilder", "bildes", "bildern", "bilde"]
+  erklaerung: "Bild: die Bilder, also d."
+- id: v-gelb
+  probe: verlaengern
+  satz: "Die Ente ist gel_."
+  wahl: ["b", "p"]
+  versuche: ["eine gelbe Ente"]
+  formen: ["gelbe", "gelben", "gelber", "gelbes", "gelbem"]
+  erklaerung: "gelb: eine gelbe Ente, also b."
+- id: v-stark
+  probe: verlaengern
+  satz: "Die Ameise ist star_."
+  wahl: ["k", "g"]
+  versuche: ["eine starke Ameise"]
+  formen: ["starke", "starken", "starker", "starkes", "starkem", "stärker", "stärke", "stärken"]
+  erklaerung: "stark: eine starke Ameise, also k."
+- id: v-rund
+  probe: verlaengern
+  satz: "Der Käse ist run_."
+  wahl: ["d", "t"]
+  versuche: ["ein runder Käse"]
+  formen: ["runde", "runden", "runder", "rundes", "rundem", "rundung"]
+  erklaerung: "rund: ein runder Käse, also d."
+- id: v-lieb
+  probe: verlaengern
+  satz: "Das Schaf ist lie_."
+  wahl: ["b", "p"]
+  versuche: ["ein liebes Schaf"]
+  formen: ["liebe", "lieben", "lieber", "liebes", "liebem"]
+  erklaerung: "lieb: ein liebes Schaf, also b."
+- id: v-liegt
+  probe: verlaengern
+  satz: "Die Katze lie_t auf dem Klavier."
+  wahl: ["g", "k"]
+  versuche: ["wir liegen"]
+  formen: ["liegen", "liege", "liegend"]
+  erklaerung: "liegt: liegen, also g."
+- id: v-lobt
+  probe: verlaengern
+  satz: "Der Koch lo_t die Suppe."
+  wahl: ["b", "p"]
+  versuche: ["wir loben"]
+  formen: ["loben", "lobe", "lobend"]
+  erklaerung: "lobt: loben, also b."
+- id: v-kind
+  probe: verlaengern
+  satz: "Das Kin_ baut eine Burg."
+  wahl: ["d", "t"]
+  versuche: ["die Kinder"]
+  formen: ["kinder", "kindes", "kindern", "kinde", "kindisch"]
+  erklaerung: "Kind: die Kinder, also d."
+- id: a-baeume
+  probe: ableiten
+  satz: "Die B_me rauschen."
+  wahl: ["äu", "eu"]
+  versuche: ["der Baum", "der Bauch", "kein verwandtes Wort mit au"]
+  erklaerung: "Bäume kommt von Baum, also äu."
+- id: a-haeuser
+  probe: ableiten
+  satz: "Die H_ser stehen am Fluss."
+  wahl: ["äu", "eu"]
+  versuche: ["das Haus", "hauen", "kein verwandtes Wort mit au"]
+  erklaerung: "Häuser kommt von Haus, also äu."
+- id: a-maeuse
+  probe: ableiten
+  satz: "Die M_se knabbern am Käse."
+  wahl: ["äu", "eu"]
+  versuche: ["die Maus", "die Mauer", "kein verwandtes Wort mit au"]
+  erklaerung: "Mäuse kommt von Maus, also äu."
+- id: a-laeufer
+  probe: ableiten
+  satz: "Der L_fer ist als Erster im Ziel."
+  wahl: ["äu", "eu"]
+  versuche: ["laufen", "lauschen", "kein verwandtes Wort mit au"]
+  erklaerung: "Läufer kommt von laufen, also äu."
+- id: a-traeumt
+  probe: ableiten
+  satz: "Die Kuh tr_mt vom Fliegen."
+  wahl: ["äu", "eu"]
+  versuche: ["der Traum", "die Traube", "kein verwandtes Wort mit au"]
+  erklaerung: "träumt kommt von Traum, also äu."
+- id: a-leute
+  probe: ableiten
+  satz: "Die L_te klatschen."
+  wahl: ["eu", "äu"]
+  versuche: ["kein verwandtes Wort mit au", "das Laub", "die Laute (ein Instrument)"]
+  erklaerung: "Zu Leute gibt es kein Wort mit au, also eu."
+- id: a-eule
+  probe: ableiten
+  satz: "Die _le ruft in der Nacht."
+  wahl: ["Eu", "Äu"]
+  versuche: ["kein verwandtes Wort mit au", "die Aula", "der Ausflug"]
+  erklaerung: "Zu Eule gibt es kein Wort mit au, also Eu."
+- id: a-heute
+  probe: ableiten
+  satz: "H_te gibt es Pfannkuchen."
+  wahl: ["eu", "äu"]
+  versuche: ["kein verwandtes Wort mit au", "die Haut", "hauen"]
+  erklaerung: "Zu heute gibt es kein Wort mit au, also eu."
+- id: a-aepfel
+  probe: ableiten
+  satz: "Die _pfel sind reif."
+  wahl: ["Ä", "E"]
+  versuche: ["der Apfel", "die Pappe", "kein verwandtes Wort mit a"]
+  erklaerung: "Äpfel kommt von Apfel, also Ä."
+- id: a-glaeser
+  probe: ableiten
+  satz: "Die Gl_ser klirren."
+  wahl: ["ä", "e"]
+  versuche: ["das Glas", "glatt", "kein verwandtes Wort mit a"]
+  erklaerung: "Gläser kommt von Glas, also ä."
+- id: a-baecker
+  probe: ableiten
+  satz: "Der B_cker steht früh auf."
+  wahl: ["ä", "e"]
+  versuche: ["backen", "die Backe", "kein verwandtes Wort mit a"]
+  erklaerung: "Bäcker kommt von backen, also ä."
+- id: a-kaelte
+  probe: ableiten
+  satz: "Die K_lte macht rote Nasen."
+  wahl: ["ä", "e"]
+  versuche: ["kalt", "der Kalender", "kein verwandtes Wort mit a"]
+  erklaerung: "Kälte kommt von kalt, also ä."
+- id: a-gaertner
+  probe: ableiten
+  satz: "Der G_rtner pflanzt Tulpen."
+  wahl: ["ä", "e"]
+  versuche: ["der Garten", "die Garage", "kein verwandtes Wort mit a"]
+  erklaerung: "Gärtner kommt von Garten, also ä."
+- id: a-feld
+  probe: ableiten
+  satz: "Auf dem F_ld steht eine Vogelscheuche."
+  wahl: ["e", "ä"]
+  versuche: ["kein verwandtes Wort mit a", "die Falte", "fallen"]
+  erklaerung: "Zu Feld gibt es kein Wort mit a, also e."
+- id: a-welt
+  probe: ableiten
+  satz: "Die W_lt ist groß."
+  wahl: ["e", "ä"]
+  versuche: ["kein verwandtes Wort mit a", "der Wald", "die Walze"]
+  erklaerung: "Zu Welt gibt es kein Wort mit a, also e."
+- id: a-nest
+  probe: ableiten
+  satz: "Im N_st liegen drei Eier."
+  wahl: ["e", "ä"]
+  versuche: ["kein verwandtes Wort mit a", "nass", "naschen"]
+  erklaerung: "Zu Nest gibt es kein Wort mit a, also e."
+- id: a-stern
+  probe: ableiten
+  satz: "Ein St_rn leuchtet."
+  wahl: ["e", "ä"]
+  versuche: ["kein verwandtes Wort mit a", "starr", "der Start"]
+  erklaerung: "Zu Stern gibt es kein Wort mit a, also e."
+- id: d1
+  probe: ersetzen-das
+  satz: "Das Buch, da_ auf dem Tisch liegt, ist neu."
+  wahl: ["s", "ss"]
+  versuche: ["„welches“ passt", "„dieses“ passt", "keins passt"]
+  erklaerung: "„welches“ passt, also das."
+- id: d2
+  probe: ersetzen-das
+  satz: "Ich glaube, da_ es morgen regnet."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„welches“ passt", "„dieses“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."
+- id: d3
+  probe: ersetzen-das
+  satz: "Da_ Pferd trägt heute einen Hut."
+  wahl: ["s", "ss"]
+  versuche: ["„dieses“ passt", "„welches“ passt", "keins passt"]
+  erklaerung: "„dieses“ passt, also Das."
+- id: d4
+  probe: ersetzen-das
+  satz: "Mia hofft, da_ der Zug pünktlich ist."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„dieses“ passt", "„welches“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."
+- id: d5
+  probe: ersetzen-das
+  satz: "Das Fahrrad, da_ du siehst, gehört Ben."
+  wahl: ["s", "ss"]
+  versuche: ["„welches“ passt", "keins passt", "„dieses“ passt"]
+  erklaerung: "„welches“ passt, also das."
+- id: d6
+  probe: ersetzen-das
+  satz: "Es ist schön, da_ du da bist."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„welches“ passt", "„dieses“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."
+- id: d7
+  probe: ersetzen-das
+  satz: "Gib mir bitte da_ Lineal."
+  wahl: ["s", "ss"]
+  versuche: ["„dieses“ passt", "keins passt", "„welches“ passt"]
+  erklaerung: "„dieses“ passt, also das."
+- id: d8
+  probe: ersetzen-das
+  satz: "Der Hund merkt, da_ die Wurst fehlt."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„dieses“ passt", "„welches“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."
+- id: d9
+  probe: ersetzen-das
+  satz: "Das Eis, da_ in der Sonne steht, schmilzt."
+  wahl: ["s", "ss"]
+  versuche: ["„welches“ passt", "„dieses“ passt", "keins passt"]
+  erklaerung: "„welches“ passt, also das."
+- id: d10
+  probe: ersetzen-das
+  satz: "Oma sagt, da_ die Suppe heiß ist."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„welches“ passt", "„dieses“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."
+- id: d11
+  probe: ersetzen-das
+  satz: "Da_ Boot dort gehört meinem Onkel."
+  wahl: ["s", "ss"]
+  versuche: ["„dieses“ passt", "keins passt", "„welches“ passt"]
+  erklaerung: "„dieses Boot“ passt, also Das."
+- id: d12
+  probe: ersetzen-das
+  satz: "Ich weiß, da_ der Kater schnarcht."
+  wahl: ["ss", "s"]
+  versuche: ["keins passt", "„dieses“ passt", "„welches“ passt"]
+  erklaerung: "Kein Ersatz passt, also dass."

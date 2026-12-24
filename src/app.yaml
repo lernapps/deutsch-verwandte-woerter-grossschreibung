@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
+# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
+# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
+subject: deutsch
+title: Verwandte Wörter, Großschreibung, Nachschlagen
+intro: |
+  Wie schreibt man ein Wort? Du musst nicht raten. Du kannst **verwandte Wörter** suchen (Wörter mit demselben Stamm) und es mit **Proben**
+  befragen (kleinen Tests, die dir die Schreibung zeigen). Wo das nicht reicht, schlägst du nach, und deine Fehler ordnest du, damit du gezielt üben kannst.
+languages: [de]
+chapters: [wortfamilie, zusammensetzung, verlaengern-ableiten, gross-klein, nachschlagen, fehleranalyse]
+scope:
+  text: "Die App übt: Wortfamilie, Vorsilben und Nachsilben, Zusammensetzungen, Verlängern und Ableiten, Groß- und Kleinschreibung, das und dass, Nachschlagen und Fehleranalyse. Sie zeigt Beispiele aus den Seiten und erfindet keine neuen Regeln. Die Rechtschreibung folgt dem Amtlichen Regelwerk."
+  out:
+    [
+      "Kommasetzung",
+      "Zeitformen",
+      "Getrennt- und Zusammenschreibung außerhalb der gezeigten Zusammensetzungen",
+      "Fremdwörter",
+      "Synonyme und Wortfelder",
+    ]

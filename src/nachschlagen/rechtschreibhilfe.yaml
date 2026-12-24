@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was die Rechtschreibhilfe nicht sieht
+description: "Die Grenzen der Rechtschreibprüfung am Bildschirm kennen und selbst nachprüfen."
+competencies: [im-woerterbuch-nachschlagen]
+scope: "Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wörter, die an der Stelle falsch sind (das Rad statt der Rat, das statt dass, seid statt seit), übersieht sie oft. Deshalb liest man selbst nach."
+blocks:
+  - type: section
+    id: einstieg
+    title: Findet sie alles?
+    blocks:
+      - type: single-choice
+        id: alles
+        text: "Die Rechtschreibhilfe unterstreicht nichts. Heißt das, der Text ist richtig?"
+        options:
+          - text: "Ja, sie findet alle Fehler."
+            correct: false
+            info: "Sie kennt Wörter, aber nicht immer die Bedeutung im Satz."
+          - text: "Nein, echte Wörter an der falschen Stelle übersieht sie leicht."
+            correct: true
+            info: "In „Wir sind seid gestern hier“ gibt es jedes Wort, aber „seid“ ist falsch."
+          - text: "Ja, wenn alle Nomen groß sind."
+            correct: false
+            info: "Auch dann kann ein falsches, aber echtes Wort im Satz stehen."
+        explanation: "Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes."
+  - type: section
+    id: regel
+    title: Lies selbst nach
+    blocks:
+      - type: table
+        caption: Was findet die Hilfe, was nicht?
+        header: [Fehler, Findet die Hilfe ihn?]
+        rows:
+          - ["Hunt (gibt es nicht)", "meist ja"]
+          - ["Rat statt Rad", "meist nein"]
+          - ["das das Sofa", "oft nein"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du unsicher bist."
+      - type: example
+        title: Ein Beispiel
+        blocks:
+          - type: text
+            text: "**Beispiel:** „Ich habe das Rat verloren.“: „Rat“ gibt es, gemeint ist „Rad“.\n\n**Gegenbeispiel:** Ein unterstrichenes Wort muss nicht falsch sein: Namen kennt die Hilfe oft nicht.\n\n**Typischer Fehler:** der Hilfe blind vertrauen."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: unterstrichen
+        text: "Welches Wort unterstreicht eine Rechtschreibhilfe sicher?"
+        options:
+          - text: "Rat (statt „Rad“)"
+            correct: false
+            info: "„Rat“ gibt es. Die Hilfe kann es übersehen."
+          - text: "Hnud"
+            correct: true
+            info: "Dieses Wort gibt es nicht."
+          - text: "fiel (statt „viel“)"
+            correct: false
+            info: "„fiel“ gibt es auch. Die Hilfe kann es übersehen."
+        explanation: "Die Hilfe findet vor allem Wörter, die es nicht gibt."
+      - type: vue-component
+        id: hilfe
+        component: Woerterbuchseite
+        props:
+          modus: hilfe
+          daten: { data: woerterbuch }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["2"]
+              seed: 1
+          rejected:
+            - answer: []
+              seed: 1
+      - type: multiple-choice
+        id: uebersehen
+        text: "Welche Fehler kann eine Rechtschreibhilfe leicht übersehen?"
+        options:
+          - { text: "„seid“ statt „seit“", correct: true, info: "Beide Wörter gibt es." }
+          - {
+              text: "„Walt“ statt „Wald“ in einem Satz über Bäume",
+              correct: false,
+              info: "„Walt“ ist kein Wort für Wald. Die Hilfe unterstreicht es meist.",
+            }
+          - { text: "„Mal“ statt „Mahl“", correct: true, info: "Beide Wörter gibt es." }
+          - { text: "„das“ statt „dass“", correct: true, info: "Beides sind echte Wörter." }
+        explanation: "Echte, aber unpassende Wörter rutschen durch."
+      - type: single-choice
+        id: wieder
+        text: "Welcher Satz ist richtig?"
+        options:
+          - text: "Wir sehen uns wider."
+            correct: false
+            info: "„wider“ heißt gegen. Die Hilfe kennt das Wort und übersieht den Fehler."
+          - text: "Wir sehen uns wieda."
+            correct: false
+            info: "„wieda“ gibt es nicht."
+          - text: "Wir sehen uns wieder."
+            correct: true
+            info: "„wieder“ heißt noch einmal."
+        explanation: "Nur das Lesen zeigt, ob das Wort passt."
+      - type: open-task
+        id: nachschlagen
+        task: "Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Hast du kein Wörterbuch, nimm diesen Eintrag: „Kür|bis, der; die Kür|bis|se“, Leitwörter „Kur“ und „Kuss“, und erkläre, was er dir sagt. Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf."
+        points:
+          - { text: "Du hast die Grundform gesucht.", source: /nachschlagen/grundform/#regel }
+          - { text: "Zu jedem Wort stehen Schreibung und Trennung.", source: /nachschlagen/woerterbuch/#regel }
+          - {
+              text: "Die Leitwörter liegen vor und nach deinem Wort im Alphabet.",
+              source: /nachschlagen/woerterbuch/#regel,
+            }
+        solution: "Zum Beispiel: „Rhyth|mus, der; die Rhythmen“. „ziem|lich“. Die Leitwörter hängen von deinem Wörterbuch ab, sie stehen oben auf der Seite."

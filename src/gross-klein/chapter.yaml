@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Groß oder klein, das oder dass
+pages: [wiederholung, grossschreiben, artikelprobe, das-oder-dass]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gross-klein/grossschreiben/#antippen
+        - /gross-klein/artikelprobe/#artikelantippen
+        - /gross-klein/das-oder-dass/#beide
