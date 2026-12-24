@@ -73,6 +73,8 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 
 - Aufgabe `seite` (unten)
 
+- Aufgabe `finden` (unten)
+
 - Aufgabe `eintrag` (unten)
 
 - Aufgabe `trennen` (unten)
@@ -99,73 +101,96 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
   - F2: die gebeugte Form gesucht
 - Link zu Nummer n: `../?seite=n&via=tutor#seite`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Sofa, Rose, Suppe, Tag, Sand, Stern, Saft, Sturm, Reh, Seife → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 2: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bach, Bild, Bein, Baum, Bank, Band, Blume, Buch, Berg, Bär → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 3: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Käse, Kanne, Katze, Kuchen, Kind, Keks, Kopf, Kalb, Kuh, Kerze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 4: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mütze, Mais, Meer, Milch, Maler, Mantel, Mauer, Mond, Mehl, Moos → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 5: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hahn, Hammer, Haus, Hut, Hagel, Haar, Hand, Hals, Hof, Heft → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 6: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fell, Fass, Fach, Faden, Fuchs, Feld, Fest, Farbe, Fisch, Fleck → Lösung: Farbe, Fass
+  - Nr. 1: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fell, Faden, Fest, Fisch, Farbe, Fuchs, Fach, Feld, Fleck, Fass → Lösung: Farbe, Fass
+  - Nr. 2: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mais, Mond, Moos, Mehl, Mauer, Mantel, Maler, Mütze, Milch, Meer → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 3: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Turm, Tafel, Teller, Topf, Tee, Taube, Tier, Tal, Tisch, Tasse → Lösung: Tasse, Taube, Tee
+  - Nr. 4: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Reh, Rose, Seife, Suppe, Stern, Saft, Sand, Sturm, Sofa, Tag → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 5: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bank, Baum, Bild, Bach, Band, Buch, Berg, Bär, Bein, Blume → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 6: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kind, Kerze, Kanne, Keks, Kuchen, Kopf, Kuh, Katze, Käse, Kalb → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
   - Nr. 7: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hahn, Haar, Hammer, Hagel, Hut, Hals, Hand, Haus, Hof, Heft → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 8: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mütze, Mehl, Milch, Maler, Meer, Mauer, Moos, Mantel, Mais, Mond → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 8: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Watte, Wal, Wolf, Welle, Wagen, Wiese, Wind, Wand, Wort, Wurm → Lösung: Wand, Watte
   - Nr. 9: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Keks, Kuh, Katze, Kanne, Käse, Kind, Kalb, Kerze, Kuchen → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 10: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Sand, Saft, Stern, Tag, Sturm, Suppe, Reh, Rose, Sofa, Seife → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 11: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fuchs, Fest, Fleck, Fass, Farbe, Feld, Fach, Faden, Fisch, Fell → Lösung: Farbe, Fass
-  - Nr. 12: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Band, Bär, Buch, Blume, Bein, Baum, Berg, Bild, Bank, Bach → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 13: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mütze, Milch, Mauer, Moos, Mais, Mantel, Mond, Mehl, Meer, Maler → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 14: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Sand, Suppe, Sofa, Rose, Tag, Saft, Seife, Stern, Reh, Sturm → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 15: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Farbe, Feld, Faden, Fach, Fuchs, Fisch, Fass, Fleck, Fest, Fell → Lösung: Farbe, Fass
-  - Nr. 16: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hahn, Hof, Hals, Haus, Heft, Hammer, Hagel, Haar, Hut, Hand → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 17: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Kuchen, Kalb, Kanne, Katze, Kuh, Keks, Kind, Käse, Kerze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 10: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hahn, Hagel, Heft, Hof, Haus, Hand, Haar, Hut, Hammer, Hals → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 11: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Topf, Tisch, Tal, Tasse, Teller, Tier, Tafel, Taube, Turm, Tee → Lösung: Tasse, Taube, Tee
+  - Nr. 12: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mantel, Meer, Mütze, Maler, Moos, Mehl, Milch, Mond, Mauer, Mais → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 13: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Watte, Wolf, Wiese, Wind, Wort, Wand, Wurm, Wal, Wagen, Welle → Lösung: Wand, Watte
+  - Nr. 14: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Farbe, Fest, Fell, Faden, Fisch, Fach, Fass, Fuchs, Fleck, Feld → Lösung: Farbe, Fass
+  - Nr. 15: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Sand, Sturm, Rose, Saft, Stern, Tag, Seife, Reh, Suppe, Sofa → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 16: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bank, Bein, Bär, Bild, Blume, Baum, Band, Buch, Bach, Berg → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 17: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wurm, Welle, Watte, Wand, Wiese, Wolf, Wort, Wal, Wind, Wagen → Lösung: Wand, Watte
   - Nr. 18: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bein, Band, Baum, Blume, Bach, Berg, Bild, Bär, Bank, Buch → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 19: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Berg, Baum, Band, Bild, Bach, Blume, Bär, Bein, Bank, Buch → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 20: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Sturm, Suppe, Stern, Sand, Rose, Reh, Tag, Seife, Saft, Sofa → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 21: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Katze, Kuh, Kuchen, Keks, Kanne, Kalb, Kind, Käse, Kerze, Kopf → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 22: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mond, Moos, Maler, Mauer, Mütze, Mehl, Mantel, Mais, Meer, Milch → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 23: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Haus, Hut, Heft, Hand, Hagel, Hals, Hahn, Haar, Hammer, Hof → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 24: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fleck, Fell, Feld, Fisch, Fass, Faden, Fuchs, Farbe, Fach, Fest → Lösung: Farbe, Fass
-  - Nr. 25: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mond, Maler, Meer, Moos, Mehl, Mais, Mauer, Mantel, Milch, Mütze → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 26: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fest, Faden, Farbe, Fleck, Fuchs, Feld, Fell, Fass, Fisch, Fach → Lösung: Farbe, Fass
+  - Nr. 19: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tisch, Tee, Tafel, Tier, Taube, Topf, Tasse, Turm, Teller, Tal → Lösung: Tasse, Taube, Tee
+  - Nr. 20: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Fest, Fuchs, Farbe, Faden, Fleck, Fisch, Fass, Fach, Fell → Lösung: Farbe, Fass
+  - Nr. 21: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mauer, Milch, Maler, Mais, Mantel, Mütze, Mehl, Moos, Meer, Mond → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 22: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Haus, Hof, Heft, Hahn, Haar, Hammer, Hagel, Hut, Hals, Hand → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 23: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Keks, Kuchen, Kuh, Kanne, Kerze, Katze, Kalb, Kind, Käse → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 24: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Reh, Sofa, Sturm, Tag, Seife, Rose, Stern, Sand, Saft, Suppe → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 25: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Fuchs, Fass, Fisch, Fell, Faden, Farbe, Fach, Fest, Fleck → Lösung: Farbe, Fass
+  - Nr. 26: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Milch, Mais, Mauer, Mütze, Maler, Mond, Mehl, Meer, Moos, Mantel → Lösung: Meer, Mehl, Milch, Mond, Moos
   - Nr. 27: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Suppe, Sofa, Seife, Tag, Saft, Stern, Rose, Sand, Reh, Sturm → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 28: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Berg, Bank, Bein, Blume, Bild, Bach, Buch, Baum, Band, Bär → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 29: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kuh, Kuchen, Kalb, Kopf, Keks, Käse, Kerze, Kanne, Kind, Katze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 28: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tisch, Teller, Turm, Topf, Tier, Taube, Tal, Tee, Tafel, Tasse → Lösung: Tasse, Taube, Tee
+  - Nr. 29: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Berg, Blume, Buch, Bild, Bach, Bein, Bär, Band, Baum, Bank → Lösung: Band, Bank, Bär, Baum, Bein, Berg
   - Nr. 30: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Haar, Hand, Heft, Hals, Hammer, Hagel, Hut, Hahn, Haus, Hof → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 31: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mütze, Moos, Mantel, Mond, Mehl, Milch, Meer, Maler, Mais, Mauer → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 32: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hahn, Haus, Heft, Hals, Hof, Hut, Haar, Hammer, Hagel, Hand → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 33: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Fuchs, Fach, Fass, Faden, Fest, Fell, Fisch, Farbe, Fleck → Lösung: Farbe, Fass
-  - Nr. 34: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kuchen, Kalb, Kopf, Kuh, Keks, Kerze, Kind, Käse, Katze, Kanne → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 35: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Seife, Stern, Tag, Sturm, Sand, Reh, Suppe, Sofa, Rose, Saft → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 36: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bein, Band, Blume, Bank, Bild, Bach, Buch, Bär, Berg, Baum → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 37: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mond, Mais, Milch, Moos, Meer, Mütze, Maler, Mantel, Mauer, Mehl → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 38: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Heft, Hagel, Hals, Hahn, Hand, Haar, Hut, Hammer, Haus, Hof → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 39: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kerze, Katze, Kopf, Kuh, Kanne, Kuchen, Käse, Kalb, Kind, Keks → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 40: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Band, Bär, Buch, Bach, Bild, Blume, Bank, Berg, Baum, Bein → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 41: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fass, Fest, Faden, Fach, Fell, Fleck, Fisch, Feld, Fuchs, Farbe → Lösung: Farbe, Fass
-  - Nr. 42: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Stern, Tag, Sand, Reh, Seife, Saft, Suppe, Rose, Sturm, Sofa → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 43: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Maler, Milch, Moos, Meer, Mais, Mütze, Mantel, Mauer, Mehl, Mond → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 44: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hof, Hagel, Heft, Hals, Hut, Hand, Hahn, Haus, Haar, Hammer → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 45: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kuh, Käse, Katze, Kind, Kuchen, Kerze, Kopf, Keks, Kalb, Kanne → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 46: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Tag, Reh, Seife, Sturm, Sofa, Suppe, Stern, Saft, Sand, Rose → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 47: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fell, Fisch, Feld, Fach, Fest, Faden, Fuchs, Fleck, Farbe, Fass → Lösung: Farbe, Fass
-  - Nr. 48: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Buch, Bein, Bär, Baum, Bank, Bild, Band, Bach, Berg, Blume → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 49: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Milch, Mauer, Mond, Mais, Mantel, Maler, Mehl, Moos, Meer, Mütze → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 50: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fleck, Fach, Feld, Fass, Fisch, Fell, Fest, Farbe, Faden, Fuchs → Lösung: Farbe, Fass
-  - Nr. 51: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bild, Blume, Bein, Bank, Band, Bär, Baum, Bach, Berg, Buch → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 31: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kalb, Käse, Kanne, Kopf, Kind, Kuh, Kerze, Kuchen, Keks, Katze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 32: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wiese, Wurm, Welle, Wagen, Wind, Wort, Watte, Wal, Wand, Wolf → Lösung: Wand, Watte
+  - Nr. 33: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Kuchen, Kanne, Kerze, Keks, Kuh, Kind, Käse, Katze, Kalb → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 34: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Stern, Reh, Sturm, Suppe, Rose, Seife, Sofa, Tag, Sand, Saft → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 35: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tasse, Topf, Turm, Tier, Teller, Tal, Tisch, Tee, Taube, Tafel → Lösung: Tasse, Taube, Tee
+  - Nr. 36: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wind, Wand, Welle, Wiese, Wurm, Wort, Watte, Wagen, Wolf, Wal → Lösung: Wand, Watte
+  - Nr. 37: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Faden, Fest, Fisch, Fass, Fleck, Fuchs, Fach, Farbe, Fell → Lösung: Farbe, Fass
+  - Nr. 38: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Maler, Mantel, Meer, Mauer, Milch, Mütze, Mais, Mehl, Mond, Moos → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 39: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bär, Bank, Bild, Berg, Band, Blume, Bein, Buch, Baum, Bach → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 40: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hagel, Hals, Haar, Hut, Haus, Heft, Hahn, Hand, Hammer, Hof → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 41: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wagen, Wolf, Wort, Wand, Wal, Watte, Wind, Wurm, Welle, Wiese → Lösung: Wand, Watte
+  - Nr. 42: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Heft, Hof, Hahn, Haar, Hals, Hagel, Hand, Hut, Haus, Hammer → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 43: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fuchs, Fest, Fisch, Fass, Faden, Fleck, Fach, Farbe, Fell, Feld → Lösung: Farbe, Fass
+  - Nr. 44: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Käse, Kanne, Kuchen, Kerze, Keks, Kuh, Katze, Kopf, Kalb, Kind → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 45: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tisch, Turm, Teller, Tee, Topf, Tasse, Tier, Taube, Tal, Tafel → Lösung: Tasse, Taube, Tee
+  - Nr. 46: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bein, Buch, Bär, Bild, Baum, Berg, Blume, Band, Bank, Bach → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 47: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mehl, Moos, Mond, Mantel, Milch, Mais, Maler, Mütze, Mauer, Meer → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 48: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Reh, Tag, Seife, Sofa, Sand, Sturm, Saft, Rose, Suppe, Stern → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 49: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Berg, Bank, Bild, Bach, Band, Blume, Baum, Bein, Bär, Buch → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 50: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Haar, Hagel, Haus, Hals, Hof, Hammer, Hand, Hahn, Hut, Heft → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 51: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mond, Maler, Moos, Mauer, Mantel, Meer, Mehl, Mais, Milch, Mütze → Lösung: Meer, Mehl, Milch, Mond, Moos
   - Nr. 52: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Kind, Kerze, Käse, Kalb, Kuh, Keks, Kanne, Kuchen, Katze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 53: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hand, Hals, Hammer, Hahn, Heft, Hof, Hagel, Hut, Haar, Haus → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 53: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tisch, Tasse, Tee, Teller, Topf, Turm, Tafel, Taube, Tal, Tier → Lösung: Tasse, Taube, Tee
   - Nr. 54: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Suppe, Sturm, Reh, Stern, Saft, Sofa, Seife, Sand, Tag, Rose → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 55: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Fell, Fisch, Fleck, Fach, Fuchs, Farbe, Fass, Faden, Fest → Lösung: Farbe, Fass
-  - Nr. 56: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bach, Berg, Baum, Bild, Buch, Blume, Bein, Bank, Band, Bär → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 57: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Moos, Mond, Mauer, Mantel, Mehl, Meer, Mütze, Maler, Milch, Mais → Lösung: Meer, Mehl, Milch, Mond, Moos
-  - Nr. 58: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hammer, Hals, Hand, Haus, Hof, Hagel, Hahn, Heft, Haar, Hut → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 59: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kalb, Käse, Katze, Keks, Kerze, Kuh, Kanne, Kopf, Kind, Kuchen → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 60: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Saft, Sand, Rose, Stern, Seife, Reh, Sofa, Sturm, Suppe, Tag → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 61: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Feld, Fisch, Fach, Faden, Fuchs, Fass, Fleck, Fell, Farbe, Fest → Lösung: Farbe, Fass
-  - Nr. 62: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Saft, Suppe, Rose, Sturm, Tag, Stern, Reh, Sand, Seife, Sofa → Lösung: Saft, Sand, Seife, Sofa
-  - Nr. 63: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Bein, Bär, Blume, Berg, Bach, Bank, Baum, Bild, Band, Buch → Lösung: Band, Bank, Bär, Baum, Bein, Berg
-  - Nr. 64: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Keks, Kuchen, Kuh, Käse, Kind, Kalb, Kerze, Kanne, Kopf, Katze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
-  - Nr. 65: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Haus, Hut, Haar, Hammer, Hagel, Heft, Hahn, Hof, Hals, Hand → Lösung: Hagel, Hahn, Hals, Hammer, Hand
-  - Nr. 66: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mantel, Mehl, Maler, Meer, Mais, Milch, Mond, Mütze, Moos, Mauer → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 55: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wurm, Wal, Wind, Watte, Wand, Welle, Wiese, Wagen, Wort, Wolf → Lösung: Wand, Watte
+  - Nr. 56: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Faden, Fest, Fell, Feld, Fleck, Fuchs, Fisch, Farbe, Fach, Fass → Lösung: Farbe, Fass
+  - Nr. 57: Oben auf der Seite stehen „Hafen“ und „Hase“. Tipp alle Wörter an, die auf dieser Seite stehen. Hof, Haus, Hahn, Hagel, Hammer, Hals, Haar, Heft, Hand, Hut → Lösung: Hagel, Hahn, Hals, Hammer, Hand
+  - Nr. 58: Oben auf der Seite stehen „Ball“ und „Bett“. Tipp alle Wörter an, die auf dieser Seite stehen. Baum, Bär, Berg, Bild, Bein, Band, Bank, Blume, Buch, Bach → Lösung: Band, Bank, Bär, Baum, Bein, Berg
+  - Nr. 59: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tal, Turm, Teller, Taube, Tasse, Tisch, Tafel, Tier, Tee, Topf → Lösung: Tasse, Taube, Tee
+  - Nr. 60: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Mantel, Mauer, Mais, Maler, Meer, Mütze, Mehl, Mond, Milch, Moos → Lösung: Meer, Mehl, Milch, Mond, Moos
+  - Nr. 61: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kopf, Käse, Kanne, Keks, Kuchen, Kerze, Kalb, Kind, Katze, Kuh → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
+  - Nr. 62: Oben auf der Seite stehen „Fahne“ und „Feder“. Tipp alle Wörter an, die auf dieser Seite stehen. Fach, Fest, Faden, Feld, Fisch, Fuchs, Fleck, Farbe, Fass, Fell → Lösung: Farbe, Fass
+  - Nr. 63: Oben auf der Seite stehen „Wald“ und „Weg“. Tipp alle Wörter an, die auf dieser Seite stehen. Wind, Wagen, Welle, Wolf, Wort, Wiese, Wal, Wurm, Wand, Watte → Lösung: Wand, Watte
+  - Nr. 64: Oben auf der Seite stehen „Sack“ und „Sonne“. Tipp alle Wörter an, die auf dieser Seite stehen. Rose, Stern, Suppe, Tag, Sofa, Reh, Seife, Saft, Sturm, Sand → Lösung: Saft, Sand, Seife, Sofa
+  - Nr. 65: Oben auf der Seite stehen „Tanne“ und „Teich“. Tipp alle Wörter an, die auf dieser Seite stehen. Tier, Taube, Tal, Tee, Tafel, Topf, Teller, Turm, Tasse, Tisch → Lösung: Tasse, Taube, Tee
+  - Nr. 66: Oben auf der Seite stehen „Kamm“ und „Kiste“. Tipp alle Wörter an, die auf dieser Seite stehen. Kanne, Kind, Kuchen, Kerze, Keks, Kuh, Kopf, Kalb, Käse, Katze → Lösung: Kanne, Käse, Katze, Keks, Kerze, Kind
   - Nr. 67: Oben auf der Seite stehen „Maus“ und „Mund“. Tipp alle Wörter an, die auf dieser Seite stehen. Maler, Meer, Mantel, Mais, Mütze, Mauer, Moos, Mehl, Mond, Milch → Lösung: Meer, Mehl, Milch, Mond, Moos
+
+### Aufgabe finden
+
+- Was zu tun ist: Wörter alphabetisch ordnen, Grundformen bilden, Leitwörter lesen, Fehler in einem Satz finden.
+- Antwortformat: Wörter antippen oder eintippen, dann „Prüfen“.
+- Was als richtig zählt: Die Reihenfolge, die Grundform oder die Auswahl stimmt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: nur nach dem ersten Buchstaben geordnet
+  - F2: die gebeugte Form gesucht
+- Link zu Nummer n: `../?finden=n&via=tutor#finden`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Du hast „Mäuse“ gelesen. Aufgeschlagen ist die Seite von „Mais“ bis „Mond“. Schreib die Grundform und sag, wo du sie findest. → Lösung: Maus: Auf dieser Seite
+  - Nr. 2: Du hast „bellte“ gelesen. Aufgeschlagen ist die Seite von „Baum“ bis „Besen“. Schreib die Grundform und sag, wo du sie findest. → Lösung: bellen: Auf dieser Seite
+  - Nr. 3: Du hast „Bäder“ gelesen. Aufgeschlagen ist die Seite von „Abend“ bis „Affe“. Schreib die Grundform und sag, wo du sie findest. → Lösung: Bad: Weiter hinten: vorblättern
+  - Nr. 4: Du hast „flog“ gelesen. Aufgeschlagen ist die Seite von „Fisch“ bis „Flug“. Schreib die Grundform und sag, wo du sie findest. → Lösung: fliegen: Auf dieser Seite
+  - Nr. 5: Du hast „Äpfel“ gelesen. Aufgeschlagen ist die Seite von „Ball“ bis „Baum“. Schreib die Grundform und sag, wo du sie findest. → Lösung: Apfel: Weiter vorn: zurückblättern
+  - Nr. 6: Du hast „Wölfe“ gelesen. Aufgeschlagen ist die Seite von „Zahn“ bis „Zug“. Schreib die Grundform und sag, wo du sie findest. → Lösung: Wolf: Weiter vorn: zurückblättern
+  - Nr. 7: Du hast „größer“ gelesen. Aufgeschlagen ist die Seite von „Gras“ bis „Gurke“. Schreib die Grundform und sag, wo du sie findest. → Lösung: groß: Auf dieser Seite
+  - Nr. 8: Du hast „schlief“ gelesen. Aufgeschlagen ist die Seite von „Schaf“ bis „Schiff“. Schreib die Grundform und sag, wo du sie findest. → Lösung: schlafen: Weiter hinten: vorblättern
+  - Nr. 9: Du hast „sang“ gelesen. Aufgeschlagen ist die Seite von „Sack“ bis „Salz“. Schreib die Grundform und sag, wo du sie findest. → Lösung: singen: Weiter hinten: vorblättern
+  - Nr. 10: Du hast „Häuser“ gelesen. Aufgeschlagen ist die Seite von „Hand“ bis „Heft“. Schreib die Grundform und sag, wo du sie findest. → Lösung: Haus: Auf dieser Seite
+  - Nr. 11: Du hast „lief“ gelesen. Aufgeschlagen ist die Seite von „Lampe“ bis „Laus“. Schreib die Grundform und sag, wo du sie findest. → Lösung: laufen: Auf dieser Seite
+  - Nr. 12: Du hast „trank“ gelesen. Aufgeschlagen ist die Seite von „Tanne“ bis „Teich“. Schreib die Grundform und sag, wo du sie findest. → Lösung: trinken: Weiter hinten: vorblättern
 
 ### Aufgabe eintrag
 

@@ -1,5 +1,9 @@
 # Fehler finden und ordnen
 
+## Alle Proben auf einen Blick
+
+Wiederholung der Proben: Verlängern (Wortende), Ableiten (ä, äu), Artikelprobe (groß), Ersatzprobe (das, dass) und Nachschlagen.
+
 ## Fehler finden und berichtigen
 
 Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).

@@ -1,6 +1,6 @@
 # Vorsilben ändern die Bedeutung
 
-Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück- vor einem Verb ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren).
+Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück-, ver-, be-, ent-, zer-, un-, miss- ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren).
 
 ## Gehört nicht dazu
 

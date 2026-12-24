@@ -18,7 +18,7 @@ Eine Wortfamilie sind alle Wörter mit demselben Wortstamm und verwandter Bedeut
 
 ### Vorsilben ändern die Bedeutung
 
-Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück- vor einem Verb ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren).
+Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück-, ver-, be-, ent-, zer-, un-, miss- ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren).
 
 ### Nachsilben bestimmen die Wortart
 
@@ -64,7 +64,7 @@ Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, 
 
 ### Die Artikelprobe
 
-Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Verben und Adjektive nach Artikel oder beim, zum, vom, nichts, etwas werden als Nomen groß geschrieben (das Lachen, beim Essen, nichts Neues), wenn kein Nomen folgt, zu dem sie gehören (das kleine Kind). andere, viel und wenig bleiben klein (etwas anderes).
+Artikelprobe: Passt der, die, das oder ein davor, ist es ein Nomen (groß), auch wenn der Artikel nicht dasteht (Milch trinken: die Milch). Ein Verb nach einem Artikel wird als Nomen groß geschrieben (das Lachen, ein Summen). Ein Relativpronomen ist kein Artikel (das Kind, das lacht).
 
 ### das oder dass?
 
@@ -93,6 +93,10 @@ Oben auf jeder Seite stehen Leitwörter: das erste und das letzte Stichwort. Ein
 Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wörter, die an der Stelle falsch sind (das Rad statt der Rat, das statt dass, seid statt seit), übersieht sie oft. Deshalb liest man selbst nach.
 
 ## Fehler finden und ordnen
+
+### Alle Proben auf einen Blick
+
+Wiederholung der Proben: Verlängern (Wortende), Ableiten (ä, äu), Artikelprobe (groß), Ersatzprobe (das, dass) und Nachschlagen.
 
 ### Fehler finden und berichtigen
 

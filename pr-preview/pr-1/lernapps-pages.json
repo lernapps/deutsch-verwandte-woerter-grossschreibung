@@ -140,6 +140,13 @@
       ]
     },
     {
+      "path": "fehleranalyse/wiederholung/",
+      "title": "Alle Proben auf einen Blick",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
+    },
+    {
       "path": "fehleranalyse/fehler-finden/",
       "title": "Fehler finden und berichtigen",
       "competencies": [

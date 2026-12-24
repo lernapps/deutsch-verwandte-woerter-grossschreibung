@@ -53,18 +53,17 @@ Wann wird ein Wort groß?:
 - Probe | Beispiel
 - Artikel passt davor | Wurst: die Wurst
 - Verb mit Artikel | das Lachen
-- nach beim, zum, vom | beim Essen
-- nach nichts, etwas | nichts Neues
+- Adjektiv passt dazwischen | das laute Lachen
 
 **Merke: Merke**
 
-Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter **das, beim, zum, vom, nichts, etwas**, und folgt kein Nomen, zu dem es gehört, schreibst du es wie ein Nomen groß. Aber: **das kleine Kind** (Kind folgt), und **andere, viel, wenig** bleiben klein (etwas anderes).
+Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **ein**, prüfe: Passt ein Adjektiv dazwischen (das **laute** Lachen)? Dann ist es ein Nomen und wird groß.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
 **Beispiel:** „Das Schnarchen stört.“: „das“ davor, also groß.
 
-**Gegenbeispiel:** „Wir lachen.“: „lachen“ sagt, was wir tun. Es bleibt klein.
+**Gegenbeispiel:** „Das Kind, das lacht.“: Das zweite „das“ steht für „welches“. „lacht“ bleibt klein.
 
 **Typischer Fehler:** ein Verb nach „das“ klein schreiben: *das lachen*.
 
@@ -76,6 +75,8 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter *
 
 - Aufgabe `neues` (unten)
 
+- Aufgabe `eigene-nomen` (unten)
+
 ### Aufgabe versteckt
 
 - Aufgabe: „Ich trinke gern milch.“ Wie prüfst du „milch“?
@@ -83,7 +84,7 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter *
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich setze „ich“ davor. – Mit „ich“ prüfst du Verben, nicht Nomen.
   - ✓ Ich setze „die“ davor: die Milch. – Es passt, also ist es ein Nomen: Milch.
-  - ✗ Ich zähle die Buchstaben. – Die Zahl der Buchstaben sagt nichts über die Wortart.
+  - ✗ Ich frage, was es tut. – So suchst du Verben, nicht Nomen.
 - Lösung: Ich setze „die“ davor: die Milch.
 - Erklärung: Die Artikelprobe findet Nomen auch ohne Artikel.
 - Link: [../?via=tutor#versteckt](../?via=tutor#versteckt)
@@ -99,25 +100,32 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter *
 - Link zu Nummer n: `../?artikelantippen=n&via=tutor#artikelantippen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Tipp alle Wörter an, die man groß schreibt. opa kauft frisches brot und butter. → Lösung: Opa kauft frisches Brot und Butter.
-  - Nr. 2: Tipp alle Wörter an, die man groß schreibt. heute gibt es nichts neues. → Lösung: Heute gibt es nichts Neues.
-  - Nr. 3: Tipp alle Wörter an, die man groß schreibt. tom trinkt gern milch mit honig. → Lösung: Tom trinkt gern Milch mit Honig.
-  - Nr. 4: Tipp alle Wörter an, die man groß schreibt. zum tanzen braucht man gute laune. → Lösung: Zum Tanzen braucht man gute Laune.
-  - Nr. 5: Tipp alle Wörter an, die man groß schreibt. der hund mag wurst und käse. → Lösung: Der Hund mag Wurst und Käse.
-  - Nr. 6: Tipp alle Wörter an, die man groß schreibt. das lachen der ente hört man im ganzen dorf. → Lösung: Das Lachen der Ente hört man im ganzen Dorf.
-  - Nr. 7: Tipp alle Wörter an, die man groß schreibt. vom vielen rennen tun dem pony die beine weh. → Lösung: Vom vielen Rennen tun dem Pony die Beine weh.
-  - Nr. 8: Tipp alle Wörter an, die man groß schreibt. beim essen darf niemand auf dem stuhl stehen. → Lösung: Beim Essen darf niemand auf dem Stuhl stehen.
+  - Nr. 2: Tipp alle Wörter an, die man groß schreibt. der koch braucht salz und pfeffer. → Lösung: Der Koch braucht Salz und Pfeffer.
+  - Nr. 3: Tipp alle Wörter an, die man groß schreibt. ida isst brot mit käse. → Lösung: Ida isst Brot mit Käse.
+  - Nr. 4: Tipp alle Wörter an, die man groß schreibt. das lesen im zelt ist gemütlich. → Lösung: Das Lesen im Zelt ist gemütlich.
+  - Nr. 5: Tipp alle Wörter an, die man groß schreibt. ein summen kommt aus dem schrank. → Lösung: Ein Summen kommt aus dem Schrank.
+  - Nr. 6: Tipp alle Wörter an, die man groß schreibt. das rennen macht dem pony spaß. → Lösung: Das Rennen macht dem Pony Spaß.
+  - Nr. 7: Tipp alle Wörter an, die man groß schreibt. oma trinkt tee ohne zucker. → Lösung: Oma trinkt Tee ohne Zucker.
+  - Nr. 8: Tipp alle Wörter an, die man groß schreibt. das singen der amsel klingt schön. → Lösung: Das Singen der Amsel klingt schön.
+  - Nr. 9: Tipp alle Wörter an, die man groß schreibt. das lachen der ente hört man im ganzen dorf. → Lösung: Das Lachen der Ente hört man im ganzen Dorf.
+  - Nr. 10: Tipp alle Wörter an, die man groß schreibt. ein lautes klopfen weckt den hund. → Lösung: Ein lautes Klopfen weckt den Hund.
+  - Nr. 11: Tipp alle Wörter an, die man groß schreibt. das schnarchen des katers weckt alle. → Lösung: Das Schnarchen des Katers weckt alle.
+  - Nr. 12: Tipp alle Wörter an, die man groß schreibt. der hund mag wurst und käse. → Lösung: Der Hund mag Wurst und Käse.
+  - Nr. 13: Tipp alle Wörter an, die man groß schreibt. wir lieben das tanzen und die musik. → Lösung: Wir lieben das Tanzen und die Musik.
+  - Nr. 14: Tipp alle Wörter an, die man groß schreibt. beide hören das ticken der uhr. → Lösung: Beide hören das Ticken der Uhr.
+  - Nr. 15: Tipp alle Wörter an, die man groß schreibt. tom trinkt gern milch mit honig. → Lösung: Tom trinkt gern Milch mit Honig.
 
 ### Aufgabe als-nomen
 
 - Aufgabe: In welchen Sätzen steht ein Verb als Nomen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Lesen vergeht die Zeit. – „beim“ davor: das Lesen.
+  - ✓ Das Lesen macht Spaß. – „das“ davor: das laute Lesen passt.
   - ✗ Wir lesen ein Buch. – „lesen“ sagt, was wir tun.
-  - ✓ Das Schwimmen macht Spaß. – „das“ davor macht das Verb zum Nomen.
-  - ✗ Er will schwimmen. – Nach „will“ steht ein Verb.
-- Lösung: Beim Lesen vergeht die Zeit.; Das Schwimmen macht Spaß.
-- Erklärung: Ein Artikel oder „beim“ davor macht aus dem Verb ein Nomen.
+  - ✓ Ich höre ein Summen. – „ein“ davor: ein leises Summen.
+  - ✗ Das Buch, das ich lese, ist neu. – Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.
+- Lösung: Das Lesen macht Spaß.; Ich höre ein Summen.
+- Erklärung: Ein Artikel vor dem Verb macht daraus ein Nomen.
 - Link: [../?via=tutor#als-nomen](../?via=tutor#als-nomen)
 
 ### Aufgabe neues
@@ -125,9 +133,21 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb oder Adjektiv hinter *
 - Aufgabe: Wie schreibst du richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er erzählt etwas lustiges. – Nach „etwas“ wird das Adjektiv zum Nomen: etwas Lustiges.
-  - ✓ Er erzählt etwas Lustiges. – Nach „etwas“ groß.
-  - ✗ Er Erzählt etwas Lustiges. – „erzählt“ ist ein Verb und bleibt klein.
-- Lösung: Er erzählt etwas Lustiges.
-- Erklärung: Nach „etwas“ und „nichts“ wird das Adjektiv zum Nomen.
+  - ✗ Man hört das schnarchen bis in die Küche. – „das laute Schnarchen“ passt: Es ist ein Nomen.
+  - ✓ Man hört das Schnarchen bis in die Küche. – Artikel vor dem Verb: groß.
+  - ✗ Der Hund, der Schnarcht, liegt in der Küche. – Das zweite „der“ heißt „welcher“. „schnarcht“ ist hier ein Verb.
+- Lösung: Man hört das Schnarchen bis in die Küche.
+- Erklärung: Nicht jedes der, die oder das macht aus dem nächsten Wort ein Nomen.
 - Link: [../?via=tutor#neues](../?via=tutor#neues)
+
+### Aufgabe eigene-nomen
+
+- Aufgabe: Schreib drei Sätze, in denen ein Verb als Nomen vorkommt, zum Beispiel mit „das“ oder „ein“. Schreib bei jedem ein Adjektiv dazwischen, um die Probe zu zeigen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Vor jedem dieser Verben steht ein Artikel. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P2 (Inhalt) Das Verb als Nomen ist groß geschrieben. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: „Das laute Schnarchen stört alle.“ „Ein leises Kichern kommt aus dem Schrank.“ „Das schnelle Laufen macht durstig.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-nomen](../?via=tutor#eigene-nomen)

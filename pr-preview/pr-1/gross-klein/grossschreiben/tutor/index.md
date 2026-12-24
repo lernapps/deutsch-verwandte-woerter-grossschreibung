@@ -96,13 +96,20 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 - Link zu Nummer n: `../?antippen=n&via=tutor#antippen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Tipp alle Wörter an, die man groß schreibt. hinter dem haus steht ein riesiger kürbis. → Lösung: Hinter dem Haus steht ein riesiger Kürbis.
-  - Nr. 2: Tipp alle Wörter an, die man groß schreibt. jonas liest abends ein spannendes buch. → Lösung: Jonas liest abends ein spannendes Buch.
-  - Nr. 3: Tipp alle Wörter an, die man groß schreibt. wir fahren morgen mit dem zug nach köln. → Lösung: Wir fahren morgen mit dem Zug nach Köln.
-  - Nr. 4: Tipp alle Wörter an, die man groß schreibt. die katze schläft auf dem warmen ofen. → Lösung: Die Katze schläft auf dem warmen Ofen.
-  - Nr. 5: Tipp alle Wörter an, die man groß schreibt. am samstag backt mila einen kuchen. → Lösung: Am Samstag backt Mila einen Kuchen.
-  - Nr. 6: Tipp alle Wörter an, die man groß schreibt. im garten sucht oma ihre brille. → Lösung: Im Garten sucht Oma ihre Brille.
-  - Nr. 7: Tipp alle Wörter an, die man groß schreibt. unsere lehrerin hat einen kleinen papagei. → Lösung: Unsere Lehrerin hat einen kleinen Papagei.
-  - Nr. 8: Tipp alle Wörter an, die man groß schreibt. der hund bellt laut, weil ein luftballon platzt. → Lösung: Der Hund bellt laut, weil ein Luftballon platzt.
+  - Nr. 2: Tipp alle Wörter an, die man groß schreibt. am abend liest opa eine geschichte vor. → Lösung: Am Abend liest Opa eine Geschichte vor.
+  - Nr. 3: Tipp alle Wörter an, die man groß schreibt. lena malt mit ben ein großes schiff. → Lösung: Lena malt mit Ben ein großes Schiff.
+  - Nr. 4: Tipp alle Wörter an, die man groß schreibt. ein frosch sitzt auf meinem schuh. → Lösung: Ein Frosch sitzt auf meinem Schuh.
+  - Nr. 5: Tipp alle Wörter an, die man groß schreibt. jonas liest abends ein spannendes buch. → Lösung: Jonas liest abends ein spannendes Buch.
+  - Nr. 6: Tipp alle Wörter an, die man groß schreibt. unsere lehrerin hat einen kleinen papagei. → Lösung: Unsere Lehrerin hat einen kleinen Papagei.
+  - Nr. 7: Tipp alle Wörter an, die man groß schreibt. der zirkus kommt nächste woche nach bremen. → Lösung: Der Zirkus kommt nächste Woche nach Bremen.
+  - Nr. 8: Tipp alle Wörter an, die man groß schreibt. unser hamster versteckt nüsse im bett. → Lösung: Unser Hamster versteckt Nüsse im Bett.
+  - Nr. 9: Tipp alle Wörter an, die man groß schreibt. im garten sucht oma ihre brille. → Lösung: Im Garten sucht Oma ihre Brille.
+  - Nr. 10: Tipp alle Wörter an, die man groß schreibt. die enten schwimmen langsam über den teich. → Lösung: Die Enten schwimmen langsam über den Teich.
+  - Nr. 11: Tipp alle Wörter an, die man groß schreibt. der hund bellt laut, weil ein luftballon platzt. → Lösung: Der Hund bellt laut, weil ein Luftballon platzt.
+  - Nr. 12: Tipp alle Wörter an, die man groß schreibt. am samstag backt mila einen kuchen. → Lösung: Am Samstag backt Mila einen Kuchen.
+  - Nr. 13: Tipp alle Wörter an, die man groß schreibt. die katze schläft auf dem warmen ofen. → Lösung: Die Katze schläft auf dem warmen Ofen.
+  - Nr. 14: Tipp alle Wörter an, die man groß schreibt. heute kocht papa eine heiße suppe. → Lösung: Heute kocht Papa eine heiße Suppe.
+  - Nr. 15: Tipp alle Wörter an, die man groß schreibt. wir fahren morgen mit dem zug nach köln. → Lösung: Wir fahren morgen mit dem Zug nach Köln.
 
 ### Aufgabe namen
 

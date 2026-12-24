@@ -54,12 +54,14 @@ Was macht die Vorsilbe mit „schreiben“?:
 - schreiben | Wörter aufs Papier bringen
 - abschreiben | etwas, das schon dasteht, übertragen
 - aufschreiben | auf einen Zettel schreiben
+- verschreiben | aus Versehen falsch schreiben
+- beschreiben | sagen, wie etwas ist
 
 - **Ableitung**: Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er.
 
 **Merke: Merke**
 
-Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**.
+Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**. Auch **ver-, be-, ent-, zer-, un-, miss-** sind Vorsilben: entdecken, unklar, missverstehen.
 
 **Beispiel: Achtung**
 
@@ -97,73 +99,73 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
   - F2: Artikel vom Bestimmungswort genommen
 - Link zu Nummer n: `../?vorsilbe-waehlen=n&via=tutor#vorsilbe-waehlen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: auf-, ab-, aus-, an- → Lösung: auf-
-  - Nr. 2: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: mit-, an-, ab-, auf- → Lösung: an-
-  - Nr. 3: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: an-, ein-, ab-, mit- → Lösung: mit-
-  - Nr. 4: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: mit-, aus-, an-, ein- → Lösung: aus-
-  - Nr. 5: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: ab-, ein-, auf-, mit- → Lösung: auf-
-  - Nr. 6: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: mit-, aus-, zurück-, an- → Lösung: an-
-  - Nr. 7: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: an-, auf-, nach-, vor- → Lösung: vor-
-  - Nr. 8: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: aus-, an-, zurück-, ein- → Lösung: ein-
-  - Nr. 9: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: zurück-, mit-, an-, ab- → Lösung: ab-
-  - Nr. 10: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: ab-, auf-, zurück-, aus- → Lösung: ab-
-  - Nr. 11: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: auf-, ab-, ein-, mit- → Lösung: mit-
-  - Nr. 12: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: ab-, auf-, nach-, an- → Lösung: auf-
-  - Nr. 13: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: ab-, an-, mit-, vor- → Lösung: mit-
-  - Nr. 14: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: nach-, ab-, vor-, zurück- → Lösung: nach-
-  - Nr. 15: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: mit-, ab-, zurück-, aus- → Lösung: ab-
-  - Nr. 16: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: zurück-, auf-, aus-, an- → Lösung: zurück-
-  - Nr. 17: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: auf-, aus-, ein-, an- → Lösung: auf-
-  - Nr. 18: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: vor-, ab-, an-, mit- → Lösung: mit-
-  - Nr. 19: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: auf-, aus-, vor-, mit- → Lösung: mit-
-  - Nr. 20: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: mit-, ein-, auf-, ab- → Lösung: ab-
-  - Nr. 21: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: ein-, zurück-, mit-, ab- → Lösung: ab-
-  - Nr. 22: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: zurück-, ein-, an-, mit- → Lösung: zurück-
-  - Nr. 23: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: mit-, auf-, ab-, vor- → Lösung: auf-
-  - Nr. 24: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: mit-, ein-, aus-, vor- → Lösung: ein-
-  - Nr. 25: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: nach-, vor-, ab-, aus- → Lösung: nach-
-  - Nr. 26: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: mit-, ein-, vor-, an- → Lösung: an-
-  - Nr. 27: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: zurück-, ab-, ein-, aus- → Lösung: aus-
-  - Nr. 28: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: ab-, an-, auf-, zurück- → Lösung: an-
-  - Nr. 29: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: mit-, zurück-, nach-, vor- → Lösung: vor-
-  - Nr. 30: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: auf-, ein-, an-, ab- → Lösung: auf-
-  - Nr. 31: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: nach-, mit-, ab-, an- → Lösung: mit-
-  - Nr. 32: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: mit-, auf-, ab-, nach- → Lösung: ab-
-  - Nr. 33: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: nach-, ein-, vor-, zurück- → Lösung: zurück-
-  - Nr. 34: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: ein-, mit-, vor-, ab- → Lösung: ab-
-  - Nr. 35: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: auf-, mit-, ein-, ab- → Lösung: auf-
-  - Nr. 36: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: zurück-, mit-, nach-, ab- → Lösung: ab-
-  - Nr. 37: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: mit-, an-, nach-, ab- → Lösung: mit-
-  - Nr. 38: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: ab-, nach-, vor-, mit- → Lösung: nach-
-  - Nr. 39: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: mit-, ab-, zurück-, aus- → Lösung: mit-
-  - Nr. 40: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: zurück-, nach-, auf-, an- → Lösung: auf-
-  - Nr. 41: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: aus-, auf-, nach-, an- → Lösung: an-
-  - Nr. 42: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: an-, ab-, aus-, ein- → Lösung: aus-
-  - Nr. 43: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: an-, mit-, aus-, ein- → Lösung: an-
-  - Nr. 44: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: aus-, nach-, vor-, mit- → Lösung: mit-
-  - Nr. 45: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: an-, nach-, ein-, vor- → Lösung: vor-
-  - Nr. 46: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: zurück-, ab-, ein-, aus- → Lösung: ein-
-  - Nr. 47: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: mit-, ab-, nach-, auf- → Lösung: ab-
-  - Nr. 48: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: zurück-, ab-, auf-, an- → Lösung: auf-
-  - Nr. 49: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: ein-, an-, mit-, zurück- → Lösung: an-
-  - Nr. 50: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: ab-, nach-, zurück-, mit- → Lösung: ab-
-  - Nr. 51: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: nach-, auf-, an-, ab- → Lösung: an-
-  - Nr. 52: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: aus-, zurück-, ein-, nach- → Lösung: zurück-
-  - Nr. 53: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: ab-, mit-, vor-, auf- → Lösung: auf-
-  - Nr. 54: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: vor-, nach-, ein-, aus- → Lösung: vor-
-  - Nr. 55: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: vor-, ab-, zurück-, mit- → Lösung: ab-
-  - Nr. 56: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: auf-, ab-, nach-, zurück- → Lösung: auf-
-  - Nr. 57: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: vor-, ab-, aus-, auf- → Lösung: ab-
-  - Nr. 58: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: zurück-, aus-, ein-, vor- → Lösung: aus-
-  - Nr. 59: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: zurück-, an-, nach-, vor- → Lösung: nach-
-  - Nr. 60: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: aus-, ab-, ein-, vor- → Lösung: ein-
-  - Nr. 61: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: mit-, aus-, zurück-, vor- → Lösung: mit-
-  - Nr. 62: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: ab-, aus-, nach-, mit- → Lösung: mit-
-  - Nr. 63: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: an-, ab-, aus-, mit- → Lösung: mit-
-  - Nr. 64: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: ab-, auf-, aus-, an- → Lösung: auf-
-  - Nr. 65: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: ein-, auf-, zurück-, ab- → Lösung: auf-
-  - Nr. 66: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: nach-, mit-, ab-, zurück- → Lösung: mit-
-  - Nr. 67: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: mit-, vor-, nach-, zurück- → Lösung: vor-
+  - Nr. 1: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: auf-, an-, ab-, nach- → Lösung: auf-
+  - Nr. 2: Welche Vorsilbe passt? „___schlafen“ heißt: zu spät aufwachen. Vorsilbe: be-, ver-, auf-, vor- → Lösung: ver-
+  - Nr. 3: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: auf-, zurück-, an-, be- → Lösung: auf-
+  - Nr. 4: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: an-, aus-, mit-, ein- → Lösung: an-
+  - Nr. 5: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: auf-, ab-, mit-, ein- → Lösung: auf-
+  - Nr. 6: Welche Vorsilbe passt? „___laufen“ heißt: den Weg nicht mehr finden. Vorsilbe: ent-, ver-, nach-, zurück- → Lösung: ver-
+  - Nr. 7: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: mit-, nach-, vor-, zurück- → Lösung: zurück-
+  - Nr. 8: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: ein-, zer-, aus-, auf- → Lösung: aus-
+  - Nr. 9: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: mit-, nach-, vor-, ab- → Lösung: vor-
+  - Nr. 10: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: zer-, miss-, mit-, auf- → Lösung: mit-
+  - Nr. 11: Welche Vorsilbe passt? „___verstehen“ heißt: etwas falsch auffassen. Vorsilbe: an-, ver-, miss-, vor- → Lösung: miss-
+  - Nr. 12: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: ein-, ab-, aus-, miss- → Lösung: ein-
+  - Nr. 13: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: miss-, ab-, mit-, vor- → Lösung: ab-
+  - Nr. 14: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: mit-, an-, auf-, ab- → Lösung: mit-
+  - Nr. 15: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: auf-, vor-, an-, nach- → Lösung: an-
+  - Nr. 16: Welche Vorsilbe passt? „___reißen“ heißt: etwas in Stücke ziehen. Vorsilbe: zurück-, ent-, zer-, ab- → Lösung: zer-
+  - Nr. 17: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: be-, nach-, ab-, vor- → Lösung: nach-
+  - Nr. 18: Welche Vorsilbe passt? „___decken“ heißt: etwas zum ersten Mal finden. Vorsilbe: nach-, an-, zer-, ent- → Lösung: ent-
+  - Nr. 19: Welche Vorsilbe passt? „___steigen“ heißt: auf einen Berg oder eine Leiter klettern. Vorsilbe: ver-, be-, aus-, nach- → Lösung: be-
+  - Nr. 20: Welche Vorsilbe passt? „___malen“ heißt: Farbe auf ein Ding auftragen. Vorsilbe: ver-, mit-, be-, zer- → Lösung: be-
+  - Nr. 21: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: ab-, miss-, ein-, mit- → Lösung: mit-
+  - Nr. 22: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: ab-, ent-, zurück-, auf- → Lösung: ab-
+  - Nr. 23: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: aus-, mit-, ab-, miss- → Lösung: ab-
+  - Nr. 24: Welche Vorsilbe passt? „___laufen“ heißt: von zu Hause fortrennen. Vorsilbe: ein-, zer-, ent-, ver- → Lösung: ent-
+  - Nr. 25: Welche Vorsilbe passt? „___laufen“ heißt: den Weg nicht mehr finden. Vorsilbe: an-, ver-, ent-, ein- → Lösung: ver-
+  - Nr. 26: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: ab-, miss-, mit-, nach- → Lösung: mit-
+  - Nr. 27: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: nach-, miss-, vor-, an- → Lösung: nach-
+  - Nr. 28: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: auf-, zer-, be-, an- → Lösung: an-
+  - Nr. 29: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: aus-, ver-, miss-, ein- → Lösung: aus-
+  - Nr. 30: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: aus-, ein-, zurück-, an- → Lösung: ein-
+  - Nr. 31: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: aus-, an-, auf-, zurück- → Lösung: auf-
+  - Nr. 32: Welche Vorsilbe passt? „___reißen“ heißt: etwas in Stücke ziehen. Vorsilbe: ent-, zer-, ein-, an- → Lösung: zer-
+  - Nr. 33: Welche Vorsilbe passt? „___decken“ heißt: etwas zum ersten Mal finden. Vorsilbe: nach-, miss-, zer-, ent- → Lösung: ent-
+  - Nr. 34: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: ab-, zer-, zurück-, mit- → Lösung: ab-
+  - Nr. 35: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: auf-, vor-, mit-, ab- → Lösung: auf-
+  - Nr. 36: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: ein-, mit-, nach-, an- → Lösung: an-
+  - Nr. 37: Welche Vorsilbe passt? „___verstehen“ heißt: etwas falsch auffassen. Vorsilbe: miss-, ab-, zurück-, ein- → Lösung: miss-
+  - Nr. 38: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: vor-, ab-, ein-, nach- → Lösung: vor-
+  - Nr. 39: Welche Vorsilbe passt? „___schließen“ heißt: eine Tür mit dem Schlüssel verriegeln. Vorsilbe: ab-, auf-, zurück-, mit- → Lösung: ab-
+  - Nr. 40: Welche Vorsilbe passt? „___steigen“ heißt: auf einen Berg oder eine Leiter klettern. Vorsilbe: an-, ein-, be-, vor- → Lösung: be-
+  - Nr. 41: Welche Vorsilbe passt? „___geben“ heißt: etwas, das du geliehen hast, wieder bringen. Vorsilbe: ver-, aus-, zurück-, auf- → Lösung: zurück-
+  - Nr. 42: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: ab-, an-, mit-, aus- → Lösung: mit-
+  - Nr. 43: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: ver-, mit-, auf-, ein- → Lösung: mit-
+  - Nr. 44: Welche Vorsilbe passt? „___laufen“ heißt: von zu Hause fortrennen. Vorsilbe: ent-, zurück-, mit-, ver- → Lösung: ent-
+  - Nr. 45: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: ab-, vor-, auf-, ent- → Lösung: auf-
+  - Nr. 46: Welche Vorsilbe passt? „___schlafen“ heißt: zu spät aufwachen. Vorsilbe: be-, mit-, aus-, ver- → Lösung: ver-
+  - Nr. 47: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: mit-, ab-, vor-, aus- → Lösung: ab-
+  - Nr. 48: Welche Vorsilbe passt? „___malen“ heißt: Farbe auf ein Ding auftragen. Vorsilbe: miss-, ein-, an-, be- → Lösung: be-
+  - Nr. 49: Welche Vorsilbe passt? „___lesen“ heißt: laut für andere lesen. Vorsilbe: an-, vor-, zer-, nach- → Lösung: vor-
+  - Nr. 50: Welche Vorsilbe passt? „___reißen“ heißt: etwas in Stücke ziehen. Vorsilbe: an-, mit-, zer-, miss- → Lösung: zer-
+  - Nr. 51: Welche Vorsilbe passt? „___fahren“ heißt: mit dem Auto losrollen und in Bewegung kommen. Vorsilbe: ver-, an-, mit-, miss- → Lösung: an-
+  - Nr. 52: Welche Vorsilbe passt? „___schreiben“ heißt: etwas notieren, damit du es nicht vergisst. Vorsilbe: ab-, miss-, auf-, mit- → Lösung: auf-
+  - Nr. 53: Welche Vorsilbe passt? „___schließen“ heißt: ein Schloss mit dem Schlüssel öffnen. Vorsilbe: vor-, ab-, auf-, ein- → Lösung: auf-
+  - Nr. 54: Welche Vorsilbe passt? „___schreiben“ heißt: gleichzeitig aufschreiben, was jemand sagt. Vorsilbe: ab-, nach-, zurück-, mit- → Lösung: mit-
+  - Nr. 55: Welche Vorsilbe passt? „___stehen“ heißt: am Morgen aus dem Bett kommen. Vorsilbe: auf-, mit-, an-, ent- → Lösung: auf-
+  - Nr. 56: Welche Vorsilbe passt? „___decken“ heißt: etwas zum ersten Mal finden. Vorsilbe: mit-, ent-, nach-, miss- → Lösung: ent-
+  - Nr. 57: Welche Vorsilbe passt? „___steigen“ heißt: auf einen Berg oder eine Leiter klettern. Vorsilbe: ein-, an-, zurück-, be- → Lösung: be-
+  - Nr. 58: Welche Vorsilbe passt? „___fahren“ heißt: vom Bahnhof losfahren. Vorsilbe: aus-, ab-, mit-, zurück- → Lösung: ab-
+  - Nr. 59: Welche Vorsilbe passt? „___packen“ heißt: etwas in die Tasche oder in Papier legen. Vorsilbe: aus-, ver-, ein-, miss- → Lösung: ein-
+  - Nr. 60: Welche Vorsilbe passt? „___fahren“ heißt: zusammen mit anderen im selben Bus oder Auto fahren. Vorsilbe: an-, mit-, zer-, ab- → Lösung: mit-
+  - Nr. 61: Welche Vorsilbe passt? „___lesen“ heißt: etwas in einem Buch suchen, weil du es wissen willst. Vorsilbe: nach-, vor-, ein-, ab- → Lösung: nach-
+  - Nr. 62: Welche Vorsilbe passt? „___verstehen“ heißt: etwas falsch auffassen. Vorsilbe: aus-, miss-, ver-, vor- → Lösung: miss-
+  - Nr. 63: Welche Vorsilbe passt? „___packen“ heißt: ein Geschenk von seinem Papier befreien. Vorsilbe: vor-, aus-, ein-, auf- → Lösung: aus-
+  - Nr. 64: Welche Vorsilbe passt? „___stehen“ heißt: in einer Schlange warten. Vorsilbe: be-, an-, zer-, auf- → Lösung: an-
+  - Nr. 65: Welche Vorsilbe passt? „___kommen“ heißt: jemanden begleiten. Vorsilbe: mit-, zurück-, ab-, miss- → Lösung: mit-
+  - Nr. 66: Welche Vorsilbe passt? „___laufen“ heißt: von zu Hause fortrennen. Vorsilbe: ver-, ein-, zer-, ent- → Lösung: ent-
+  - Nr. 67: Welche Vorsilbe passt? „___schreiben“ heißt: einen Text, der schon da ist, in dein Heft übertragen. Vorsilbe: be-, ab-, ver-, mit- → Lösung: ab-
 
 ### Aufgabe vorsilbe-satz
 

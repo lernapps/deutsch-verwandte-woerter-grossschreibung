@@ -60,7 +60,7 @@ Interaktiv: Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier m
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Wort zehnmal hintereinander abschreiben. – Abschreiben ohne Nachdenken trainiert die Probe nicht.
   - ✓ Die Fehlerart erkennen und die Probe üben. – So kannst du auch andere Wörter mit derselben Art prüfen.
-  - ✗ Den Fehler vergessen. – Dann kommt er wieder.
+  - ✗ Nur das eine Wort auswendig lernen. – Dann hilft es dir bei anderen Wörtern mit derselben Fehlerart nicht.
 - Lösung: Die Fehlerart erkennen und die Probe üben.
 - Erklärung: Die Kartei ordnet nach der Art des Fehlers.
 - Link: [../?via=tutor#warum](../?via=tutor#warum)

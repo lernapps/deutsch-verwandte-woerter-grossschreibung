@@ -57,7 +57,7 @@ Welcher Buchstabe entscheidet?:
 
 **Merke: Merke**
 
-Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule).
+Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so weiter. Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule).
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
@@ -97,73 +97,73 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** Umlaute (�
   - F2: die gebeugte Form gesucht
 - Link zu Nummer n: `../?ordnen=n&via=tutor#ordnen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Buch, Bär, Besen, Bürste, Banane → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 2: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schule, Schaf, Schiff, Schrank, Schuh → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 3: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Öl, Obst, Ohr, Oma, Ofen → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 4: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stern, Stall, Stein, Stuhl, Stadt → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 5: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Haus, Hals, Hase, Hahn, Hafen → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 6: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bank, Ball, Baum, Bach, Bahn → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 7: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Affe, Apfel, Ast, Arm, Ameise → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 8: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zebra, Zelt, Zug, Zahn, Zaun → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 9: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bank, Ball, Bahn, Baum, Bach → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 10: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ameise, Ast, Affe, Arm, Apfel → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 11: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Obst, Öl, Oma, Ohr, Ofen → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 12: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schiff, Schaf, Schuh, Schule, Schrank → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 13: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zug, Zaun, Zahn, Zebra, Zelt → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 14: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Banane, Bär, Besen, Bürste, Buch → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 15: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stern, Stall, Stadt, Stein, Stuhl → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 16: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hafen, Hase, Hals, Hahn, Haus → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 17: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zaun, Zug, Zahn, Zelt, Zebra → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 18: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Haus, Hals, Hafen, Hase, Hahn → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 19: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ofen, Ohr, Obst, Öl, Oma → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 20: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Besen, Buch, Bürste, Bär, Banane → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 21: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schiff, Schule, Schrank, Schuh, Schaf → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 22: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Arm, Ameise, Apfel, Affe, Ast → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 23: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bank, Baum, Bahn, Ball, Bach → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 24: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stein, Stuhl, Stadt, Stall, Stern → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 25: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Banane, Bürste, Bär, Buch, Besen → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 26: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schuh, Schaf, Schrank, Schiff, Schule → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 27: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stein, Stuhl, Stall, Stadt, Stern → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 28: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Obst, Ohr, Oma, Öl, Ofen → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 29: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hafen, Haus, Hahn, Hals, Hase → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 30: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Apfel, Arm, Affe, Ast, Ameise → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 31: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ball, Bach, Bank, Bahn, Baum → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 32: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zahn, Zelt, Zebra, Zug, Zaun → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 33: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ball, Bach, Bank, Baum, Bahn → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 34: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stuhl, Stadt, Stern, Stein, Stall → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 35: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ohr, Obst, Ofen, Oma, Öl → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 36: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zaun, Zelt, Zug, Zahn, Zebra → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 37: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Buch, Besen, Bürste, Bär, Banane → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 38: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schrank, Schule, Schuh, Schaf, Schiff → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 39: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hase, Haus, Hafen, Hals, Hahn → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 40: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ast, Affe, Arm, Apfel, Ameise → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 41: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zahn, Zebra, Zelt, Zaun, Zug → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 42: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Affe, Ameise, Arm, Ast, Apfel → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 43: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bürste, Besen, Bär, Banane, Buch → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 44: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bahn, Baum, Bank, Bach, Ball → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 45: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Obst, Ofen, Oma, Ohr, Öl → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 46: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schaf, Schrank, Schiff, Schule, Schuh → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 47: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stuhl, Stall, Stein, Stern, Stadt → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 48: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hase, Hafen, Haus, Hals, Hahn → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 49: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Arm, Apfel, Affe, Ast, Ameise → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 50: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schiff, Schule, Schuh, Schaf, Schrank → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 51: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ball, Bank, Bahn, Bach, Baum → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 52: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ofen, Öl, Oma, Ohr, Obst → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 53: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stuhl, Stern, Stall, Stadt, Stein → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 54: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zelt, Zahn, Zug, Zebra, Zaun → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 55: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Affe, Apfel, Ameise, Ast, Arm → Lösung: Affe, Ameise, Apfel, Arm, Ast
-  - Nr. 56: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hals, Hase, Haus, Hafen, Hahn → Lösung: Hafen, Hahn, Hals, Hase, Haus
-  - Nr. 57: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Oma, Öl, Obst, Ofen, Ohr → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 58: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schaf, Schule, Schrank, Schuh, Schiff → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 59: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bahn, Bach, Ball, Baum, Bank → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 60: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bürste, Buch, Bär, Besen, Banane → Lösung: Banane, Bär, Besen, Buch, Bürste
-  - Nr. 61: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zelt, Zebra, Zaun, Zug, Zahn → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 62: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stuhl, Stadt, Stein, Stern, Stall → Lösung: Stadt, Stall, Stein, Stern, Stuhl
-  - Nr. 63: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ohr, Öl, Oma, Ofen, Obst → Lösung: Obst, Ofen, Ohr, Öl, Oma
-  - Nr. 64: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bahn, Ball, Bank, Bach, Baum → Lösung: Bach, Bahn, Ball, Bank, Baum
-  - Nr. 65: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schiff, Schule, Schuh, Schrank, Schaf → Lösung: Schaf, Schiff, Schrank, Schuh, Schule
-  - Nr. 66: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zelt, Zug, Zaun, Zebra, Zahn → Lösung: Zahn, Zaun, Zebra, Zelt, Zug
-  - Nr. 67: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stern, Stadt, Stall, Stein, Stuhl → Lösung: Stadt, Stall, Stein, Stern, Stuhl
+  - Nr. 1: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Obst, Öl, Oma, Ohr, Ofen → Lösung: Obst, Ofen (2. Buchstabe entscheidet), Ohr (2. Buchstabe entscheidet), Öl (2. Buchstabe entscheidet), Oma (2. Buchstabe entscheidet)
+  - Nr. 2: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Rose, Rost, Roller, Robbe, Rohr → Lösung: Robbe, Rohr (3. Buchstabe entscheidet), Roller (3. Buchstabe entscheidet), Rose (3. Buchstabe entscheidet), Rost (4. Buchstabe entscheidet)
+  - Nr. 3: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zug, Zaun, Zelt, Zahn, Zebra → Lösung: Zahn, Zaun (3. Buchstabe entscheidet), Zebra (2. Buchstabe entscheidet), Zelt (3. Buchstabe entscheidet), Zug (2. Buchstabe entscheidet)
+  - Nr. 4: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stern, Stall, Stein, Stuhl, Stadt → Lösung: Stadt, Stall (4. Buchstabe entscheidet), Stein (3. Buchstabe entscheidet), Stern (4. Buchstabe entscheidet), Stuhl (3. Buchstabe entscheidet)
+  - Nr. 5: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Tasse, Tasche, Tanne, Tal, Tante → Lösung: Tal, Tanne (3. Buchstabe entscheidet), Tante (4. Buchstabe entscheidet), Tasche (3. Buchstabe entscheidet), Tasse (4. Buchstabe entscheidet)
+  - Nr. 6: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schaf, Schuh, Schule, Schiff, Schrank → Lösung: Schaf, Schiff (4. Buchstabe entscheidet), Schrank (4. Buchstabe entscheidet), Schuh (4. Buchstabe entscheidet), Schule (5. Buchstabe entscheidet)
+  - Nr. 7: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Kerze, Kern, Kerl, Keller, Kessel → Lösung: Keller, Kerl (3. Buchstabe entscheidet), Kern (4. Buchstabe entscheidet), Kerze (4. Buchstabe entscheidet), Kessel (3. Buchstabe entscheidet)
+  - Nr. 8: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ball, Bach, Baum, Bahn, Bank → Lösung: Bach, Bahn (3. Buchstabe entscheidet), Ball (3. Buchstabe entscheidet), Bank (3. Buchstabe entscheidet), Baum (3. Buchstabe entscheidet)
+  - Nr. 9: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Blei, Blume, Block, Blatt, Blick → Lösung: Blatt, Blei (3. Buchstabe entscheidet), Blick (3. Buchstabe entscheidet), Block (3. Buchstabe entscheidet), Blume (3. Buchstabe entscheidet)
+  - Nr. 10: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Mantel, Maus, Mais, Magen, Maler → Lösung: Magen, Mais (3. Buchstabe entscheidet), Maler (3. Buchstabe entscheidet), Mantel (3. Buchstabe entscheidet), Maus (3. Buchstabe entscheidet)
+  - Nr. 11: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Buch, Bär, Besen, Bürste, Banane → Lösung: Banane, Bär (3. Buchstabe entscheidet), Besen (2. Buchstabe entscheidet), Buch (2. Buchstabe entscheidet), Bürste (3. Buchstabe entscheidet)
+  - Nr. 12: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hafen, Haus, Hals, Hase, Hahn → Lösung: Hafen, Hahn (3. Buchstabe entscheidet), Hals (3. Buchstabe entscheidet), Hase (3. Buchstabe entscheidet), Haus (3. Buchstabe entscheidet)
+  - Nr. 13: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Affe, Ast, Arm, Apfel, Ameise → Lösung: Affe, Ameise (2. Buchstabe entscheidet), Apfel (2. Buchstabe entscheidet), Arm (2. Buchstabe entscheidet), Ast (2. Buchstabe entscheidet)
+  - Nr. 14: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hut, Huhn, Hupe, Hummel, Hund → Lösung: Huhn, Hummel (3. Buchstabe entscheidet), Hund (3. Buchstabe entscheidet), Hupe (3. Buchstabe entscheidet), Hut (3. Buchstabe entscheidet)
+  - Nr. 15: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bank, Baum, Bach, Bahn, Ball → Lösung: Bach, Bahn (3. Buchstabe entscheidet), Ball (3. Buchstabe entscheidet), Bank (3. Buchstabe entscheidet), Baum (3. Buchstabe entscheidet)
+  - Nr. 16: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Roller, Rose, Rohr, Robbe, Rost → Lösung: Robbe, Rohr (3. Buchstabe entscheidet), Roller (3. Buchstabe entscheidet), Rose (3. Buchstabe entscheidet), Rost (4. Buchstabe entscheidet)
+  - Nr. 17: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stern, Stall, Stein, Stadt, Stuhl → Lösung: Stadt, Stall (4. Buchstabe entscheidet), Stein (3. Buchstabe entscheidet), Stern (4. Buchstabe entscheidet), Stuhl (3. Buchstabe entscheidet)
+  - Nr. 18: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Tasse, Tasche, Tante, Tanne, Tal → Lösung: Tal, Tanne (3. Buchstabe entscheidet), Tante (4. Buchstabe entscheidet), Tasche (3. Buchstabe entscheidet), Tasse (4. Buchstabe entscheidet)
+  - Nr. 19: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hut, Hummel, Hund, Huhn, Hupe → Lösung: Huhn, Hummel (3. Buchstabe entscheidet), Hund (3. Buchstabe entscheidet), Hupe (3. Buchstabe entscheidet), Hut (3. Buchstabe entscheidet)
+  - Nr. 20: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Arm, Ast, Ameise, Affe, Apfel → Lösung: Affe, Ameise (2. Buchstabe entscheidet), Apfel (2. Buchstabe entscheidet), Arm (2. Buchstabe entscheidet), Ast (2. Buchstabe entscheidet)
+  - Nr. 21: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Mantel, Mais, Magen, Maler, Maus → Lösung: Magen, Mais (3. Buchstabe entscheidet), Maler (3. Buchstabe entscheidet), Mantel (3. Buchstabe entscheidet), Maus (3. Buchstabe entscheidet)
+  - Nr. 22: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hahn, Hafen, Hals, Hase, Haus → Lösung: Hafen, Hahn (3. Buchstabe entscheidet), Hals (3. Buchstabe entscheidet), Hase (3. Buchstabe entscheidet), Haus (3. Buchstabe entscheidet)
+  - Nr. 23: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zaun, Zug, Zahn, Zebra, Zelt → Lösung: Zahn, Zaun (3. Buchstabe entscheidet), Zebra (2. Buchstabe entscheidet), Zelt (3. Buchstabe entscheidet), Zug (2. Buchstabe entscheidet)
+  - Nr. 24: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Keller, Kern, Kessel, Kerze, Kerl → Lösung: Keller, Kerl (3. Buchstabe entscheidet), Kern (4. Buchstabe entscheidet), Kerze (4. Buchstabe entscheidet), Kessel (3. Buchstabe entscheidet)
+  - Nr. 25: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ofen, Ohr, Öl, Obst, Oma → Lösung: Obst, Ofen (2. Buchstabe entscheidet), Ohr (2. Buchstabe entscheidet), Öl (2. Buchstabe entscheidet), Oma (2. Buchstabe entscheidet)
+  - Nr. 26: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Blume, Blei, Block, Blick, Blatt → Lösung: Blatt, Blei (3. Buchstabe entscheidet), Blick (3. Buchstabe entscheidet), Block (3. Buchstabe entscheidet), Blume (3. Buchstabe entscheidet)
+  - Nr. 27: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Besen, Banane, Bär, Bürste, Buch → Lösung: Banane, Bär (3. Buchstabe entscheidet), Besen (2. Buchstabe entscheidet), Buch (2. Buchstabe entscheidet), Bürste (3. Buchstabe entscheidet)
+  - Nr. 28: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schaf, Schiff, Schrank, Schule, Schuh → Lösung: Schaf, Schiff (4. Buchstabe entscheidet), Schrank (4. Buchstabe entscheidet), Schuh (4. Buchstabe entscheidet), Schule (5. Buchstabe entscheidet)
+  - Nr. 29: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zelt, Zaun, Zahn, Zebra, Zug → Lösung: Zahn, Zaun (3. Buchstabe entscheidet), Zebra (2. Buchstabe entscheidet), Zelt (3. Buchstabe entscheidet), Zug (2. Buchstabe entscheidet)
+  - Nr. 30: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hut, Hupe, Huhn, Hund, Hummel → Lösung: Huhn, Hummel (3. Buchstabe entscheidet), Hund (3. Buchstabe entscheidet), Hupe (3. Buchstabe entscheidet), Hut (3. Buchstabe entscheidet)
+  - Nr. 31: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ball, Bach, Bank, Bahn, Baum → Lösung: Bach, Bahn (3. Buchstabe entscheidet), Ball (3. Buchstabe entscheidet), Bank (3. Buchstabe entscheidet), Baum (3. Buchstabe entscheidet)
+  - Nr. 32: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Tal, Tante, Tasche, Tanne, Tasse → Lösung: Tal, Tanne (3. Buchstabe entscheidet), Tante (4. Buchstabe entscheidet), Tasche (3. Buchstabe entscheidet), Tasse (4. Buchstabe entscheidet)
+  - Nr. 33: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Blume, Blick, Blei, Blatt, Block → Lösung: Blatt, Blei (3. Buchstabe entscheidet), Blick (3. Buchstabe entscheidet), Block (3. Buchstabe entscheidet), Blume (3. Buchstabe entscheidet)
+  - Nr. 34: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schuh, Schiff, Schaf, Schrank, Schule → Lösung: Schaf, Schiff (4. Buchstabe entscheidet), Schrank (4. Buchstabe entscheidet), Schuh (4. Buchstabe entscheidet), Schule (5. Buchstabe entscheidet)
+  - Nr. 35: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Roller, Rost, Rohr, Robbe, Rose → Lösung: Robbe, Rohr (3. Buchstabe entscheidet), Roller (3. Buchstabe entscheidet), Rose (3. Buchstabe entscheidet), Rost (4. Buchstabe entscheidet)
+  - Nr. 36: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Maus, Mantel, Mais, Magen, Maler → Lösung: Magen, Mais (3. Buchstabe entscheidet), Maler (3. Buchstabe entscheidet), Mantel (3. Buchstabe entscheidet), Maus (3. Buchstabe entscheidet)
+  - Nr. 37: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Buch, Besen, Bürste, Bär, Banane → Lösung: Banane, Bär (3. Buchstabe entscheidet), Besen (2. Buchstabe entscheidet), Buch (2. Buchstabe entscheidet), Bürste (3. Buchstabe entscheidet)
+  - Nr. 38: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hahn, Hase, Hals, Haus, Hafen → Lösung: Hafen, Hahn (3. Buchstabe entscheidet), Hals (3. Buchstabe entscheidet), Hase (3. Buchstabe entscheidet), Haus (3. Buchstabe entscheidet)
+  - Nr. 39: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Kerze, Kerl, Kessel, Kern, Keller → Lösung: Keller, Kerl (3. Buchstabe entscheidet), Kern (4. Buchstabe entscheidet), Kerze (4. Buchstabe entscheidet), Kessel (3. Buchstabe entscheidet)
+  - Nr. 40: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ast, Affe, Arm, Apfel, Ameise → Lösung: Affe, Ameise (2. Buchstabe entscheidet), Apfel (2. Buchstabe entscheidet), Arm (2. Buchstabe entscheidet), Ast (2. Buchstabe entscheidet)
+  - Nr. 41: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stein, Stuhl, Stadt, Stern, Stall → Lösung: Stadt, Stall (4. Buchstabe entscheidet), Stein (3. Buchstabe entscheidet), Stern (4. Buchstabe entscheidet), Stuhl (3. Buchstabe entscheidet)
+  - Nr. 42: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Öl, Ohr, Oma, Obst, Ofen → Lösung: Obst, Ofen (2. Buchstabe entscheidet), Ohr (2. Buchstabe entscheidet), Öl (2. Buchstabe entscheidet), Oma (2. Buchstabe entscheidet)
+  - Nr. 43: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Roller, Robbe, Rose, Rohr, Rost → Lösung: Robbe, Rohr (3. Buchstabe entscheidet), Roller (3. Buchstabe entscheidet), Rose (3. Buchstabe entscheidet), Rost (4. Buchstabe entscheidet)
+  - Nr. 44: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stein, Stall, Stern, Stadt, Stuhl → Lösung: Stadt, Stall (4. Buchstabe entscheidet), Stein (3. Buchstabe entscheidet), Stern (4. Buchstabe entscheidet), Stuhl (3. Buchstabe entscheidet)
+  - Nr. 45: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Maus, Maler, Magen, Mantel, Mais → Lösung: Magen, Mais (3. Buchstabe entscheidet), Maler (3. Buchstabe entscheidet), Mantel (3. Buchstabe entscheidet), Maus (3. Buchstabe entscheidet)
+  - Nr. 46: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zaun, Zebra, Zelt, Zug, Zahn → Lösung: Zahn, Zaun (3. Buchstabe entscheidet), Zebra (2. Buchstabe entscheidet), Zelt (3. Buchstabe entscheidet), Zug (2. Buchstabe entscheidet)
+  - Nr. 47: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Kerl, Keller, Kessel, Kerze, Kern → Lösung: Keller, Kerl (3. Buchstabe entscheidet), Kern (4. Buchstabe entscheidet), Kerze (4. Buchstabe entscheidet), Kessel (3. Buchstabe entscheidet)
+  - Nr. 48: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Blume, Blatt, Block, Blei, Blick → Lösung: Blatt, Blei (3. Buchstabe entscheidet), Blick (3. Buchstabe entscheidet), Block (3. Buchstabe entscheidet), Blume (3. Buchstabe entscheidet)
+  - Nr. 49: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Baum, Bach, Bank, Ball, Bahn → Lösung: Bach, Bahn (3. Buchstabe entscheidet), Ball (3. Buchstabe entscheidet), Bank (3. Buchstabe entscheidet), Baum (3. Buchstabe entscheidet)
+  - Nr. 50: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Besen, Banane, Bär, Buch, Bürste → Lösung: Banane, Bär (3. Buchstabe entscheidet), Besen (2. Buchstabe entscheidet), Buch (2. Buchstabe entscheidet), Bürste (3. Buchstabe entscheidet)
+  - Nr. 51: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Tante, Tanne, Tasche, Tasse, Tal → Lösung: Tal, Tanne (3. Buchstabe entscheidet), Tante (4. Buchstabe entscheidet), Tasche (3. Buchstabe entscheidet), Tasse (4. Buchstabe entscheidet)
+  - Nr. 52: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Schuh, Schaf, Schrank, Schiff, Schule → Lösung: Schaf, Schiff (4. Buchstabe entscheidet), Schrank (4. Buchstabe entscheidet), Schuh (4. Buchstabe entscheidet), Schule (5. Buchstabe entscheidet)
+  - Nr. 53: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ofen, Öl, Oma, Ohr, Obst → Lösung: Obst, Ofen (2. Buchstabe entscheidet), Ohr (2. Buchstabe entscheidet), Öl (2. Buchstabe entscheidet), Oma (2. Buchstabe entscheidet)
+  - Nr. 54: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Apfel, Ast, Affe, Ameise, Arm → Lösung: Affe, Ameise (2. Buchstabe entscheidet), Apfel (2. Buchstabe entscheidet), Arm (2. Buchstabe entscheidet), Ast (2. Buchstabe entscheidet)
+  - Nr. 55: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hafen, Hahn, Hase, Hals, Haus → Lösung: Hafen, Hahn (3. Buchstabe entscheidet), Hals (3. Buchstabe entscheidet), Hase (3. Buchstabe entscheidet), Haus (3. Buchstabe entscheidet)
+  - Nr. 56: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hupe, Hund, Hummel, Huhn, Hut → Lösung: Huhn, Hummel (3. Buchstabe entscheidet), Hund (3. Buchstabe entscheidet), Hupe (3. Buchstabe entscheidet), Hut (3. Buchstabe entscheidet)
+  - Nr. 57: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Tanne, Tasche, Tante, Tasse, Tal → Lösung: Tal, Tanne (3. Buchstabe entscheidet), Tante (4. Buchstabe entscheidet), Tasche (3. Buchstabe entscheidet), Tasse (4. Buchstabe entscheidet)
+  - Nr. 58: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Stuhl, Stall, Stern, Stadt, Stein → Lösung: Stadt, Stall (4. Buchstabe entscheidet), Stein (3. Buchstabe entscheidet), Stern (4. Buchstabe entscheidet), Stuhl (3. Buchstabe entscheidet)
+  - Nr. 59: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hupe, Huhn, Hund, Hut, Hummel → Lösung: Huhn, Hummel (3. Buchstabe entscheidet), Hund (3. Buchstabe entscheidet), Hupe (3. Buchstabe entscheidet), Hut (3. Buchstabe entscheidet)
+  - Nr. 60: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Rost, Rose, Robbe, Rohr, Roller → Lösung: Robbe, Rohr (3. Buchstabe entscheidet), Roller (3. Buchstabe entscheidet), Rose (3. Buchstabe entscheidet), Rost (4. Buchstabe entscheidet)
+  - Nr. 61: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Block, Blick, Blume, Blatt, Blei → Lösung: Blatt, Blei (3. Buchstabe entscheidet), Blick (3. Buchstabe entscheidet), Block (3. Buchstabe entscheidet), Blume (3. Buchstabe entscheidet)
+  - Nr. 62: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Bürste, Buch, Bär, Besen, Banane → Lösung: Banane, Bär (3. Buchstabe entscheidet), Besen (2. Buchstabe entscheidet), Buch (2. Buchstabe entscheidet), Bürste (3. Buchstabe entscheidet)
+  - Nr. 63: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Ohr, Ofen, Obst, Öl, Oma → Lösung: Obst, Ofen (2. Buchstabe entscheidet), Ohr (2. Buchstabe entscheidet), Öl (2. Buchstabe entscheidet), Oma (2. Buchstabe entscheidet)
+  - Nr. 64: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Apfel, Ameise, Arm, Ast, Affe → Lösung: Affe, Ameise (2. Buchstabe entscheidet), Apfel (2. Buchstabe entscheidet), Arm (2. Buchstabe entscheidet), Ast (2. Buchstabe entscheidet)
+  - Nr. 65: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Zelt, Zug, Zahn, Zebra, Zaun → Lösung: Zahn, Zaun (3. Buchstabe entscheidet), Zebra (2. Buchstabe entscheidet), Zelt (3. Buchstabe entscheidet), Zug (2. Buchstabe entscheidet)
+  - Nr. 66: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Hahn, Hals, Haus, Hafen, Hase → Lösung: Hafen, Hahn (3. Buchstabe entscheidet), Hals (3. Buchstabe entscheidet), Hase (3. Buchstabe entscheidet), Haus (3. Buchstabe entscheidet)
+  - Nr. 67: Tipp die Wörter in der Reihenfolge an, in der sie im Wörterbuch stehen. Kessel, Kerze, Kern, Keller, Kerl → Lösung: Keller, Kerl (3. Buchstabe entscheidet), Kern (4. Buchstabe entscheidet), Kerze (4. Buchstabe entscheidet), Kessel (3. Buchstabe entscheidet)
 
 ### Aufgabe vier
 

@@ -101,7 +101,7 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
   - F2: Artikel vom Bestimmungswort genommen
 - Link zu Nummer n: `../?stamm-tippen=n&via=tutor#stamm-tippen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Tipp alle Buchstaben an, die zum Stamm von „einhändig“ gehören. Das Wort gehört zur Familie von „Hand“. → Lösung: händ
+  - Nr. 1: Tipp alle Buchstaben an, die zum Stamm von „behandeln“ gehören. Das Wort gehört zur Familie von „Hand“. → Lösung: hand
   - Nr. 2: Tipp alle Buchstaben an, die zum Stamm von „Sicherung“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: Sicher
   - Nr. 3: Tipp alle Buchstaben an, die zum Stamm von „Vorfahrt“ gehören. Das Wort gehört zur Familie von „fahren“. → Lösung: fahr
   - Nr. 4: Tipp alle Buchstaben an, die zum Stamm von „Bäcker“ gehören. Das Wort gehört zur Familie von „backen“. → Lösung: Bäck
@@ -115,7 +115,7 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
   - Nr. 12: Tipp alle Buchstaben an, die zum Stamm von „absichern“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: sicher
   - Nr. 13: Tipp alle Buchstaben an, die zum Stamm von „Absicherung“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: sicher
   - Nr. 14: Tipp alle Buchstaben an, die zum Stamm von „sichern“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: sicher
-  - Nr. 15: Tipp alle Buchstaben an, die zum Stamm von „zahlreich“ gehören. Das Wort gehört zur Familie von „Zahl“. → Lösung: zahl
+  - Nr. 15: Tipp alle Buchstaben an, die zum Stamm von „zahllos“ gehören. Das Wort gehört zur Familie von „Zahl“. → Lösung: zahl
   - Nr. 16: Tipp alle Buchstaben an, die zum Stamm von „Unsicherheit“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: sicher
   - Nr. 17: Tipp alle Buchstaben an, die zum Stamm von „Landschaft“ gehören. Das Wort gehört zur Familie von „Land“. → Lösung: Land
   - Nr. 18: Tipp alle Buchstaben an, die zum Stamm von „versichern“ gehören. Das Wort gehört zur Familie von „sicher“. → Lösung: sicher

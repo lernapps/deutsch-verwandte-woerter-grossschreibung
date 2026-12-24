@@ -54,7 +54,7 @@ Welche Wortart macht die Nachsilbe?:
 - -heit, -keit, -ung | Nomen | Freiheit, Heiterkeit, Meinung
 - -schaft, -nis | Nomen | Freundschaft, Zeugnis
 - -lich, -ig, -isch | Adjektiv | freundlich, sonnig, kindisch
-- -bar, -los, -reich | Adjektiv | essbar, sorglos, zahlreich
+- -bar, -los | Adjektiv | essbar, sorglos
 - -chen | Nomen | Händchen
 - -igen, -ieren, -eln | Verb | reinigen, halbieren, lächeln
 
@@ -66,7 +66,7 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 
 **Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.
 
-**Gegenbeispiel:** „Der Teich“ endet nicht mit der Nachsilbe „-ich“: Ohne „ich“ bleibt kein Stamm übrig.
+**Gegenbeispiel:** „Der Fisch“ hat nicht die Nachsilbe „-isch“: Ohne „isch“ bleibt kein Stamm übrig.
 
 **Typischer Fehler:** „die freundschaft“ klein schreiben.
 

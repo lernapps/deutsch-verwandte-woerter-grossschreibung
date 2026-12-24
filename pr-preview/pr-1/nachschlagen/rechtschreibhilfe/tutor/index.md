@@ -83,8 +83,8 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, sie findet alle Fehler. – Sie kennt Wörter, aber nicht immer die Bedeutung im Satz.
-  - ✓ Nein, echte Wörter an der falschen Stelle übersieht sie leicht. – „Das Buch ist auf das Sofa“ gibt es als Wörter, ist aber falsch.
-  - ✗ Ja, wenn man langsam tippt. – Wie schnell du tippst, ändert nichts daran, was die Hilfe prüft.
+  - ✓ Nein, echte Wörter an der falschen Stelle übersieht sie leicht. – In „Wir sind seid gestern hier“ gibt es jedes Wort, aber „seid“ ist falsch.
+  - ✗ Ja, wenn alle Nomen groß sind. – Auch dann kann ein falsches, aber echtes Wort im Satz stehen.
 - Lösung: Nein, echte Wörter an der falschen Stelle übersieht sie leicht.
 - Erklärung: Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes.
 - Link: [../?via=tutor#alles](../?via=tutor#alles)
@@ -99,14 +99,22 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
   - F2: die gebeugte Form gesucht
 - Link zu Nummer n: `../?hilfe=n&via=tutor#hilfe`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Wir fahren ans Mehr und bauen Burgen. → Lösung: Mehr
-  - Nr. 2: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Wahl ist das gröste Tier im Meer. → Lösung: Wahl
-  - Nr. 3: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Koch probiert die Suppe und saltz sie noch mahl. → Lösung: mahl.
-  - Nr. 4: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Oma bäckt einen Kuchen mit fiel Sahne. → Lösung: fiel
-  - Nr. 5: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Ich glaube, das der Zug pünktlich ist. → Lösung: das
-  - Nr. 6: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Er ist mit dem Rat zur Schule gefahren. → Lösung: Rat
-  - Nr. 7: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Katze schläft auf das Sofa. → Lösung: das
-  - Nr. 8: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Mein Bruder wahr gestern im Zoo. → Lösung: wahr
+  - Nr. 1: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Heute sind Meer Kinder da als gestern. → Lösung: Meer
+  - Nr. 2: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Mein Bruder wahr gestern im Zoo. → Lösung: wahr
+  - Nr. 3: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Wahl ist das gröste Tier im Meer. → Lösung: Wahl
+  - Nr. 4: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Leider ist mein Stift lehr. → Lösung: lehr.
+  - Nr. 5: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Lehre Flasche steht auf dem Tisch. → Lösung: Lehre
+  - Nr. 6: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Mein Onkel hat fiel Geduld. → Lösung: fiel
+  - Nr. 7: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Ente schwimmt auf dem Mehr. → Lösung: Mehr.
+  - Nr. 8: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Ihr seit schon lange Freunde. → Lösung: seit
+  - Nr. 9: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Der Koch probiert die Suppe und saltz sie noch mahl. → Lösung: mahl.
+  - Nr. 10: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Er ist mit dem Rat zur Schule gefahren. → Lösung: Rat
+  - Nr. 11: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Oma backt einen Kuchen mit fiel Sahne. → Lösung: fiel
+  - Nr. 12: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Er wartet hir seid einer Stunde. → Lösung: seid
+  - Nr. 13: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Wir fahren ans Mehr und bauen Burgen. → Lösung: Mehr
+  - Nr. 14: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Ich glaube, das der Zug pünktlich ist. → Lösung: das
+  - Nr. 15: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Die Katze ist seid gestern weg. → Lösung: seid
+  - Nr. 16: Die Rechtschreibhilfe unterstreicht nur Wörter, die es nicht gibt (mit einer Wellenlinie, falls welche da sind). Tipp die Fehler an, die sie übersehen hat: Wörter, die es gibt, hier aber falsch sind. Sie liest das Buch zum dritten Mahl. → Lösung: Mahl.
 
 ### Aufgabe uebersehen
 
@@ -135,7 +143,7 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 
 ### Aufgabe nachschlagen
 
-- Aufgabe: Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf.
+- Aufgabe: Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Hast du kein Wörterbuch, nimm diesen Eintrag: „Kür|bis, der; die Kür|bis|se“, Leitwörter „Kur“ und „Kuss“, und erkläre, was er dir sagt. Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Du hast die Grundform gesucht. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
