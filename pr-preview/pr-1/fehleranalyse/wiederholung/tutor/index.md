@@ -56,6 +56,8 @@ Sechs Wege zur richtigen Schreibung.:
 
 - Aufgabe `probe-waehlen` (unten)
 
+- Aufgabe `proben-erklaeren` (unten)
+
 ### Aufgabe probe-waehlen
 
 - Aufgabe: Wie prüfst du das g in „Zwerg“?
@@ -67,3 +69,14 @@ Sechs Wege zur richtigen Schreibung.:
 - Lösung: Verlängern: die Zwerge
 - Erklärung: Am Wortende hilft das Verlängern.
 - Link: [../?via=tutor#probe-waehlen](../?via=tutor#probe-waehlen)
+
+### Aufgabe proben-erklaeren
+
+- Aufgabe: Erkläre einem anderen Kind in zwei Sätzen, welche Probe bei „Hände“ hilft und warum.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du nennst das Ableiten und das verwandte Wort „Hand“. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P2 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: „Hände“ schreibe ich mit ä, weil „Hand“ ein a hat. Das ist die Probe Ableiten.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#proben-erklaeren](../?via=tutor#proben-erklaeren)

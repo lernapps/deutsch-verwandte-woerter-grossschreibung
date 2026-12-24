@@ -69,9 +69,9 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
 
 ### Übung
 
-- Aufgabe `artikelantippen` (unten)
-
 - Aufgabe `als-nomen` (unten)
+
+- Aufgabe `artikelantippen` (unten)
 
 - Aufgabe `neues` (unten)
 
@@ -88,6 +88,19 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
 - Lösung: Ich setze „die“ davor: die Milch.
 - Erklärung: Die Artikelprobe findet Nomen auch ohne Artikel.
 - Link: [../?via=tutor#versteckt](../?via=tutor#versteckt)
+
+### Aufgabe als-nomen
+
+- Aufgabe: In welchen Sätzen steht ein Verb als Nomen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das Lesen macht Spaß. – „das“ davor: das laute Lesen passt.
+  - ✗ Wir lesen ein Buch. – „lesen“ sagt, was wir tun.
+  - ✓ Ich höre ein Summen. – „ein“ davor: ein leises Summen.
+  - ✗ Das Buch, das ich lese, ist neu. – Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.
+- Lösung: Das Lesen macht Spaß.; Ich höre ein Summen.
+- Erklärung: Ein Artikel vor dem Verb macht daraus ein Nomen.
+- Link: [../?via=tutor#als-nomen](../?via=tutor#als-nomen)
 
 ### Aufgabe artikelantippen
 
@@ -114,19 +127,6 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
   - Nr. 13: Tipp alle Wörter an, die man groß schreibt. wir lieben das tanzen und die musik. → Lösung: Wir lieben das Tanzen und die Musik.
   - Nr. 14: Tipp alle Wörter an, die man groß schreibt. beide hören das ticken der uhr. → Lösung: Beide hören das Ticken der Uhr.
   - Nr. 15: Tipp alle Wörter an, die man groß schreibt. tom trinkt gern milch mit honig. → Lösung: Tom trinkt gern Milch mit Honig.
-
-### Aufgabe als-nomen
-
-- Aufgabe: In welchen Sätzen steht ein Verb als Nomen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Lesen macht Spaß. – „das“ davor: das laute Lesen passt.
-  - ✗ Wir lesen ein Buch. – „lesen“ sagt, was wir tun.
-  - ✓ Ich höre ein Summen. – „ein“ davor: ein leises Summen.
-  - ✗ Das Buch, das ich lese, ist neu. – Das zweite „das“ heißt „welches“. „lese“ ist ein Verb.
-- Lösung: Das Lesen macht Spaß.; Ich höre ein Summen.
-- Erklärung: Ein Artikel vor dem Verb macht daraus ein Nomen.
-- Link: [../?via=tutor#als-nomen](../?via=tutor#als-nomen)
 
 ### Aufgabe neues
 

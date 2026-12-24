@@ -53,6 +53,8 @@ Leg deine eigenen Fehlerwörter in die Fächer. Sie bleiben nur auf diesem Gerä
 
 Interaktiv: Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier machen: ein Fach je Fehlerart (Groß oder klein, das oder dass, Wortende, ä oder e, langer Vokal, kurzer Vokal, s-Laut, Merkwort).
 
+- Aufgabe `drei-woerter` (unten)
+
 ### Aufgabe warum
 
 - Aufgabe: Du hast „Hunt“ geschrieben. Was hilft dir für das nächste Mal am meisten?
@@ -64,3 +66,14 @@ Interaktiv: Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier m
 - Lösung: Die Fehlerart erkennen und die Probe üben.
 - Erklärung: Die Kartei ordnet nach der Art des Fehlers.
 - Link: [../?via=tutor#warum](../?via=tutor#warum)
+
+### Aufgabe drei-woerter
+
+- Aufgabe: Such in eigenen Texten drei Fehler. Leg die Wörter richtig geschrieben in die Fächer und erkläre zu einem, welche Probe dir beim nächsten Mal hilft.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Jedes Wort liegt im passenden Fach. Quelle: [/fehleranalyse/fehler-finden/#regel](../../../fehleranalyse/fehler-finden/#regel)
+  - P2 (Inhalt) Die genannte Probe passt zur Fehlerart. Quelle: [/fehleranalyse/fehler-finden/#regel](../../../fehleranalyse/fehler-finden/#regel)
+- Musterantwort: Zum Beispiel: „Wald“ im Fach Wortende. Beim nächsten Mal verlängere ich: die Wälder.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#drei-woerter](../?via=tutor#drei-woerter)

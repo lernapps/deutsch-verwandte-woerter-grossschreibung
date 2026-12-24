@@ -75,9 +75,13 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 
 ### Übung
 
+- Aufgabe `familie-sehen` (unten)
+
 - Aufgabe `stamm-tippen` (unten)
 
 - Aufgabe `stamm-gebaeck` (unten)
+
+- Aufgabe `eigene-staemme` (unten)
 
 ### Aufgabe gleich
 
@@ -90,6 +94,18 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 - Lösung: spiel
 - Erklärung: Der gleiche Teil heißt Wortstamm.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
+
+### Aufgabe familie-sehen
+
+- Aufgabe: In welchem Wort steckt der Stamm „spiel“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Spiegel – „Spiegel“ fängt ähnlich an, aber „spiel“ steckt nicht darin.
+  - ✓ verspielt – ver + spiel + t: Der Stamm ist „spiel“.
+  - ✗ Stiel – Ein Stiel ist ein Griff. Der Stamm „spiel“ fehlt.
+- Lösung: verspielt
+- Erklärung: Der Stamm steht ganz im Wort.
+- Link: [../?via=tutor#familie-sehen](../?via=tutor#familie-sehen)
 
 ### Aufgabe stamm-tippen
 
@@ -169,3 +185,15 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 - Lösung: Bäck
 - Erklärung: Der Stamm „back“ wird hier zu „bäck“.
 - Link: [../?via=tutor#stamm-gebaeck](../?via=tutor#stamm-gebaeck)
+
+### Aufgabe eigene-staemme
+
+- Aufgabe: Wähl einen Stamm, zum Beispiel „lauf“. Schreib drei Wörter mit diesem Stamm auf und unterstreiche auf Papier jedes Mal den Stamm. Erkläre in einem Satz, was sich an einem der Wörter ändert.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Alle drei Wörter haben denselben Stamm. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
+  - P2 (Inhalt) Du hast erklärt, was vor oder hinter dem Stamm steht oder wie er sich ändert. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: laufen, der Läufer, verlaufen. In „Läufer“ wird aus au ein äu, hinten steht -er.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-staemme](../?via=tutor#eigene-staemme)

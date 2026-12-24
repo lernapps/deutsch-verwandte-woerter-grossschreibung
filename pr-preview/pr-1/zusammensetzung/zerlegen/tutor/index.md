@@ -73,9 +73,13 @@ Wie setzen sich diese Wörter zusammen?:
 
 ### Übung
 
+- Aufgabe `zusammen-erkennen` (unten)
+
 - Aufgabe `zerlegen` (unten)
 
 - Aufgabe `grundwort` (unten)
+
+- Aufgabe `eigene-zerlegung` (unten)
 
 ### Aufgabe art-erst
 
@@ -88,6 +92,18 @@ Wie setzen sich diese Wörter zusammen?:
 - Lösung: die
 - Erklärung: Das letzte Wort bestimmt den Artikel.
 - Link: [../?via=tutor#art-erst](../?via=tutor#art-erst)
+
+### Aufgabe zusammen-erkennen
+
+- Aufgabe: Welches Wort besteht aus zwei Wörtern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gartenzaun – Garten + Zaun: zwei Wörter, die es allein gibt.
+  - ✗ Garage – „Garage“ lässt sich nicht in zwei Wörter teilen.
+  - ✗ Gärtner – „-ner“ ist kein Wort, sondern eine Nachsilbe.
+- Lösung: Gartenzaun
+- Erklärung: Beide Teile gibt es auch allein.
+- Link: [../?via=tutor#zusammen-erkennen](../?via=tutor#zusammen-erkennen)
 
 ### Aufgabe zerlegen
 
@@ -133,3 +149,15 @@ Wie setzen sich diese Wörter zusammen?:
 - Lösung: Ein Glasfenster ist ein Fenster, Fensterglas ist Glas.
 - Erklärung: Das Grundwort steht hinten.
 - Link: [../?via=tutor#grundwort](../?via=tutor#grundwort)
+
+### Aufgabe eigene-zerlegung
+
+- Aufgabe: Such in deinem Zimmer zwei Dinge mit zusammengesetzten Namen. Zerlege jedes Wort, schreib die Artikel dazu und erkläre in einem Satz, woher der Artikel kommt.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Jedes Wort ist in zwei Wörter zerlegt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P2 (Inhalt) Der Artikel kommt vom letzten Wort. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: die Schreibtischlampe = der Schreibtisch + die Lampe. Der Artikel „die“ kommt vom Grundwort „Lampe“.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-zerlegung](../?via=tutor#eigene-zerlegung)

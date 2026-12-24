@@ -72,6 +72,8 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 
 ### Übung
 
+- Aufgabe `nachsilbe-finden` (unten)
+
 - Aufgabe `nachsilbe` (unten)
 
 - Aufgabe `bauen` (unten)
@@ -91,6 +93,18 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 - Lösung: Freiheit
 - Erklärung: Die Nachsilbe sagt dir die Wortart.
 - Link: [../?via=tutor#nach-erst](../?via=tutor#nach-erst)
+
+### Aufgabe nachsilbe-finden
+
+- Aufgabe: Welche Nachsilbe steckt in „Freiheit“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ frei – „frei“ ist der Stamm.
+  - ✓ heit – frei + heit: „-heit“ macht ein Nomen.
+  - ✗ eit – Die Nachsilbe beginnt mit h: -heit.
+- Lösung: heit
+- Erklärung: Die Nachsilbe steht hinter dem Stamm.
+- Link: [../?via=tutor#nachsilbe-finden](../?via=tutor#nachsilbe-finden)
 
 ### Aufgabe nachsilbe
 

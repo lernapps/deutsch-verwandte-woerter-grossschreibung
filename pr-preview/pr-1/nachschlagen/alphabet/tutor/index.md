@@ -69,11 +69,15 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 
 ### Übung
 
+- Aufgabe `erster` (unten)
+
 - Aufgabe `ordnen` (unten)
 
 - Aufgabe `vier` (unten)
 
 - Aufgabe `ae` (unten)
+
+- Aufgabe `eigene-ordnung` (unten)
 
 ### Aufgabe zuerst
 
@@ -86,6 +90,18 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 - Lösung: Hahn
 - Erklärung: Vergleiche Buchstabe für Buchstabe.
 - Link: [../?via=tutor#zuerst](../?via=tutor#zuerst)
+
+### Aufgabe erster
+
+- Aufgabe: Welches Wort steht im Wörterbuch zuerst?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nest – N kommt nach M und L.
+  - ✗ Maus – M kommt nach L.
+  - ✓ Löwe – L kommt vor M und N.
+- Lösung: Löwe
+- Erklärung: Zuerst zählt der erste Buchstabe.
+- Link: [../?via=tutor#erster](../?via=tutor#erster)
 
 ### Aufgabe ordnen
 
@@ -184,3 +200,14 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 - Lösung: Zwischen „Ball“ und „Bart“
 - Erklärung: Ä wird beim Ordnen wie a behandelt.
 - Link: [../?via=tutor#ae](../?via=tutor#ae)
+
+### Aufgabe eigene-ordnung
+
+- Aufgabe: Schreib fünf Wörter auf, die alle mit demselben Buchstaben beginnen, und ordne sie. Erkläre bei zwei Nachbarn, welcher Buchstabe entscheidet.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Wörter stehen in der richtigen Reihenfolge. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P2 (Inhalt) Du hast den entscheidenden Buchstaben genannt. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+- Musterantwort: Zum Beispiel: Sack, Saft, Salz, Sand, Sofa. Bei „Saft“ und „Salz“ entscheidet der 3. Buchstabe: f vor l.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-ordnung](../?via=tutor#eigene-ordnung)

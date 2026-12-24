@@ -70,11 +70,13 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 
 ### Übung
 
-- Aufgabe `ableiten` (unten)
-
 - Aufgabe `mit-ae` (unten)
 
+- Aufgabe `ableiten` (unten)
+
 - Aufgabe `heute` (unten)
+
+- Aufgabe `eigene-ableitung` (unten)
 
 ### Aufgabe ae-erst
 
@@ -87,6 +89,21 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 - Lösung: Weil es von „Glas“ kommt.
 - Erklärung: Das verwandte Wort entscheidet.
 - Link: [../?via=tutor#ae-erst](../?via=tutor#ae-erst)
+
+### Aufgabe mit-ae
+
+- Aufgabe: Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gärten – Von „Garten“.
+  - ✓ Bälle – Von „Ball“.
+  - ✗ Fenster – Es gibt kein verwandtes Wort mit a. Du schreibst e.
+  - ✓ Nächte – Von „Nacht“.
+  - ✗ Zettel – Kein verwandtes Wort mit a, du schreibst e.
+  - ✗ Eltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
+- Lösung: Gärten; Bälle; Nächte
+- Erklärung: Gärten, Bälle und Nächte haben ein Wort mit a neben sich.
+- Link: [../?via=tutor#mit-ae](../?via=tutor#mit-ae)
 
 ### Aufgabe ableiten
 
@@ -166,21 +183,6 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
   - Nr. 66: Such ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu. Die ▢le ruft in der Nacht. Welches Wort ist verwandt? (der Ausflug · die Aula · kein verwandtes Wort mit au) Schluss: Eu · Äu → Lösung: Probe: kein verwandtes Wort mit au. Schluss: Eu. Zu Eule gibt es kein Wort mit au, also Eu.
   - Nr. 67: Such ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu. Die B▢me rauschen. Welches Wort ist verwandt? (der Baum · kein verwandtes Wort mit au · der Bauch) Schluss: eu · äu → Lösung: Probe: der Baum. Schluss: äu. Bäume kommt von Baum, also äu.
 
-### Aufgabe mit-ae
-
-- Aufgabe: Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gärten – Von „Garten“.
-  - ✓ Bälle – Von „Ball“.
-  - ✗ Fenster – Es gibt kein verwandtes Wort mit a. Du schreibst e.
-  - ✓ Nächte – Von „Nacht“.
-  - ✗ Zettel – Kein verwandtes Wort mit a, du schreibst e.
-  - ✗ Eltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
-- Lösung: Gärten; Bälle; Nächte
-- Erklärung: Gärten, Bälle und Nächte haben ein Wort mit a neben sich.
-- Link: [../?via=tutor#mit-ae](../?via=tutor#mit-ae)
-
 ### Aufgabe heute
 
 - Aufgabe: Warum schreibt man „heute“ mit eu?
@@ -192,3 +194,15 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 - Lösung: Weil es kein verwandtes Wort mit au gibt.
 - Erklärung: Ableiten hilft nur, wenn es wirklich ein verwandtes Wort gibt.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)
+
+### Aufgabe eigene-ableitung
+
+- Aufgabe: Schreib zwei Wörter mit ä oder äu auf und zu jedem das verwandte Wort mit a oder au. Erkläre in einem Satz, warum man „leise“ oder „neu“ nicht so schreibt.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Zu jedem Wort mit ä oder äu steht ein verwandtes mit a oder au. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P2 (Inhalt) Du hast gesagt, dass es ohne verwandtes Wort bei e, ei oder eu bleibt. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: die Kälte – kalt, die Räume – der Raum. „neu“ hat kein verwandtes Wort mit au.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-ableitung](../?via=tutor#eigene-ableitung)

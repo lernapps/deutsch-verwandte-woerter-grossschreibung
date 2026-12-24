@@ -75,6 +75,8 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 
 ### Übung
 
+- Aufgabe `fehlerart` (unten)
+
 - Aufgabe `finden` (unten)
 
 - Aufgabe `fehlertext` (unten)
@@ -96,6 +98,18 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 - Lösung: Das Verlängern
 - Erklärung: Wer weiß, welche Art Fehler es ist, findet die Probe.
 - Link: [../?via=tutor#art-erst](../?via=tutor#art-erst)
+
+### Aufgabe fehlerart
+
+- Aufgabe: Jemand schreibt „hund“. Welche Fehlerart ist das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wortende – Das d stimmt.
+  - ✓ Groß oder klein – „Hund“ ist ein Nomen.
+  - ✗ s-Laut – Ein s kommt nicht vor.
+- Lösung: Groß oder klein
+- Erklärung: Erst schauen, was anders ist.
+- Link: [../?via=tutor#fehlerart](../?via=tutor#fehlerart)
 
 ### Aufgabe finden
 

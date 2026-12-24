@@ -71,13 +71,15 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 
 ### Übung
 
+- Aufgabe `eintrag` (unten)
+
+- Aufgabe `trennen` (unten)
+
 - Aufgabe `seite` (unten)
 
 - Aufgabe `finden` (unten)
 
-- Aufgabe `eintrag` (unten)
-
-- Aufgabe `trennen` (unten)
+- Aufgabe `eigener-eintrag` (unten)
 
 ### Aufgabe leit
 
@@ -90,6 +92,26 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 - Lösung: Auf dieser Seite
 - Erklärung: Liegt das Wort zwischen den Leitwörtern, steht es auf der Seite.
 - Link: [../?via=tutor#leit](../?via=tutor#leit)
+
+### Aufgabe eintrag
+
+- Aufgabe: Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: das Zeichen | – Trennstelle; die – Artikel; -n – Mehrzahl (die Blumen); Blume – Schreibung
+- Erklärung: So liest man einen Eintrag.
+- Link: [../?via=tutor#eintrag](../?via=tutor#eintrag)
+
+### Aufgabe trennen
+
+- Aufgabe: Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Kat-er – Der Trennstrich steht zwischen Ka und ter.
+  - ✗ K-ater – Ein einzelner Buchstabe wird nicht abgetrennt.
+  - ✓ Ka-ter – Wie im Eintrag.
+- Lösung: Ka-ter
+- Erklärung: Die Trennstellen zeigt das Wörterbuch.
+- Link: [../?via=tutor#trennen](../?via=tutor#trennen)
 
 ### Aufgabe seite
 
@@ -192,22 +214,13 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
   - Nr. 11: Du hast „lief“ gelesen. Aufgeschlagen ist die Seite von „Lampe“ bis „Laus“. Schreib die Grundform und sag, wo du sie findest. → Lösung: laufen: Auf dieser Seite
   - Nr. 12: Du hast „trank“ gelesen. Aufgeschlagen ist die Seite von „Tanne“ bis „Teich“. Schreib die Grundform und sag, wo du sie findest. → Lösung: trinken: Weiter hinten: vorblättern
 
-### Aufgabe eintrag
+### Aufgabe eigener-eintrag
 
-- Aufgabe: Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: das Zeichen | – Trennstelle; die – Artikel; -n – Mehrzahl (die Blumen); Blume – Schreibung
-- Erklärung: So liest man einen Eintrag.
-- Link: [../?via=tutor#eintrag](../?via=tutor#eintrag)
-
-### Aufgabe trennen
-
-- Aufgabe: Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Kat-er – Der Trennstrich steht zwischen Ka und ter.
-  - ✗ K-ater – Ein einzelner Buchstabe wird nicht abgetrennt.
-  - ✓ Ka-ter – Wie im Eintrag.
-- Lösung: Ka-ter
-- Erklärung: Die Trennstellen zeigt das Wörterbuch.
-- Link: [../?via=tutor#trennen](../?via=tutor#trennen)
+- Aufgabe: Erfinde einen Wörterbucheintrag für „Eule“: Schreibung mit Trennstrich, Artikel und Mehrzahl. Erkläre, unter welchen Leitwörtern du sie suchen würdest.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Trennstelle, Artikel und Mehrzahl stehen im Eintrag. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
+  - P2 (Inhalt) „Eule“ liegt zwischen deinen beiden Leitwörtern. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
+- Musterantwort: Zum Beispiel: „Eu|le, die; die Eu|len“. Leitwörter „Etui“ und „Euter“.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigener-eintrag](../?via=tutor#eigener-eintrag)

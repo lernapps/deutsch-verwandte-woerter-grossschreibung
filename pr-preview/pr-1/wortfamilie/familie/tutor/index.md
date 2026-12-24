@@ -78,6 +78,8 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
 
 ### Übung
 
+- Aufgabe `gehoert` (unten)
+
 - Aufgabe `netz` (unten)
 
 - Aufgabe `zaehler` (unten)
@@ -97,6 +99,18 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
 - Lösung: Fähre
 - Erklärung: Verwandte Wörter haben denselben Stamm und eine verwandte Bedeutung. Der Klang allein reicht nicht.
 - Link: [../?via=tutor#erster-versuch](../?via=tutor#erster-versuch)
+
+### Aufgabe gehoert
+
+- Aufgabe: Welches Wort gehört zur Familie von „spielen“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ der Spiegel – Ein Spiegel hat mit spielen nichts zu tun.
+  - ✗ der Stiel – Ein Stiel ist ein Griff.
+  - ✓ der Spieler – Ein Spieler spielt: gleicher Stamm, passende Bedeutung.
+- Lösung: der Spieler
+- Erklärung: Zur Familie gehören Stamm und Bedeutung.
+- Link: [../?via=tutor#gehoert](../?via=tutor#gehoert)
 
 ### Aufgabe netz
 

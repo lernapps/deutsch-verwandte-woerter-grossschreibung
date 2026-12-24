@@ -68,9 +68,11 @@ Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft
 
 ### Übung
 
+- Aufgabe `welche-probe` (unten)
+
 - Aufgabe `saetze` (unten)
 
-- Aufgabe `welche-probe` (unten)
+- Aufgabe `beide-proben` (unten)
 
 - Aufgabe `erklaeren` (unten)
 
@@ -85,6 +87,18 @@ Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft
 - Lösung: Ableiten: das Haus
 - Erklärung: Am Wortende hilft Verlängern, beim Vokal Ableiten.
 - Link: [../?via=tutor#welche](../?via=tutor#welche)
+
+### Aufgabe welche-probe
+
+- Aufgabe: Bei welchem Wort brauchst du Verlängern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ M_se – Hier ist der Vokal unsicher: Ableiten mit „Maus“.
+  - ✓ Kin_ – Am Ende ist unsicher, ob d oder t: „die Kinder“.
+  - ✗ B_cker – Hier ist der Vokal unsicher: Ableiten mit „backen“.
+- Lösung: Kin_
+- Erklärung: Die Lücke am Ende verlangt Verlängern.
+- Link: [../?via=tutor#welche-probe](../?via=tutor#welche-probe)
 
 ### Aufgabe saetze
 
@@ -163,17 +177,17 @@ Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft
   - Nr. 66: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der B▢ (e, ä)cker trägt einen Hu▢ (d, t), der gel▢ (b, p) ist. → Lösung: Der Bäcker trägt einen Hut, der gelb ist.
   - Nr. 67: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der Ko▢ (rb, rp) h▢ (ä, e)ngt am Zaun. → Lösung: Der Korb hängt am Zaun.
 
-### Aufgabe welche-probe
+### Aufgabe beide-proben
 
-- Aufgabe: Bei welchem Wort brauchst du Verlängern?
+- Aufgabe: Bei „die W_lder im Wal_“: Wie gehst du vor?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ M_se – Hier ist der Vokal unsicher: Ableiten mit „Maus“.
-  - ✓ Kin_ – Am Ende ist unsicher, ob d oder t: „die Kinder“.
-  - ✗ B_cker – Hier ist der Vokal unsicher: Ableiten mit „backen“.
-- Lösung: Kin_
-- Erklärung: Die Lücke am Ende verlangt Verlängern.
-- Link: [../?via=tutor#welche-probe](../?via=tutor#welche-probe)
+  - ✗ Zweimal verlängern – Beim ersten Loch fehlt ein Vokal. Dafür suchst du ein verwandtes Wort.
+  - ✓ Erst ableiten (Wald), dann verlängern (die Wälder) – ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe.
+  - ✗ Zweimal ableiten – Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen.
+- Lösung: Erst ableiten (Wald), dann verlängern (die Wälder)
+- Erklärung: Ein Wort kann beide Proben brauchen.
+- Link: [../?via=tutor#beide-proben](../?via=tutor#beide-proben)
 
 ### Aufgabe erklaeren
 

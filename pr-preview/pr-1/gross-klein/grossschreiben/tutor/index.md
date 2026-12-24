@@ -69,9 +69,13 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 
 ### Übung
 
+- Aufgabe `nomen-finden` (unten)
+
 - Aufgabe `antippen` (unten)
 
 - Aufgabe `namen` (unten)
+
+- Aufgabe `eigene-grossschreibung` (unten)
 
 ### Aufgabe welches-gross
 
@@ -84,6 +88,18 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 - Lösung: hund
 - Erklärung: Nomen schreibt man groß.
 - Link: [../?via=tutor#welches-gross](../?via=tutor#welches-gross)
+
+### Aufgabe nomen-finden
+
+- Aufgabe: Welches Wort ist ein Nomen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ schnell – „schnell“ sagt, wie etwas ist: ein Adjektiv.
+  - ✗ laufen – „laufen“ sagt, was man tut: ein Verb.
+  - ✓ Wiese – die Wiese: Es hat einen Artikel.
+- Lösung: Wiese
+- Erklärung: Vor ein Nomen passt ein Artikel.
+- Link: [../?via=tutor#nomen-finden](../?via=tutor#nomen-finden)
 
 ### Aufgabe antippen
 
@@ -122,3 +138,14 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 - Lösung: „katze“ muss groß sein.
 - Erklärung: Prüfe jedes Wort: Passt ein Artikel davor?
 - Link: [../?via=tutor#namen](../?via=tutor#namen)
+
+### Aufgabe eigene-grossschreibung
+
+- Aufgabe: Schreib zwei Sätze, in denen ein Name und mindestens ein Nomen ohne Artikel vorkommen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Jeder Satzanfang und der Name sind groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P2 (Inhalt) Auch das Nomen ohne Artikel ist groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+- Musterantwort: Zum Beispiel: „Heute trinkt Mira Kakao. Morgen backt sie Kuchen.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-grossschreibung](../?via=tutor#eigene-grossschreibung)

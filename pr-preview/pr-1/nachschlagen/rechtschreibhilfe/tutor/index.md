@@ -69,6 +69,8 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 
 ### Übung
 
+- Aufgabe `unterstrichen` (unten)
+
 - Aufgabe `hilfe` (unten)
 
 - Aufgabe `uebersehen` (unten)
@@ -88,6 +90,18 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 - Lösung: Nein, echte Wörter an der falschen Stelle übersieht sie leicht.
 - Erklärung: Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes.
 - Link: [../?via=tutor#alles](../?via=tutor#alles)
+
+### Aufgabe unterstrichen
+
+- Aufgabe: Welches Wort unterstreicht eine Rechtschreibhilfe sicher?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ seid (statt „seit“) – „seid“ gibt es. Die Hilfe kann es übersehen.
+  - ✓ Hnud – Dieses Wort gibt es nicht.
+  - ✗ Mal (statt „Mahl“) – „Mal“ gibt es auch. Die Hilfe kann es übersehen.
+- Lösung: Hnud
+- Erklärung: Die Hilfe findet vor allem Wörter, die es nicht gibt.
+- Link: [../?via=tutor#unterstrichen](../?via=tutor#unterstrichen)
 
 ### Aufgabe hilfe
 

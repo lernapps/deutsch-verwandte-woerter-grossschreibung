@@ -73,9 +73,13 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 
 ### Übung
 
+- Aufgabe `vorsilbe-finden` (unten)
+
 - Aufgabe `vorsilbe-waehlen` (unten)
 
 - Aufgabe `vorsilbe-satz` (unten)
+
+- Aufgabe `eigene-vorsilben` (unten)
 
 ### Aufgabe vorsilbe-erst
 
@@ -88,6 +92,18 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 - Lösung: auspacken
 - Erklärung: Die Vorsilbe macht aus demselben Verb ein neues Wort mit neuer Bedeutung.
 - Link: [../?via=tutor#vorsilbe-erst](../?via=tutor#vorsilbe-erst)
+
+### Aufgabe vorsilbe-finden
+
+- Aufgabe: Welcher Teil ist die Vorsilbe in „aussteigen“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ aus – aus + steigen: „aus“ steht vor dem Stamm.
+  - ✗ steig – „steig“ ist der Stamm.
+  - ✗ en – „-en“ steht hinten. Das ist die Endung.
+- Lösung: aus
+- Erklärung: Die Vorsilbe steht vor dem Stamm.
+- Link: [../?via=tutor#vorsilbe-finden](../?via=tutor#vorsilbe-finden)
 
 ### Aufgabe vorsilbe-waehlen
 
@@ -178,3 +194,15 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 - Lösung: abfahren
 - Erklärung: Alle drei Wörter haben den Stamm „fahr“. Die Vorsilbe entscheidet, was gemeint ist.
 - Link: [../?via=tutor#vorsilbe-satz](../?via=tutor#vorsilbe-satz)
+
+### Aufgabe eigene-vorsilben
+
+- Aufgabe: Nimm das Verb „stellen“ und bilde zwei Wörter mit verschiedenen Vorsilben. Schreib zu jedem einen Satz, der die Bedeutung zeigt.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Beide Wörter beginnen mit einer anderen Vorsilbe. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
+  - P2 (Inhalt) Jeder Satz zeigt, was das Wort bedeutet. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: „Ich **bestelle** ein Eis.“ und „Wir **verstellen** den Sitz.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-vorsilben](../?via=tutor#eigene-vorsilben)

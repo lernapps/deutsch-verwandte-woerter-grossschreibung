@@ -69,11 +69,13 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 
 ### Übung
 
-- Aufgabe `grundform` (unten)
-
 - Aufgabe `paare` (unten)
 
+- Aufgabe `grundform` (unten)
+
 - Aufgabe `fand` (unten)
+
+- Aufgabe `eigene-grundformen` (unten)
 
 ### Aufgabe ging
 
@@ -86,6 +88,14 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 - Lösung: gehen
 - Erklärung: Schlag unter der Grundform nach.
 - Link: [../?via=tutor#ging](../?via=tutor#ging)
+
+### Aufgabe paare
+
+- Aufgabe: Welche Grundform gehört zu welcher Form?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: er sah – sehen; die Nüsse – die Nuss; er isst – essen; am liebsten – gern
+- Erklärung: Die Grundformen sind: sehen, die Nuss, essen, gern.
+- Link: [../?via=tutor#paare](../?via=tutor#paare)
 
 ### Aufgabe grundform
 
@@ -114,14 +124,6 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
   - Nr. 15: Du willst „ging“ nachschlagen. Unter welchem Wort steht es im Wörterbuch? → Lösung: gehen
   - Nr. 16: Du willst „geschrieben“ nachschlagen. Unter welchem Wort steht es im Wörterbuch? → Lösung: schreiben
 
-### Aufgabe paare
-
-- Aufgabe: Welche Grundform gehört zu welcher Form?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: er sah – sehen; die Nüsse – die Nuss; er isst – essen; am liebsten – gern
-- Erklärung: Die Grundformen sind: sehen, die Nuss, essen, gern.
-- Link: [../?via=tutor#paare](../?via=tutor#paare)
-
 ### Aufgabe fand
 
 - Aufgabe: Welches ist die Grundform von „fand“?
@@ -133,3 +135,15 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 - Lösung: finden
 - Erklärung: Die Grundform eines Verbs ist der Infinitiv.
 - Link: [../?via=tutor#fand](../?via=tutor#fand)
+
+### Aufgabe eigene-grundformen
+
+- Aufgabe: Schreib drei Sätze mit je einem veränderten Wort (zum Beispiel „sang“) und gib dahinter die Grundform an.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Verben stehen in der Grundform mit „wir … heute“. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+  - P2 (Inhalt) Nomen stehen in der Einzahl, Adjektive ohne Vergleich. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
+- Musterantwort: Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen)
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-grundformen](../?via=tutor#eigene-grundformen)

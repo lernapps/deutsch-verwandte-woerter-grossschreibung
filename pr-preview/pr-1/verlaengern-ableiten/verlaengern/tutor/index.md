@@ -69,11 +69,13 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
 
 ### Übung
 
-- Aufgabe `verlaengern` (unten)
-
 - Aufgabe `partner` (unten)
 
+- Aufgabe `verlaengern` (unten)
+
 - Aufgabe `wald` (unten)
+
+- Aufgabe `eigene-proben` (unten)
 
 ### Aufgabe hoeren
 
@@ -87,6 +89,14 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
 - Erklärung: Verlängern macht den Buchstaben hörbar.
 - Link: [../?via=tutor#hoeren](../?via=tutor#hoeren)
 
+### Aufgabe partner
+
+- Aufgabe: Ordne jedem Wort die Form zu, die du zum Prüfen brauchst.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: der Kor_ – die Körbe; das Bil_ – die Bilder; er lie_t – wir liegen; star_ – eine starke Ameise
+- Erklärung: Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark.
+- Link: [../?via=tutor#partner](../?via=tutor#partner)
+
 ### Aufgabe verlaengern
 
 - Was zu tun ist: Ein Satz mit einer Lücke. Das Kind macht eine Probe und zieht daraus den Schluss für die Schreibung.
@@ -97,81 +107,38 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
   - F2: die Probe richtig, der Schluss falsch
 - Link zu Nummer n: `../?verlaengern=n&via=tutor#verlaengern`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ameise ist star▢. Welche Form hilft dir, den Buchstaben zu hören? (der Start · eine starke Ameise · der Star) Schluss: k · g → Lösung: Probe: eine starke Ameise. Schluss: k. stark: eine starke Ameise, also k.
-  - Nr. 2: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Welche Form hilft dir, den Buchstaben zu hören? (der Körper · der Korken · die Körbe) Schluss: p · b → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
-  - Nr. 3: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Welche Form hilft dir, den Buchstaben zu hören? (der Zeh · die Zelte · die Zelle) Schluss: t · d → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
-  - Nr. 4: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Welche Form hilft dir, den Buchstaben zu hören? (die Züge · zu · der Zucker) Schluss: g · k → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
-  - Nr. 5: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Welche Form hilft dir, den Buchstaben zu hören? (die Wahl · die Wälder · wählen) Schluss: d · t → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
-  - Nr. 6: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Welche Form hilft dir, den Buchstaben zu hören? (die Berge · das Werk · bergab) Schluss: g · k → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
-  - Nr. 7: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Welche Form hilft dir, den Buchstaben zu hören? (wir liegen · das Licht · die Liste) Schluss: k · g → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
-  - Nr. 8: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Welche Form hilft dir, den Buchstaben zu hören? (die Diele · tief · die Diebe) Schluss: b · p → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
-  - Nr. 9: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Welche Form hilft dir, den Buchstaben zu hören? (der Zweck · die Zwerge · zwicken) Schluss: k · g → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
-  - Nr. 10: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Welche Form hilft dir, den Buchstaben zu hören? (die Liege · liefern · ein liebes Schaf) Schluss: p · b → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
-  - Nr. 11: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Welche Form hilft dir, den Buchstaben zu hören? (das Kino · das Kinn · die Kinder) Schluss: d · t → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
-  - Nr. 12: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ente ist gel▢. Welche Form hilft dir, den Buchstaben zu hören? (das Gelächter · eine gelbe Ente · gellen) Schluss: p · b → Lösung: Probe: eine gelbe Ente. Schluss: b. gelb: eine gelbe Ente, also b.
-  - Nr. 13: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Welche Form hilft dir, den Buchstaben zu hören? (rennen · der Rumpf · ein runder Käse) Schluss: d · t → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
-  - Nr. 14: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Welche Form hilft dir, den Buchstaben zu hören? (die Bilder · die Biene · billig) Schluss: t · d → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
-  - Nr. 15: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Welche Form hilft dir, den Buchstaben zu hören? (der Hunger · die Hunde · hundert) Schluss: d · t → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
-  - Nr. 16: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Welche Form hilft dir, den Buchstaben zu hören? (das Los · wir loben · die Lok) Schluss: b · p → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
-  - Nr. 17: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Welche Form hilft dir, den Buchstaben zu hören? (das Los · die Lok · wir loben) Schluss: p · b → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
-  - Nr. 18: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Welche Form hilft dir, den Buchstaben zu hören? (zwicken · die Zwerge · der Zweck) Schluss: k · g → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
-  - Nr. 19: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Welche Form hilft dir, den Buchstaben zu hören? (die Wälder · die Wahl · wählen) Schluss: t · d → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
-  - Nr. 20: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Welche Form hilft dir, den Buchstaben zu hören? (das Werk · bergab · die Berge) Schluss: k · g → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
-  - Nr. 21: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ente ist gel▢. Welche Form hilft dir, den Buchstaben zu hören? (das Gelächter · gellen · eine gelbe Ente) Schluss: p · b → Lösung: Probe: eine gelbe Ente. Schluss: b. gelb: eine gelbe Ente, also b.
-  - Nr. 22: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Welche Form hilft dir, den Buchstaben zu hören? (die Liste · das Licht · wir liegen) Schluss: k · g → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
-  - Nr. 23: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Welche Form hilft dir, den Buchstaben zu hören? (das Kino · die Kinder · das Kinn) Schluss: t · d → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
-  - Nr. 24: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Welche Form hilft dir, den Buchstaben zu hören? (rennen · ein runder Käse · der Rumpf) Schluss: t · d → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
-  - Nr. 25: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Welche Form hilft dir, den Buchstaben zu hören? (die Biene · billig · die Bilder) Schluss: d · t → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
-  - Nr. 26: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Welche Form hilft dir, den Buchstaben zu hören? (tief · die Diele · die Diebe) Schluss: b · p → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
-  - Nr. 27: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Welche Form hilft dir, den Buchstaben zu hören? (ein liebes Schaf · liefern · die Liege) Schluss: b · p → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
-  - Nr. 28: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Welche Form hilft dir, den Buchstaben zu hören? (die Zelle · der Zeh · die Zelte) Schluss: t · d → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
-  - Nr. 29: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Welche Form hilft dir, den Buchstaben zu hören? (der Zucker · zu · die Züge) Schluss: g · k → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
-  - Nr. 30: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Welche Form hilft dir, den Buchstaben zu hören? (der Korken · die Körbe · der Körper) Schluss: b · p → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
-  - Nr. 31: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Welche Form hilft dir, den Buchstaben zu hören? (die Hunde · hundert · der Hunger) Schluss: t · d → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
-  - Nr. 32: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Welche Form hilft dir, den Buchstaben zu hören? (die Liege · ein liebes Schaf · liefern) Schluss: b · p → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
-  - Nr. 33: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ameise ist star▢. Welche Form hilft dir, den Buchstaben zu hören? (der Start · der Star · eine starke Ameise) Schluss: g · k → Lösung: Probe: eine starke Ameise. Schluss: k. stark: eine starke Ameise, also k.
-  - Nr. 34: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Welche Form hilft dir, den Buchstaben zu hören? (der Korken · der Körper · die Körbe) Schluss: b · p → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
-  - Nr. 35: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Welche Form hilft dir, den Buchstaben zu hören? (die Zwerge · der Zweck · zwicken) Schluss: k · g → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
-  - Nr. 36: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Welche Form hilft dir, den Buchstaben zu hören? (die Berge · das Werk · bergab) Schluss: k · g → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
-  - Nr. 37: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Welche Form hilft dir, den Buchstaben zu hören? (die Diebe · tief · die Diele) Schluss: b · p → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
-  - Nr. 38: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Welche Form hilft dir, den Buchstaben zu hören? (die Zelle · die Zelte · der Zeh) Schluss: d · t → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
-  - Nr. 39: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Welche Form hilft dir, den Buchstaben zu hören? (das Licht · die Liste · wir liegen) Schluss: g · k → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
-  - Nr. 40: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Welche Form hilft dir, den Buchstaben zu hören? (das Kinn · das Kino · die Kinder) Schluss: t · d → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
-  - Nr. 41: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Welche Form hilft dir, den Buchstaben zu hören? (hundert · der Hunger · die Hunde) Schluss: d · t → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
-  - Nr. 42: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Welche Form hilft dir, den Buchstaben zu hören? (der Zucker · zu · die Züge) Schluss: k · g → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
-  - Nr. 43: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Welche Form hilft dir, den Buchstaben zu hören? (die Wälder · wählen · die Wahl) Schluss: t · d → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
-  - Nr. 44: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Welche Form hilft dir, den Buchstaben zu hören? (der Rumpf · ein runder Käse · rennen) Schluss: d · t → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
-  - Nr. 45: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ente ist gel▢. Welche Form hilft dir, den Buchstaben zu hören? (eine gelbe Ente · gellen · das Gelächter) Schluss: p · b → Lösung: Probe: eine gelbe Ente. Schluss: b. gelb: eine gelbe Ente, also b.
-  - Nr. 46: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Welche Form hilft dir, den Buchstaben zu hören? (die Zwerge · zwicken · der Zweck) Schluss: g · k → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
-  - Nr. 47: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Welche Form hilft dir, den Buchstaben zu hören? (die Liege · liefern · ein liebes Schaf) Schluss: b · p → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
-  - Nr. 48: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Welche Form hilft dir, den Buchstaben zu hören? (die Wahl · wählen · die Wälder) Schluss: d · t → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
-  - Nr. 49: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Welche Form hilft dir, den Buchstaben zu hören? (das Licht · die Liste · wir liegen) Schluss: k · g → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
-  - Nr. 50: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Welche Form hilft dir, den Buchstaben zu hören? (billig · die Biene · die Bilder) Schluss: d · t → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
-  - Nr. 51: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Welche Form hilft dir, den Buchstaben zu hören? (tief · die Diele · die Diebe) Schluss: p · b → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
-  - Nr. 52: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Welche Form hilft dir, den Buchstaben zu hören? (wir loben · das Los · die Lok) Schluss: p · b → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
-  - Nr. 53: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Welche Form hilft dir, den Buchstaben zu hören? (der Zeh · die Zelte · die Zelle) Schluss: d · t → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
-  - Nr. 54: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Welche Form hilft dir, den Buchstaben zu hören? (hundert · der Hunger · die Hunde) Schluss: t · d → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
-  - Nr. 55: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ameise ist star▢. Welche Form hilft dir, den Buchstaben zu hören? (der Star · der Start · eine starke Ameise) Schluss: k · g → Lösung: Probe: eine starke Ameise. Schluss: k. stark: eine starke Ameise, also k.
-  - Nr. 56: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Welche Form hilft dir, den Buchstaben zu hören? (das Kino · das Kinn · die Kinder) Schluss: t · d → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
-  - Nr. 57: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Welche Form hilft dir, den Buchstaben zu hören? (der Korken · der Körper · die Körbe) Schluss: p · b → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
-  - Nr. 58: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Welche Form hilft dir, den Buchstaben zu hören? (ein runder Käse · rennen · der Rumpf) Schluss: t · d → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
-  - Nr. 59: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Welche Form hilft dir, den Buchstaben zu hören? (wählen · die Wälder · die Wahl) Schluss: t · d → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
-  - Nr. 60: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Welche Form hilft dir, den Buchstaben zu hören? (die Hunde · hundert · der Hunger) Schluss: d · t → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
-  - Nr. 61: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Welche Form hilft dir, den Buchstaben zu hören? (ein liebes Schaf · liefern · die Liege) Schluss: p · b → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
-  - Nr. 62: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Welche Form hilft dir, den Buchstaben zu hören? (bergab · die Berge · das Werk) Schluss: g · k → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
-  - Nr. 63: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Welche Form hilft dir, den Buchstaben zu hören? (die Bilder · billig · die Biene) Schluss: d · t → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
-  - Nr. 64: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Welche Form hilft dir, den Buchstaben zu hören? (wir loben · die Lok · das Los) Schluss: b · p → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
-  - Nr. 65: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Welche Form hilft dir, den Buchstaben zu hören? (zu · die Züge · der Zucker) Schluss: g · k → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
-  - Nr. 66: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Welche Form hilft dir, den Buchstaben zu hören? (die Zelte · die Zelle · der Zeh) Schluss: t · d → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
-  - Nr. 67: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Welche Form hilft dir, den Buchstaben zu hören? (das Licht · wir liegen · die Liste) Schluss: g · k → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
-
-### Aufgabe partner
-
-- Aufgabe: Ordne jedem Wort die Form zu, die du zum Prüfen brauchst.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: der Kor_ – die Körbe; das Bil_ – die Bilder; er lie_t – wir liegen; star_ – eine starke Ameise
-- Erklärung: Die längere Form hat denselben Buchstaben: Korb, Bild, liegt, stark.
-- Link: [../?via=tutor#partner](../?via=tutor#partner)
+  - Nr. 1: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ameise ist star▢. Schreib die längere Form und sprich sie dabei laut. Schluss: k · g → Lösung: Probe: eine starke Ameise. Schluss: k. stark: eine starke Ameise, also k.
+  - Nr. 2: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Schreib die längere Form und sprich sie dabei laut. Schluss: p · b → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
+  - Nr. 3: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
+  - Nr. 4: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Schreib die längere Form und sprich sie dabei laut. Schluss: k · g → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
+  - Nr. 5: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
+  - Nr. 6: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Schreib die längere Form und sprich sie dabei laut. Schluss: k · g → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
+  - Nr. 7: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Schreib die längere Form und sprich sie dabei laut. Schluss: g · k → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
+  - Nr. 8: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Schreib die längere Form und sprich sie dabei laut. Schluss: p · b → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
+  - Nr. 9: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Schreib die längere Form und sprich sie dabei laut. Schluss: k · g → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
+  - Nr. 10: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Schreib die längere Form und sprich sie dabei laut. Schluss: p · b → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
+  - Nr. 11: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
+  - Nr. 12: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ente ist gel▢. Schreib die längere Form und sprich sie dabei laut. Schluss: b · p → Lösung: Probe: eine gelbe Ente. Schluss: b. gelb: eine gelbe Ente, also b.
+  - Nr. 13: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
+  - Nr. 14: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
+  - Nr. 15: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
+  - Nr. 16: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Schreib die längere Form und sprich sie dabei laut. Schluss: p · b → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
+  - Nr. 17: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zwer▢ sucht seine Mütze. Schreib die längere Form und sprich sie dabei laut. Schluss: g · k → Lösung: Probe: die Zwerge. Schluss: g. Zwerg: die Zwerge, also g.
+  - Nr. 18: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Wal▢ steht eine alte Hütte. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: die Wälder. Schluss: d. Wald: die Wälder, also d.
+  - Nr. 19: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ente ist gel▢. Schreib die längere Form und sprich sie dabei laut. Schluss: p · b → Lösung: Probe: eine gelbe Ente. Schluss: b. gelb: eine gelbe Ente, also b.
+  - Nr. 20: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Katze lie▢t auf dem Klavier. Schreib die längere Form und sprich sie dabei laut. Schluss: k · g → Lösung: Probe: wir liegen. Schluss: g. liegt: liegen, also g.
+  - Nr. 21: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Käse ist run▢. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: ein runder Käse. Schluss: d. rund: ein runder Käse, also d.
+  - Nr. 22: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Bil▢ hängt schief. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: die Bilder. Schluss: d. Bild: die Bilder, also d.
+  - Nr. 23: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Schaf ist lie▢. Schreib die längere Form und sprich sie dabei laut. Schluss: b · p → Lösung: Probe: ein liebes Schaf. Schluss: b. lieb: ein liebes Schaf, also b.
+  - Nr. 24: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Zel▢ steht im Garten. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: die Zelte. Schluss: t. Zelt: die Zelte, also t.
+  - Nr. 25: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Im Kor▢ liegen Äpfel. Schreib die längere Form und sprich sie dabei laut. Schluss: b · p → Lösung: Probe: die Körbe. Schluss: b. Korb: die Körbe, also b.
+  - Nr. 26: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Die Ameise ist star▢. Schreib die längere Form und sprich sie dabei laut. Schluss: g · k → Lösung: Probe: eine starke Ameise. Schluss: k. stark: eine starke Ameise, also k.
+  - Nr. 27: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Hinter dem Ber▢ geht die Sonne unter. Schreib die längere Form und sprich sie dabei laut. Schluss: g · k → Lösung: Probe: die Berge. Schluss: g. Berg: die Berge, also g.
+  - Nr. 28: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Die▢ klaut eine Gurke. Schreib die längere Form und sprich sie dabei laut. Schluss: b · p → Lösung: Probe: die Diebe. Schluss: b. Dieb: die Diebe, also b.
+  - Nr. 29: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Hun▢ trägt eine Sonnenbrille. Schreib die längere Form und sprich sie dabei laut. Schluss: t · d → Lösung: Probe: die Hunde. Schluss: d. Hund: die Hunde, also d.
+  - Nr. 30: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Koch lo▢t die Suppe. Schreib die längere Form und sprich sie dabei laut. Schluss: b · p → Lösung: Probe: wir loben. Schluss: b. lobt: loben, also b.
+  - Nr. 31: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Der Zu▢ fährt um acht. Schreib die längere Form und sprich sie dabei laut. Schluss: g · k → Lösung: Probe: die Züge. Schluss: g. Zug: die Züge, also g.
+  - Nr. 32: Am Wortende hörst du nicht sicher, welcher Buchstabe kommt. Mach das Wort länger. Das Kin▢ baut eine Burg. Schreib die längere Form und sprich sie dabei laut. Schluss: d · t → Lösung: Probe: die Kinder. Schluss: d. Kind: die Kinder, also d.
 
 ### Aufgabe wald
 
@@ -184,3 +151,14 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
 - Lösung: wir schreiben
 - Erklärung: Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet.
 - Link: [../?via=tutor#wald](../?via=tutor#wald)
+
+### Aufgabe eigene-proben
+
+- Aufgabe: Schreib drei Wörter auf, bei denen man den letzten Buchstaben nicht sicher hört. Schreib zu jedem die längere Form und entscheide dann.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Zu jedem Wort steht eine längere Form desselben Wortes da. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P2 (Inhalt) Der Buchstabe im kurzen Wort passt zur längeren Form. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: Zum Beispiel: der Sieb oder Siep? die Siebe, also Sieb. Der Mund: die Münder, also d. Er trägt: wir tragen, also g.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-proben](../?via=tutor#eigene-proben)
