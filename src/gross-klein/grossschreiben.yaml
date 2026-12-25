@@ -98,7 +98,7 @@ blocks:
         explanation: Die höfliche Anrede schreibst du groß.
   - type: section
     id: selbst
-    title: Eine Nachricht an Jonas
+    title: Eine Nachricht an Frau Kaya
     blocks:
       - type: open-task
         id: eigene-grossschreibung

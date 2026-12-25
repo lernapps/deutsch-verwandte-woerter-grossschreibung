@@ -72,14 +72,14 @@ blocks:
               seed: 1
       - type: single-choice
         id: beide-proben
-        text: "Bei „die H_nde an der Han_“: Wie gehst du vor?"
+        text: "Bei „die B_lle am Stran_“: Wie gehst du vor?"
         options:
           - text: "Erste Lücke verlängern, zweite ableiten"
             correct: false
             info: "Umgekehrt: Der Vokal braucht ein verwandtes Wort mit a."
           - text: "Erste Lücke ableiten, zweite verlängern"
             correct: true
-            info: "ä von „Hand“, d von „Hände“: Jede Lücke braucht ihre eigene Probe."
+            info: "ä von „Ball“, d von „Strände“: Jede Lücke braucht ihre eigene Probe."
           - text: "Erste Lücke ableiten, zweite ableiten"
             correct: false
             info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."

@@ -71,7 +71,7 @@ blocks:
           - text: "„Buch“: Artikelprobe, „das Buch“."
             source: /gross-klein/artikelprobe/#regel
           - text: "„Vater“ ist ein Merkwort: nachschlagen und merken."
-            source: /verlaengern-ableiten/verlaengern/#regel
+            source: /fehleranalyse/fehler-finden/#regel
         solution: "„Fang mit dem Verlängern an: **Korb**, **Zwerg** und **Stab** sind drei Fehler derselben Art. Danach
           **Träume** (Ableiten: Traum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen,
           das schlägst du nach und merkst es dir.“"

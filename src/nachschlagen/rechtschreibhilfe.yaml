@@ -123,11 +123,11 @@ blocks:
           - text: "„dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe."
             source: /gross-klein/das-oder-dass/#regel
           - text: "„seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen."
-            source: /gross-klein/das-oder-dass/#regel
+            source: /nachschlagen/rechtschreibhilfe/#regel
           - text: "„Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung."
-            source: /gross-klein/das-oder-dass/#regel
+            source: /nachschlagen/rechtschreibhilfe/#regel
           - text: "„Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt."
-            source: /gross-klein/das-oder-dass/#regel
+            source: /nachschlagen/rechtschreibhilfe/#regel
         solution:
           "„**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei
           nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“"
