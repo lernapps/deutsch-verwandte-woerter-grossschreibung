@@ -65,7 +65,7 @@ blocks:
             info: "„Garage“ lässt sich nicht in zwei Wörter teilen."
           - text: "Gärtner"
             correct: false
-            info: "„-er“ ist kein Wort, sondern eine Nachsilbe."
+            info: "„Gärtn“ gibt es nicht allein, „-er“ ist eine Nachsilbe."
         explanation: "Beide Teile gibt es auch allein."
       - type: vue-component
         id: zerlegen
@@ -104,17 +104,16 @@ blocks:
         task: |-
           Ben und Ella streiten (ausgedacht):
 
-          Ben: „Es heißt **das** Hausschlüssel, weil man damit das Haus aufschließt.“
-          Ella: „Und **Gardine** ist zusammengesetzt aus ‚Gar‘ und ‚Dine‘.“
+          Ben: „**Gartentor** und **Torgarten** sind dasselbe, es sind ja die gleichen Teile.“
+          Ella: „Und **Papagei** ist zusammengesetzt aus ‚Papa‘ und ‚Gei‘.“
 
           Antworte beiden in drei bis fünf Sätzen. Sag, wer sich irrt, und zeig an den Wörtern, warum.
         points:
-          - text: "Ben irrt sich: Es heißt der Hausschlüssel, weil das Grundwort „Schlüssel“ den Artikel gibt."
+          - text: "Ben irrt sich: Ein Gartentor ist ein Tor, ein Torgarten ist ein Garten."
             source: /zusammensetzung/zerlegen/#regel
-          - text: Ich habe gesagt, dass „Haus“ nur beschreibt, wofür der Schlüssel ist.
+          - text: "Der Artikel kommt vom letzten Wort: das Gartentor, der Torgarten."
             source: /zusammensetzung/zerlegen/#regel
-          - text: "Ella irrt sich: „Gardine“ lässt sich nicht in zwei Wörter teilen, weil es „Dine“ nicht gibt."
+          - text: "Ella irrt sich: „Papagei“ lässt sich nicht teilen, weil es „Gei“ nicht gibt."
             source: /zusammensetzung/zerlegen/#regel
-        solution:
-          "„Ben, es heißt **der** Hausschlüssel. Das Ding ist ein Schlüssel, also entscheidet ‚Schlüssel‘. ‚Haus‘
-          sagt nur, wofür er ist. Ella, ‚Gardine‘ ist kein zusammengesetztes Wort: ‚Dine‘ ist kein Wort.“"
+        solution: "„Ben, das Grundwort steht hinten: **Das** Gartentor ist ein Tor am Garten, **der** Torgarten wäre ein
+          Garten am Tor. Ella, ‚Papagei‘ ist kein zusammengesetztes Wort, denn ‚Gei‘ ist kein Wort.“"

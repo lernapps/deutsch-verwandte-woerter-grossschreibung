@@ -12,7 +12,7 @@ blocks:
     title: Warum sammeln?
     blocks:
       - type: text
-        text: Du hast „Hunt“ geschrieben.
+        text: Du hast „Korp“ geschrieben.
       - type: single-choice
         id: warum
         text: Was hilft dir für das nächste Mal am meisten?
@@ -33,7 +33,7 @@ blocks:
     blocks:
       - type: text
         text: |-
-          Wenn du „Hunt“ ins Fach **Wortende** legst, lernst du nicht nur dieses Wort. Du übst mit dem Verlängern alle Wörter dieser Art. Liegen in einem Fach viele Wörter, lohnt sich diese Probe zuerst. Ein Wort im Fach **Merkwort** ist anders: Keine Probe hilft, du schlägst nach und merkst es dir.
+          Wenn du „Korb“ ins Fach **Wortende** legst, lernst du nicht nur dieses Wort. Du übst mit dem Verlängern alle Wörter dieser Art. Liegen in einem Fach viele Wörter, lohnt sich diese Probe zuerst. Ein Wort im Fach **Merkwort** ist anders: Keine Probe hilft, du schlägst nach und merkst es dir.
 
           **Merke: Das vollste Fach übst du zuerst.**
   - type: section
@@ -60,18 +60,18 @@ blocks:
         task: |-
           Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht):
 
-          „**Hunt**, **Kint**, **Walt**, **Beume**, das **buch**, **Fater**“
+          „**Korp**, **Zwerk**, **Stap**, **Treume**, das **buch**, **Fater**“
 
           Nico hat nur wenig Zeit. Gib Nico einen Rat: Was zuerst üben, und warum? Sag auch zu jedem anderen Fehler, was hilft.
         points:
-          - text: "Zuerst Verlängern: „Hund“, „Kind“ und „Wald“ sind dieselbe Art, das sind die meisten."
+          - text: "Zuerst Verlängern: „Korb“, „Zwerg“ und „Stab“ sind dieselbe Art, das sind die meisten."
             source: /verlaengern-ableiten/verlaengern/#regel
-          - text: "„Bäume“: Ableiten von „Baum“."
+          - text: "„Träume“: Ableiten von „Traum“."
             source: /verlaengern-ableiten/ableiten/#regel
           - text: "„Buch“: Artikelprobe, „das Buch“."
             source: /gross-klein/artikelprobe/#regel
           - text: "„Vater“ ist ein Merkwort: nachschlagen und merken."
-            source: /fehleranalyse/fehler-finden/#regel
-        solution: "„Fang mit dem Verlängern an: **Hund**, **Kind** und **Wald** sind drei Fehler derselben Art. Danach
-          **Bäume** (Ableiten: Baum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen,
+            source: /verlaengern-ableiten/verlaengern/#regel
+        solution: "„Fang mit dem Verlängern an: **Korb**, **Zwerg** und **Stab** sind drei Fehler derselben Art. Danach
+          **Träume** (Ableiten: Traum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen,
           das schlägst du nach und merkst es dir.“"

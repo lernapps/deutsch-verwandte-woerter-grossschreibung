@@ -36,18 +36,6 @@ blocks:
           ihr stehen die anderen Formen. Du findest sie mit einer kurzen Frage: Beim Verb bildest du den Satz mit „wir
           …“ und „heute“: heute **gehen** wir. Beim Nomen nimmst du die Einzahl: ein **Haus**. Beim Adjektiv die Form
           ohne Vergleich: größer wird zu **groß**, besser zu **gut**."
-      - type: table
-        caption: Welche Frage führt zur Grundform?
-        header:
-          - Wortart
-          - So geht es
-        rows:
-          - - Verb
-            - „wir …“ in der Gegenwart
-          - - Nomen
-            - "Einzahl: ein …"
-          - - Adjektiv
-            - "ohne Vergleich: größer → groß"
       - type: text
         text: |-
           Aber nicht jedes Wort, das wie eine veränderte Form aussieht, ist eine: „Messer“ ist schon die Grundform.
@@ -64,8 +52,8 @@ blocks:
           - { left: "er sah", right: sehen }
           - { left: "die Nüsse", right: die Nuss }
           - { left: "er isst", right: essen }
-          - { left: "am liebsten", right: gern }
-        explanation: "Die Grundformen sind: sehen, die Nuss, essen, gern."
+          - { left: "am höchsten", right: hoch }
+        explanation: "Die Grundformen sind: sehen, die Nuss, essen, hoch."
       - type: vue-component
         id: grundform
         component: Woerterbuchseite
@@ -103,17 +91,18 @@ blocks:
         task: |-
           Lena schreibt dir (ausgedacht):
 
-          „Ich will prüfen, ob ich ‚aß‘, ‚Nüsse‘ und ‚besser‘ richtig geschrieben habe. Ich finde sie nicht als eigene Einträge. Ist mein Wörterbuch kaputt?“
+          „Ich will prüfen, ob ich ‚lief‘, ‚Nächte‘, ‚höher‘ und ‚Butter‘ richtig geschrieben habe. Unter welchem Wort suche ich jeweils? Bei ‚Butter‘ suche ich sicher ‚butt‘, oder?“
 
-          Antworte ihr: Unter welchen Wörtern sucht sie, und wie kommt sie darauf?
+          Antworte ihr und sag, wie du auf jedes Wort kommst.
         points:
-          - text: "Das Buch ist nicht kaputt: Die Wörter stehen unter ihrer Grundform."
+          - text: "„lief“: Grundform „laufen“ (heute laufen wir)."
             source: /nachschlagen/grundform/#regel
-          - text: "„aß“: Grundform „essen“ (heute essen wir)."
+          - text: "„Nächte“: Grundform „Nacht“ (eine Nacht)."
             source: /nachschlagen/grundform/#regel
-          - text: "„Nüsse“: Grundform „Nuss“ (eine Nuss)."
+          - text: "„höher“: Grundform „hoch“ (ohne Vergleich)."
             source: /nachschlagen/grundform/#regel
-          - text: "„besser“: Grundform „gut“ (ohne Vergleich)."
+          - text: „Butter“ ist schon die Grundform, auch wenn es auf -er endet.
             source: /nachschlagen/grundform/#regel
-        solution: "„Dein Buch ist in Ordnung. Du musst unter der Grundform suchen: ‚aß‘ unter **essen** (heute essen
-          wir), ‚Nüsse‘ unter **Nuss** (eine Nuss) und ‚besser‘ unter **gut**, weil ‚besser‘ eine Vergleichsform ist.“"
+        solution: "„‚lief‘ suchst du unter **laufen** (heute laufen wir), ‚Nächte‘ unter **Nacht** (eine Nacht), ‚höher‘
+          unter **hoch**, weil es eine Vergleichsform ist. ‚Butter‘ suchst du unter **Butter**: Das ist keine veränderte
+          Form, ein ‚butt‘ gibt es nicht.“"

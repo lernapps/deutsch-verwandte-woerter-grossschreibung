@@ -58,7 +58,11 @@ blocks:
             - nachschlagen
       - type: text
         text: |-
-          Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen. **Langer Vokal:** Der Selbstlaut (a, e, i, o, u, ä, ö, ü) klingt gedehnt. Manchmal schreibt man dann ie, h oder ihn doppelt (sie, sehr, See); welches davon, schlägst du nach. **Kurzer Vokal:** Er klingt knapp. Danach stehen meist zwei Mitlaute, also andere Buchstaben als Selbstlaute (kommen, Brille); tz und ck zählen auch dazu (Mütze, Bäcker). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
+          Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen.
+
+          - **Langer Vokal** (der Selbstlaut klingt gedehnt): „Se“ → „See“.
+          - **Kurzer Vokal** (er klingt knapp, danach zwei Mitlaute oder tz, ck): „Müze“ → „Mütze“.
+          - **s-Laut** (s, ss oder ß): „gros“ → „groß“.
 
           Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „Epfel“ wird „Äpfel“, das ist „ä oder e“, und die Probe ist das Ableiten (Apfel).
 
@@ -151,17 +155,19 @@ blocks:
         task: |-
           Mira gibt dir ihren Text (ausgedacht):
 
-          „Gestern sah ich einen **Hunt**. **er** lag vor dem **Heuschen**. Ich glaube, **das** er müde war.“
+          „Gestern war ein Fest. Ich sah einen Könik. er stand vor dem Heuschen. Ich glaube, das er müde war. Zum Abschied gab ich meiner Oma einen Kus.“
 
-          Mach für jeden der vier Fehler drei Angaben: richtig geschrieben, Fehlerart, Probe.
+          Finde die Fehler. Schreib zu jedem die richtige Schreibung, die Fehlerart und die Probe.
         points:
-          - text: "„Hund“: Wortende, Verlängern (die Hunde)."
+          - text: "„König“: Wortende, Verlängern (die Könige)."
             source: /verlaengern-ableiten/verlaengern/#regel
           - text: "„Er“: groß oder klein, weil hier ein Satz beginnt."
             source: /gross-klein/grossschreiben/#regel
-          - text: "„Häuschen“: ä oder e (äu oder eu), Ableiten (das Haus)."
+          - text: "„Häuschen“: äu oder eu, Ableiten (das Haus)."
             source: /verlaengern-ableiten/ableiten/#regel
           - text: "„dass“: das oder dass, Ersatzprobe."
             source: /gross-klein/das-oder-dass/#regel
-        solution: "„**Hund** (Wortende, Verlängern: die Hunde). **Er** (groß oder klein, Satzanfang). **Häuschen** (äu
-          oder eu, Ableiten: das Haus). **dass** (das oder dass, Ersatzprobe: weder ‚dieses‘ noch ‚welches‘ passt).“"
+          - text: "„Kuss“: s-Laut, denn diese Zeile passt in der Tabelle zuerst; Verlängern (die Küsse)."
+            source: /verlaengern-ableiten/verlaengern/#regel
+        solution: "„**König** (Wortende, Verlängern: die Könige). **Er** (groß oder klein, Satzanfang). **Häuschen** (äu
+          oder eu, Ableiten: das Haus). **dass** (das oder dass, Ersatzprobe). **Kuss** (s-Laut, Verlängern: die Küsse).“"

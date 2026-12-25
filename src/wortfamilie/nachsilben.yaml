@@ -56,7 +56,7 @@ blocks:
           - - -bar, -los
             - Adjektiv
             - essbar, sorglos
-          - - -en, -igen, -ieren, -eln
+          - - Endung -en, auch -igen, -ieren, -eln
             - Verb
             - spielen, reinigen, halbieren, lächeln
       - type: text

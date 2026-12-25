@@ -59,7 +59,7 @@ blocks:
             - sagen, wie etwas ist
       - type: text
         text: |-
-          In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+          In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Angel“ ist „An“ keine Vorsilbe: „gel“ ist kein Stamm.
 
           **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
   - type: section
@@ -117,15 +117,16 @@ blocks:
         task: |-
           Deine Cousine schickt dir diese Nachricht (ausgedacht):
 
-          „Das Paket von Opa ist da! Ich habe es schon **eingepackt**, das Buch ist toll. Kommst du heute? Ich habe die Tür **abgeschlossen**, damit du einfach reinkommen kannst.“
+          „Gestern habe ich mich im Wald **entlaufen**, aber jetzt bin ich zu Hause. Kommst du heute? Ich habe die Tür **abgeschlossen**, damit du einfach reinkommen kannst.“
 
           Du bist verwirrt. Antworte ihr in drei bis vier Sätzen: Welche zwei Wörter passen nicht, was meint sie, und woran erkennst du es?
         points:
-          - text: "„eingepackt“ passt nicht: Sie hat das Paket ausgepackt, denn sie kennt das Buch schon."
+          - text: "„entlaufen“ passt nicht: Sie meint verlaufen, denn sie hat den Weg nicht gefunden."
             source: /wortfamilie/vorsilben/#regel
           - text: "„abgeschlossen“ passt nicht: Sie meint aufgeschlossen, denn du sollst reinkommen können."
             source: /wortfamilie/vorsilben/#regel
-          - text: Ich habe gesagt, dass die Vorsilbe die Bedeutung ändert, obwohl der Stamm gleich bleibt.
+          - text: Die Vorsilbe ändert die Bedeutung, obwohl der Stamm gleich bleibt.
             source: /wortfamilie/vorsilben/#regel
-        solution: "„Du meinst bestimmt: Du hast das Paket **ausgepackt**, sonst wüsstest du nicht, dass es ein Buch
-          ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Der Stamm bleibt jeweils gleich. Nur die Vorsilbe sagt, in welche Richtung es geht.“"
+        solution: "„Du meinst bestimmt: Du hast dich im Wald **verlaufen**, also den Weg nicht gefunden. Entlaufen heißt
+          weglaufen, zum Beispiel ein Hund. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Der Stamm
+          bleibt gleich, nur die Vorsilbe ändert die Bedeutung.“"

@@ -5,8 +5,7 @@ competencies: [verlaengern-und-ableiten]
 scope: "Verlängern prüft den Buchstaben am Wortende (b/p, d/t, g/k), Ableiten prüft ä/e und äu/eu. Man wählt die Probe je nach Lücke."
 blocks:
   - type: text
-    text: "Du kennst zwei Proben: Verlängern und Ableiten. Beim Schreiben sagt dir niemand, welche du brauchst. Das
-      entscheidest du selbst, wie bei einem Aushang, den viele lesen sollen."
+    text: "Du kennst zwei Proben: Verlängern und Ableiten. Beim Schreiben, zum Beispiel für einen Aushang, sagt dir niemand, welche du brauchst. Das entscheidest du selbst."
   - type: section
     id: einstieg
     title: Welche Probe?
@@ -35,16 +34,6 @@ blocks:
         text:
           "Bei „H_ser“ liegt die Unsicherheit beim **Selbstlaut** (Vokal), also leitest du ab: das Haus. Wäre es „Hau_“ gewesen,
           läge sie am **Ende**, und du hättest verlängern müssen. Schau deshalb zuerst, **wo** die Lücke ist."
-      - type: table
-        caption: Wann hilft welche Probe?
-        header:
-          - Stelle
-          - Probe
-        rows:
-          - - "Wortende oder vor t: b/p, d/t, g/k"
-            - Verlängern
-          - - "Vokal: ä/e, äu/eu"
-            - Ableiten
       - type: text
         text: |-
           Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke leitest du von „Wald“ ab, die zweite verlängerst du zu „Wälder“.
@@ -83,14 +72,14 @@ blocks:
               seed: 1
       - type: single-choice
         id: beide-proben
-        text: "Bei „die W_lder im Wal_“: Wie gehst du vor?"
+        text: "Bei „die H_nde an der Han_“: Wie gehst du vor?"
         options:
           - text: "Erste Lücke verlängern, zweite ableiten"
             correct: false
             info: "Umgekehrt: Der Vokal braucht ein verwandtes Wort mit a."
           - text: "Erste Lücke ableiten, zweite verlängern"
             correct: true
-            info: "ä von „Wald“, d von „Wälder“: Jede Lücke braucht ihre eigene Probe."
+            info: "ä von „Hand“, d von „Hände“: Jede Lücke braucht ihre eigene Probe."
           - text: "Erste Lücke ableiten, zweite ableiten"
             correct: false
             info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."

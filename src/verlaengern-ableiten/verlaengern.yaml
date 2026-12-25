@@ -111,19 +111,20 @@ blocks:
       - type: open-task
         id: eigene-proben
         task: |-
-          Deine kleine Schwester hat einen Zettel geschrieben (ausgedacht):
+          Deine kleine Schwester hat eine Geschichte begonnen (ausgedacht):
 
-          „Der **Hunt** liegt im **Korp**. Er sieht so **liep** aus.“
+          „Der **Zwerk** hält ein **Schilt** und einen **Stap**. Dann **hupt** er.“
 
-          Sie will wissen, warum du etwas änderst. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Ein Wort, das du prüfen musst, ist schon richtig: Welches, und woran siehst du das?
+          Sie will wissen, was du änderst und warum. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Eines der vier fett gedruckten Wörter ist schon richtig: Welches, und woran siehst du das?
         points:
-          - text: „Hund“ mit d, denn die Hunde.
+          - text: „Zwerg“ mit g, denn die Zwerge.
             source: /verlaengern-ableiten/verlaengern/#regel
-          - text: „Korb“ mit b, denn die Körbe.
+          - text: „Schild“ mit d, denn die Schilder.
             source: /verlaengern-ableiten/verlaengern/#regel
-          - text: „lieb“ mit b, denn ein lieber Hund.
+          - text: „Stab“ mit b, denn die Stäbe.
             source: /verlaengern-ableiten/verlaengern/#regel
-          - text: „liegt“ ist schon richtig, denn wir liegen.
+          - text: „hupt“ ist schon richtig, denn wir hupen.
             source: /verlaengern-ableiten/verlaengern/#regel
-        solution: "„Der **Hund** liegt im **Korb**. Er sieht so **lieb** aus. Ich habe geprüft: die Hunde, die Körbe,
-          ein lieber Hund. ‚liegt‘ durfte bleiben, denn bei ‚wir liegen‘ hört man das g.“"
+        solution:
+          "„Der **Zwerg** hält ein **Schild** und einen **Stab**. Dann hupt er.“ Ich habe verlängert: die Zwerge,
+          die Schilder, die Stäbe. „hupt“ durfte bleiben, denn bei „wir hupen“ hört man das p."

@@ -97,7 +97,7 @@ blocks:
         options:
           - text: "Weil man ein langes ä hört."
             correct: false
-            info: "Ein langes a oder e hört man in vielen Wörtern. Der Klang verrät den Buchstaben nicht."
+            info: "Ob du ä oder e schreibst, hörst du nicht sicher."
           - text: "Weil Wörter auf -er immer ein ä haben."
             correct: false
             info: "Das stimmt nicht: „Lehrer“ und „Fahrer“ enden auf -er und haben kein ä."
@@ -118,8 +118,12 @@ blocks:
           - { text: Gemälde, correct: true, info: "Ge-mäl-de: Ein gemaltes Bild. Der Stamm „mal“ steht hier mit ä." }
           - { text: Malz, correct: false, info: "Malz ist gekeimtes Getreide. Es hat nichts mit dem Malen zu tun." }
           - { text: anmalen, correct: true, info: "an-mal-en: mit Farbe bemalen." }
-          - { text: Mahlzeit, correct: false, info: "Eine Mahlzeit ist ein Essen. Stamm „mahl“ mit h." }
-        explanation: "Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen gleich, haben aber einen anderen Stamm."
+          - {
+              text: Mahlzeit,
+              correct: false,
+              info: "Eine Mahlzeit ist ein Essen. Sie gehört zu „das Mahl“, nicht zu „malen“.",
+            }
+        explanation: "Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen ähnlich, gehören aber nicht zu „malen“."
   - type: section
     id: selbst
     title: Die Wandzeitung

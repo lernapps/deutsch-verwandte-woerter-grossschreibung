@@ -114,15 +114,18 @@ blocks:
         task: |-
           Jemand hat für eine Tierkartei ein Register geschrieben (ausgedacht):
 
-          **Eber · Elefant · Elch · Ente · Eule · Esel**
+          **Barsch · Bär · Eber · Elefant · Elch · Elster · Ente · Emu · Eule · Esel**
 
-          Beim Suchen findet niemand „Elch“ und „Esel“. Ordne das Register neu. Erkläre der Person bei den zwei Fehlern, welcher Buchstabe entscheidet.
+          Beim Suchen findet niemand alles sofort. Ordne das Register neu. Erkläre bei den Fehlern, welcher Buchstabe entscheidet.
         points:
-          - text: "Die richtige Reihenfolge ist: Eber, Elch, Elefant, Ente, Esel, Eule."
+          - text: "Die richtige Reihenfolge ist: Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule."
             source: /nachschlagen/alphabet/#regel
-          - text: "„Elch“ steht vor „Elefant“: Bei „El“ sind sie gleich, dann kommt c vor e."
+          - text: "„Bär“ steht vor „Barsch“: ä zählt wie a, und „Bär“ ist früher zu Ende."
             source: /nachschlagen/alphabet/#regel
-          - text: "„Esel“ steht vor „Eule“: Beim zweiten Buchstaben kommt s vor u."
+          - text: „Elch“ steht vor „Elefant“ (c vor e), „Emu“ vor „Ente“ (m vor n).
             source: /nachschlagen/alphabet/#regel
-        solution: "„Eber, Elch, Elefant, Ente, Esel, Eule. Bei Elch und Elefant entscheidet der dritte Buchstabe: c
-          steht vor e. Bei Esel und Eule entscheidet der zweite: s steht vor u.“"
+          - text: "„Esel“ steht vor „Eule“: s steht vor u."
+            source: /nachschlagen/alphabet/#regel
+        solution: „Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule. Bei Bär und Barsch zählt ä wie a,
+          und Bär ist zuerst zu Ende. Bei Elch und Elefant entscheidet der dritte Buchstabe (c vor e), bei Emu und Ente
+          der zweite (m vor n), bei Esel und Eule auch der zweite (s vor u).“

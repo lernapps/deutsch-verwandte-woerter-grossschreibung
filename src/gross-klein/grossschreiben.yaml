@@ -82,6 +82,20 @@ blocks:
             correct: false
             info: "„ruft“ sagt, was die Katze tut. Verben bleiben klein."
         explanation: "Prüfe jedes Wort: Passt ein Artikel davor?"
+      - type: single-choice
+        id: anrede
+        text: Du fragst eine Lehrerin in einer Nachricht. Welcher Satz ist richtig?
+        options:
+          - text: Haben sie heute Zeit?
+            correct: false
+            info: Du redest die Lehrerin direkt und höflich an, dann schreibst du „Sie“ groß.
+          - text: Haben Sie heute Zeit?
+            correct: true
+            info: „Sie“ ist hier die höfliche Anrede.
+          - text: Haben Sie Heute Zeit?
+            correct: false
+            info: „heute“ ist kein Nomen und bleibt klein.
+        explanation: Die höfliche Anrede schreibst du groß.
   - type: section
     id: selbst
     title: Eine Nachricht an Jonas
@@ -89,19 +103,19 @@ blocks:
       - type: open-task
         id: eigene-grossschreibung
         task: |-
-          Diese Nachricht wurde ganz klein getippt (ausgedacht):
+          Diese Nachricht an eine Lehrerin wurde ganz klein getippt (ausgedacht):
 
-          „hallo jonas! morgen bringt mila ihren hund mit. wir treffen uns im park und essen kuchen.“
+          „guten tag, frau kaya! können sie mir sagen, ob mila morgen ihren hund mitbringen darf? wir wollen im park kuchen essen.“
 
-          Schreib sie richtig ab. Erkläre dann zu „kuchen“ und zu einem Wort, das klein bleibt, warum.
+          Schreib sie richtig ab. Erkläre dann, warum du „sie“ und „ihren“ so geschrieben hast.
         points:
-          - text: „Hallo“, „Morgen“ und „Wir“ sind groß, weil sie am Satzanfang stehen.
+          - text: Die Satzanfänge „Guten“, „Können“ und „Wir“ sind groß, ebenso der Name „Mila“ und „Frau Kaya“.
             source: /gross-klein/grossschreiben/#regel
-          - text: „Jonas“ und „Mila“ sind Namen und darum groß.
+          - text: „Hund“, „Park“, „Kuchen“ und „Tag“ sind Nomen und darum groß.
             source: /gross-klein/grossschreiben/#regel
-          - text: "„Hund“, „Park“ und „Kuchen“ sind Nomen, auch „Kuchen“ ohne Artikel: den Kuchen."
+          - text: „Sie“ ist groß, weil ich Frau Kaya höflich anrede.
             source: /gross-klein/grossschreiben/#regel
-          - text: "Mein Wort, das klein bleibt, ist kein Nomen, zum Beispiel „bringt“: Es sagt, was jemand tut."
+          - text: „ihren“ bleibt klein, weil Milas Hund gemeint ist und nicht der von Frau Kaya.
             source: /gross-klein/grossschreiben/#regel
-        solution: „Hallo Jonas! Morgen bringt Mila ihren Hund mit. Wir treffen uns im Park und essen Kuchen.“ „Kuchen“
-          ist groß, weil man „den Kuchen“ sagen kann. „bringt“ bleibt klein, weil es sagt, was Mila tut.
+        solution: „Guten Tag, Frau Kaya! Können Sie mir sagen, ob Mila morgen ihren Hund mitbringen darf? Wir wollen im
+          Park Kuchen essen.“ „Sie“ ist die höfliche Anrede für Frau Kaya. „ihren“ meint Milas Hund, darum ist es klein.

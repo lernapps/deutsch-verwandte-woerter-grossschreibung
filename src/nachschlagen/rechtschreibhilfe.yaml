@@ -114,19 +114,20 @@ blocks:
       - type: open-task
         id: nachschlagen
         task: |-
-          Vor dem Abschicken zeigt das Programm nichts an (ausgedacht):
+          Bevor du die Mail abschickst, ist im Programm nur ein Wort rot unterstrichen: „Smilla“ (ausgedacht):
 
-          „Liebe Oma, ich hoffe, **das** es dir gut geht. Wir sind **seid** Montag mit dem **Rat** unterwegs. Wir sehen uns **wider**!“
+          „Liebe Oma, ich hoffe, das es dir gut geht. Wir sind seid Montag am Mehr. Hier gibt es fiel Eis. Tante Smilla ist auch da.“
 
-          Finde die vier Fehler. Schreib bei jedem, wie das Wort richtig heißt und wie du das prüfst (Probe oder Nachschlagen).
+          Welche Wörter sind wirklich falsch, und ist „Smilla“ ein Fehler? Schreib jeden Fehler richtig und wie du ihn prüfst.
         points:
           - text: "„dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe."
             source: /gross-klein/das-oder-dass/#regel
-          - text: "„seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit. Prüfen: nachschlagen."
-            source: /nachschlagen/rechtschreibhilfe/#regel
-          - text: "„Rad“: Verlängern zeigt das d (die Räder), gemeint ist das Fahrrad."
-            source: /verlaengern-ableiten/verlaengern/#regel
-          - text: "„wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint. Prüfen: nachschlagen."
-            source: /nachschlagen/rechtschreibhilfe/#regel
-        solution: |-
-          „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (nachschlagen: Zeit, nicht ‚ihr seid‘), mit dem **Rad** (die Räder), wir sehen uns **wieder** (nachschlagen: noch einmal; ‚wider‘ heißt gegen).“
+          - text: "„seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen."
+            source: /gross-klein/das-oder-dass/#regel
+          - text: "„Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung."
+            source: /gross-klein/das-oder-dass/#regel
+          - text: "„Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt."
+            source: /gross-klein/das-oder-dass/#regel
+        solution:
+          "„**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei
+          nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“"
