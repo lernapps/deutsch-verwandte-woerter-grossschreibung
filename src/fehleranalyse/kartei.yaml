@@ -4,40 +4,74 @@ description: "Eigene Fehlerwörter nach Fächern sammeln und gezielt üben."
 competencies: [rechtschreibfehler-analysieren]
 scope: "Die Fehlerkartei sammelt Wörter des Kindes in Fächern nach Fehlerart. Sie bleibt nur auf dem Gerät und bewertet nichts."
 blocks:
+  - type: text
+    text: Du kannst Fehler berichtigen und einordnen. Ein einzelner Fehler sagt aber wenig. Erst wenn du viele sammelst,
+      siehst du, was du als Nächstes üben solltest.
   - type: section
     id: einstieg
     title: Warum sammeln?
     blocks:
+      - type: text
+        text: Du hast „Hunt“ geschrieben.
       - type: single-choice
         id: warum
-        text: "Du hast „Hunt“ geschrieben. Was hilft dir für das nächste Mal am meisten?"
+        text: Was hilft dir für das nächste Mal am meisten?
         options:
-          - text: "Das Wort zehnmal hintereinander abschreiben."
+          - text: Das Wort zehnmal hintereinander abschreiben.
             correct: false
-            info: "Abschreiben ohne Nachdenken trainiert die Probe nicht."
-          - text: "Die Fehlerart erkennen und die Probe üben."
+            info: Abschreiben ohne Nachdenken trainiert die Probe nicht.
+          - text: Die Fehlerart erkennen und die Probe üben.
             correct: true
-            info: "So kannst du auch andere Wörter mit derselben Art prüfen."
-          - text: "Nur das eine Wort auswendig lernen."
+            info: So kannst du auch andere Wörter mit derselben Art prüfen.
+          - text: Nur das eine Wort auswendig lernen.
             correct: false
-            info: "Dann hilft es dir bei anderen Wörtern mit derselben Fehlerart nicht."
-        explanation: "Die Kartei ordnet nach der Art des Fehlers."
+            info: Dann hilft es dir bei anderen Wörtern mit derselben Fehlerart nicht.
+        explanation: Die Kartei ordnet nach der Art des Fehlers.
   - type: section
-    id: kartei
+    id: regel
+    title: Fächer zeigen, wo du übst
+    blocks:
+      - type: text
+        text: |-
+          Wenn du „Hunt“ ins Fach **Wortende** legst, lernst du nicht nur dieses Wort. Du übst mit dem Verlängern alle Wörter dieser Art. Liegen in einem Fach viele Wörter, lohnt sich diese Probe zuerst. Ein Wort im Fach **Merkwort** ist anders: Keine Probe hilft, du schlägst nach und merkst es dir.
+
+          **Merke: Das vollste Fach übst du zuerst.**
+  - type: section
+    id: uebung
     title: Deine Fächer
     blocks:
       - type: text
-        text: "Leg deine eigenen Fehlerwörter in die Fächer. Sie bleiben nur auf diesem Gerät. Schreib keine Namen oder persönlichen Sachen auf."
+        text: Leg deine eigenen Fehlerwörter in die Fächer. Sie bleiben nur auf diesem Gerät. Schreib keine Namen oder
+          persönlichen Sachen auf.
       - type: vue-component
         id: karteikasten
         component: Fehlerkartei
         props:
-          texte: { data: meldungen }
-        nojs: "Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier machen: ein Fach je Fehlerart (Groß oder klein, das oder dass, Wortende, ä oder e, langer Vokal, kurzer Vokal, s-Laut, Merkwort)."
+          texte:
+            data: meldungen
+        nojs: "Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier machen: ein Fach je Fehlerart (Groß
+          oder klein, das oder dass, Wortende, ä oder e, langer Vokal, kurzer Vokal, s-Laut, Merkwort)."
+  - type: section
+    id: selbst
+    title: Nicos Liste
+    blocks:
       - type: open-task
         id: drei-woerter
-        task: "Such in eigenen Texten drei Fehler. Leg die Wörter richtig geschrieben in die Fächer und erkläre zu einem, welche Probe dir beim nächsten Mal hilft."
+        task: |-
+          Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht):
+
+          „**Hunt**, **Kint**, **Walt**, **Beume**, das **buch**, **Fater**“
+
+          Nico hat nur wenig Zeit. Rate: Was übt Nico zuerst, und warum? Sag auch zu jedem anderen Fehler, was hilft.
         points:
-          - { text: "Jedes Wort liegt im passenden Fach.", source: /fehleranalyse/fehler-finden/#regel }
-          - { text: "Die genannte Probe passt zur Fehlerart.", source: /fehleranalyse/fehler-finden/#regel }
-        solution: "Zum Beispiel: „Wald“ im Fach Wortende. Beim nächsten Mal verlängere ich: die Wälder."
+          - text: "Zuerst Verlängern: „Hund“, „Kind“ und „Wald“ sind dieselbe Art, das sind die meisten."
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: "„Bäume“: Ableiten von „Baum“."
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: "„Buch“: Artikelprobe, „das Buch“."
+            source: /gross-klein/artikelprobe/#regel
+          - text: "„Vater“ ist ein Merkwort: nachschlagen und merken."
+            source: /fehleranalyse/fehler-finden/#regel
+        solution: "„Fang mit dem Verlängern an: **Hund**, **Kind** und **Wald** sind drei Fehler derselben Art. Danach
+          **Bäume** (Ableiten: Baum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen,
+          das schlägst du nach und merkst es dir.“"

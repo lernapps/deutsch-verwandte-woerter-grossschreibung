@@ -4,50 +4,64 @@ description: "Verben mit Vorsilben bilden und die neue Bedeutung verstehen."
 competencies: [ableitung]
 scope: "Vorsilben wie ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, zurück-, ver-, be-, ent-, zer-, un-, miss- ändern die Bedeutung. Der Stamm und seine Schreibung bleiben gleich (fahren, abfahren)."
 blocks:
+  - type: text
+    text: "Du kennst den Stamm und seine Familie. Mit Vorsilben kommen neue Mitglieder dazu. Das solltest du genau
+      wissen, wenn du jemandem schreibst: Eine falsche Vorsilbe sagt etwas anderes, als du meinst."
   - type: section
     id: einstieg
-    title: Probier zuerst
+    title: Ein Geschenk
     blocks:
+      - type: text
+        text: "Jonas schreibt: „Ich bin so gespannt! Gleich darf ich das Geschenk **einpacken**.“ Er meint: Er bekommt
+          es und macht das Papier ab."
       - type: single-choice
         id: vorsilbe-erst
-        text: "Du holst ein Geschenk aus dem Papier. Welches Wort passt?"
+        text: Welches Wort sagt, was Jonas meint?
         options:
           - text: einpacken
             correct: false
-            info: "Beim Einpacken steckst du etwas hinein, in Papier oder in eine Tasche."
+            info: Beim Einpacken steckst du etwas hinein, in Papier oder in eine Tasche.
           - text: auspacken
             correct: true
             info: "„aus“ heißt hier: heraus aus der Verpackung."
           - text: anpacken
             correct: false
-            info: "„anpacken“ heißt, etwas fest anfassen oder kräftig mithelfen."
-        explanation: "Die Vorsilbe macht aus demselben Verb ein neues Wort mit neuer Bedeutung."
+            info: „anpacken“ heißt, etwas fest anfassen oder kräftig mithelfen.
+        explanation: Die Vorsilbe macht aus demselben Verb ein neues Wort mit neuer Bedeutung.
   - type: section
     id: regel
-    title: Vorsilbe plus Stamm
+    title: Vorsilbe und Stamm
     blocks:
-      - type: table
-        caption: Was macht die Vorsilbe mit „schreiben“?
-        header: [Wort, Bedeutung]
-        rows:
-          - ["schreiben", "Wörter aufs Papier bringen"]
-          - ["abschreiben", "etwas, das schon dasteht, übertragen"]
-          - ["aufschreiben", "auf einen Zettel schreiben"]
-          - ["sich verschreiben", "aus Versehen falsch schreiben"]
-          - ["beschreiben", "sagen, wie etwas ist"]
+      - type: text
+        text: "„einpacken“ und „auspacken“ haben denselben Stamm **pack**. Nur die Vorsilbe ist anders, und sie dreht
+          die Richtung um: hinein oder heraus. Ein neues Wort, das du so aus einem Stamm baust, heißt **Ableitung**.
+          Die Vorsilbe ändert die Bedeutung, aber nicht die Schreibung des Stamms: **schreib** bleibt **schreib**. Vorsilben
+          wie ver-, be-, ent-, zer-, un- und miss- machen das auch: entdecken, unklar, missverstehen."
       - type: definition
         term: Ableitung
-        explanation: "Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er."
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**. Auch **ver-, be-, ent-, zer-, un-, miss-** sind Vorsilben: entdecken, unklar, missverstehen."
-      - type: example
-        title: Achtung
-        blocks:
-          - type: text
-            text: "**Beispiel:** vor + lesen = vorlesen (laut für andere).\n\n**Gegenbeispiel:** „Ampel“ hat keine Vorsilbe „am“: Ohne sie bleibt kein Wort.\n\n**Typischer Fehler:** die Vorsilbe einzeln schreiben: ich muss *ab schreiben*. Richtig: abschreiben."
+        explanation: "Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr
+          + er."
+      - type: table
+        caption: Was macht die Vorsilbe mit „schreiben“?
+        header:
+          - Wort
+          - Bedeutung
+        rows:
+          - - schreiben
+            - Wörter aufs Papier bringen
+          - - abschreiben
+            - etwas, das schon dasteht, übertragen
+          - - aufschreiben
+            - auf einen Zettel schreiben
+          - - sich verschreiben
+            - aus Versehen falsch schreiben
+          - - beschreiben
+            - sagen, wie etwas ist
+      - type: text
+        text: |-
+          Zusammen bleibt das Wort im Infinitiv: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+
+          **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
   - type: section
     id: uebung
     title: Übung
@@ -94,11 +108,25 @@ blocks:
             correct: false
             info: "„auffahren“ heißt, von hinten gegen etwas fahren oder auf die Autobahn fahren."
         explanation: "Alle drei Wörter haben den Stamm „fahr“. Die Vorsilbe entscheidet, was gemeint ist."
+  - type: section
+    id: selbst
+    title: Eine verwirrende Nachricht
+    blocks:
       - type: open-task
         id: eigene-vorsilben
-        task: "Nimm das Verb „stellen“ und bilde zwei Wörter mit verschiedenen Vorsilben. Schreib zu jedem einen Satz, der die Bedeutung zeigt."
+        task: |-
+          Deine Cousine schickt dir diese Nachricht (ausgedacht):
+
+          „Das Paket von Opa ist da! Ich habe es schon **eingepackt**, das Buch ist toll. Kommst du heute? Ich habe die Tür **abgeschlossen**, damit du einfach reinkommen kannst.“
+
+          Du bist verwirrt. Antworte ihr in drei bis vier Sätzen: Welche zwei Wörter passen nicht, was meint sie, und woran erkennst du es?
         points:
-          - { text: "Beide Wörter beginnen mit einer anderen Vorsilbe.", source: /wortfamilie/vorsilben/#regel }
-          - { text: "Jeder Satz zeigt, was das Wort bedeutet.", source: /wortfamilie/vorsilben/#regel }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: „Ich **bestelle** ein Eis.“ und „Wir **verstellen** den Sitz.“"
+          - text: "„eingepackt“ passt nicht: Sie hat das Paket ausgepackt, denn sie kennt das Buch schon."
+            source: /wortfamilie/vorsilben/#regel
+          - text: "„abgeschlossen“ passt nicht: Sie meint aufgeschlossen, denn du sollst reinkommen können."
+            source: /wortfamilie/vorsilben/#regel
+          - text: Ich habe gesagt, dass die Vorsilbe die Bedeutung ändert, obwohl der Stamm gleich bleibt.
+            source: /wortfamilie/vorsilben/#regel
+        solution: "„Du meinst bestimmt: Du hast das Paket **ausgepackt**, sonst wüsstest du nicht, dass es ein Buch
+          ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Es sind dieselben Stämme ‚pack‘ und
+          ‚schloss‘. Nur die Vorsilbe sagt, in welche Richtung es geht.“"

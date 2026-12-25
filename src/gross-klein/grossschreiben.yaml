@@ -2,47 +2,40 @@
 title: Was schreibst du groß?
 description: "Satzanfänge, Namen und Nomen groß schreiben."
 competencies: [grossschreibung]
-scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang."
+scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang. Nomen erkennt man, wenn man der, die oder das davorsetzen kann."
 blocks:
+  - type: text
+    text: "Bisher ging es um Buchstaben in einem Wort. Jetzt geht es um den ersten: groß oder klein? In einer Nachricht
+      an eine Lehrerin oder an eine neue Bekannte sieht man sofort, ob du darauf geachtet hast."
   - type: section
     id: einstieg
     title: Was ist groß?
     blocks:
+      - type: text
+        text: "Alles klein: **der kleine hund läuft**."
       - type: single-choice
         id: welches-gross
-        text: "Welches Wort gehört in „der kleine hund läuft“ groß geschrieben (ohne Satzanfang)?"
+        text: Welches Wort schreibst du außer dem Satzanfang noch groß?
         options:
           - text: kleine
             correct: false
-            info: "„kleine“ beschreibt den Hund. Es ist ein Adjektiv."
+            info: „kleine“ beschreibt den Hund. Es ist ein Adjektiv.
           - text: läuft
             correct: false
-            info: "„läuft“ sagt, was der Hund tut. Es ist ein Verb."
+            info: „läuft“ sagt, was der Hund tut. Es ist ein Verb.
           - text: hund
             correct: true
             info: "„Hund“ ist ein Nomen: der Hund."
-        explanation: "Nomen schreibt man groß."
+        explanation: Nomen schreibt man groß.
   - type: section
     id: regel
-    title: Die Großschreibung
+    title: Anfang, Namen, Nomen
     blocks:
-      - type: table
-        caption: Was schreibst du groß?
-        header: [Was, Beispiel]
-        rows:
-          - ["Satzanfang", "Heute regnet es."]
-          - ["Namen", "Mila, Köln"]
-          - ["Nomen", "der Kürbis, die Katze"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst (die Artikelprobe, die du gleich genauer übst). Wörter mit -heit, -keit oder -ung sind auch Nomen."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Der Hund rennt.“: „Der“ (Satzanfang) und „Hund“ (Nomen).\n\n**Gegenbeispiel:** „schnell“ beschreibt, wie etwas geschieht, und bleibt klein.\n\n**Typischer Fehler:** ein Adjektiv groß schreiben, weil es wichtig wirkt."
+      - type: text
+        text: |-
+          Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit und -ung sind ebenfalls Nomen.
+
+          **Merke: Groß sind Satzanfang, Namen und Nomen.**
   - type: section
     id: uebung
     title: Übung
@@ -89,10 +82,26 @@ blocks:
             correct: false
             info: "„ruft“ sagt, was die Katze tut. Verben bleiben klein."
         explanation: "Prüfe jedes Wort: Passt ein Artikel davor?"
+  - type: section
+    id: selbst
+    title: Eine Nachricht an Jonas
+    blocks:
       - type: open-task
         id: eigene-grossschreibung
-        task: "Schreib zwei Sätze, in denen ein Name und mindestens ein Nomen ohne Artikel vorkommen."
+        task: |-
+          Diese Nachricht wurde ganz klein getippt (ausgedacht):
+
+          „hallo jonas! morgen bringt mila ihren hund mit. wir treffen uns im park und essen kuchen.“
+
+          Schreib sie richtig ab. Erkläre dann zu „kuchen“ und zu einem Wort, das klein bleibt, warum.
         points:
-          - { text: "Jeder Satzanfang und der Name sind groß.", source: /gross-klein/grossschreiben/#regel }
-          - { text: "Auch das Nomen ohne Artikel ist groß.", source: /gross-klein/grossschreiben/#regel }
-        solution: "Zum Beispiel: „Heute trinkt Mira Kakao. Morgen backt sie Kuchen.“"
+          - text: „Hallo“, „Morgen“ und „Wir“ sind groß, weil sie am Satzanfang stehen.
+            source: /gross-klein/grossschreiben/#regel
+          - text: „Jonas“ und „Mila“ sind Namen und darum groß.
+            source: /gross-klein/grossschreiben/#regel
+          - text: "„Hund“, „Park“ und „Kuchen“ sind Nomen, auch „Kuchen“ ohne Artikel: den Kuchen."
+            source: /gross-klein/grossschreiben/#regel
+          - text: "Mein Wort, das klein bleibt, ist kein Nomen, zum Beispiel „bringt“: Es sagt, was jemand tut."
+            source: /gross-klein/grossschreiben/#regel
+        solution: „Hallo Jonas! Morgen bringt Mila ihren Hund mit. Wir treffen uns im Park und essen Kuchen.“ „Kuchen“
+          ist groß, weil man „den Kuchen“ sagen kann. „bringt“ bleibt klein, weil es sagt, was Mila tut.

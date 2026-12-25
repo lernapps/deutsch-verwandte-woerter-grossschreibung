@@ -4,45 +4,55 @@ description: "Zu einer Wortform die Grundform bilden, unter der du sie im Wörte
 competencies: [alphabet-und-grundform]
 scope: "Im Wörterbuch stehen die Grundformen: Verben im Infinitiv (gehen), Nomen in der Einzahl (Haus), Adjektive ohne Steigerung (groß). Gebeugte Formen (ging, Häuser, größer) führt man zurück."
 blocks:
+  - type: text
+    text: "Du kannst Wörter nach dem Alphabet ordnen. Im Satz steht aber oft eine veränderte Form: „er ging“, „die
+      Häuser“. Wer genau diese Form sucht, sucht oft vergeblich."
   - type: section
     id: einstieg
     title: Wo steht „ging“?
     blocks:
+      - type: text
+        text: In deinem Text steht **ging**. Du schlägst nach und findest keinen eigenen Eintrag dafür.
       - type: single-choice
         id: ging
-        text: "Du suchst „ging“. Unter welchem Wort schaust du nach?"
+        text: Unter welchem Wort schaust du nach?
         options:
           - text: ging
             correct: false
-            info: "Wörterbücher führen nicht jede Form einzeln."
+            info: Wörterbücher führen nicht jede Form einzeln.
           - text: gehen
             correct: true
-            info: "Das ist die Grundform (Infinitiv)."
+            info: Das ist die Grundform (Infinitiv).
           - text: Gang
             correct: false
-            info: "„Gang“ ist ein Nomen mit eigenem Eintrag, aber nicht die Grundform von „ging“."
-        explanation: "Schlag unter der Grundform nach."
+            info: „Gang“ ist ein Nomen mit eigenem Eintrag, aber nicht die Grundform von „ging“.
+        explanation: Schlag unter der Grundform nach.
   - type: section
     id: regel
-    title: So findest du die Grundform
+    title: Zurück zur Grundform
     blocks:
+      - type: text
+        text: "„ging“ ist eine Form von **gehen**. Im Wörterbuch steht jedes Wort in seiner **Grundform**, und unter
+          ihr stehen die anderen Formen. Du findest sie mit einer kurzen Frage: Beim Verb bildest du den Satz mit „wir
+          …“ und „heute“: heute **gehen** wir. Beim Nomen nimmst du die Einzahl: ein **Haus**. Beim Adjektiv die Form
+          ohne Vergleich: größer wird zu **groß**, besser zu **gut**."
       - type: table
         caption: Welche Frage führt zur Grundform?
-        header: [Wortart, So geht es]
+        header:
+          - Wortart
+          - So geht es
         rows:
-          - ["Verb", "„wir …“ in der Gegenwart: heute gehen wir"]
-          - ["Nomen", "Einzahl: ein Haus"]
-          - ["Adjektiv", "ohne Vergleich: größer → groß, besser → gut"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß)."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Häuser“: ein Haus.\n\n**Gegenbeispiel:** „Messer“ ist nicht die Mehrzahl von „Mess“: Es ist schon die Grundform.\n\n**Typischer Fehler:** die gebeugte Form suchen und aufgeben."
+          - - Verb
+            - „wir …“ in der Gegenwart
+          - - Nomen
+            - "Einzahl: ein …"
+          - - Adjektiv
+            - "ohne Vergleich: größer → groß"
+      - type: text
+        text: |-
+          Aber nicht jedes Wort, das wie eine veränderte Form aussieht, ist eine: „Messer“ ist schon die Grundform.
+
+          **Merke: Bevor du suchst, bilde die Grundform.**
   - type: section
     id: uebung
     title: Übung
@@ -84,11 +94,26 @@ blocks:
             correct: false
             info: "Auch das ist eine gebeugte Form."
         explanation: "Die Grundform eines Verbs ist der Infinitiv."
+  - type: section
+    id: selbst
+    title: Lenas Problem
+    blocks:
       - type: open-task
         id: eigene-grundformen
-        task: "Schreib drei Sätze mit je einem veränderten Wort (zum Beispiel „sang“) und gib dahinter die Grundform an."
+        task: |-
+          Lena schreibt dir (ausgedacht):
+
+          „Ich will prüfen, ob ich ‚aß‘, ‚Nüsse‘ und ‚besser‘ richtig geschrieben habe. Ich finde sie nicht als eigene Einträge. Ist mein Wörterbuch kaputt?“
+
+          Antworte ihr: Unter welchen Wörtern sucht sie, und wie kommt sie darauf?
         points:
-          - { text: "Verben stehen in der Grundform mit „wir … heute“.", source: /nachschlagen/grundform/#regel }
-          - { text: "Nomen stehen in der Einzahl, Adjektive ohne Vergleich.", source: /nachschlagen/grundform/#regel }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen) „Sie aß schnell.“ (essen)"
+          - text: "Das Buch ist nicht kaputt: Die Wörter stehen unter ihrer Grundform."
+            source: /nachschlagen/grundform/#regel
+          - text: "„aß“: Grundform „essen“ (heute essen wir)."
+            source: /nachschlagen/grundform/#regel
+          - text: "„Nüsse“: Grundform „Nuss“ (eine Nuss)."
+            source: /nachschlagen/grundform/#regel
+          - text: "„besser“: Grundform „gut“ (ohne Vergleich)."
+            source: /nachschlagen/grundform/#regel
+        solution: "„Dein Buch ist in Ordnung. Du musst unter der Grundform suchen: ‚aß‘ unter **essen** (heute essen
+          wir), ‚Nüsse‘ unter **Nuss** (eine Nuss) und ‚besser‘ unter **gut**, weil ‚besser‘ eine Vergleichsform ist.“"

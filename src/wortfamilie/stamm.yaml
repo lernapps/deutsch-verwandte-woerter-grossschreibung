@@ -4,28 +4,42 @@ description: "Den Stamm eines Wortes finden und Vorsilben, Nachsilben und Endung
 competencies: [wortfamilie]
 scope: "Der Wortstamm ist der Teil, der in verwandten Wörtern gleich bleibt. Vorsilben stehen davor (ab-, ge-, ver-), Nachsilben und Endungen dahinter (-er, -lich, -chen, -en). Der Stamm kann einen Umlaut bekommen (fahr, Fähr)."
 blocks:
+  - type: text
+    text: "Beim Schreiben bist du unsicher: Kommt in **Bäckerei** ein ä oder ein e? Das klärt oft ein verwandtes Wort.
+      Um Verwandte zu finden, musst du zuerst wissen, welcher Teil eines Wortes ihnen gemeinsam ist."
   - type: section
     id: einstieg
     title: Was bleibt gleich?
     blocks:
+      - type: text
+        text: "Lies die drei Wörter: **spielen**, der **Spieler**, **verspielt**. Alle haben etwas mit dem Spielen zu
+          tun."
       - type: single-choice
         id: gleich
-        text: "Was bleibt in „spielen“, „Spieler“ und „verspielt“ gleich?"
+        text: Welche Buchstaben stehen in allen drei Wörtern und tragen die Bedeutung?
         options:
           - text: spiel
             correct: true
-            info: "Die Buchstaben „spiel“ kommen in allen drei Wörtern vor und tragen die Bedeutung."
+            info: „spiel“ kommt in allen drei Wörtern vor und hat mit dem Spielen zu tun.
           - text: spiele
             correct: false
-            info: "„spiele“ steckt nicht in „Spieler“ als eigener Teil, und „verspielt“ hat kein e nach „spiel“."
+            info: "In „Spieler“ und „verspielt“ gehört das e nicht fest zu dem Teil: „verspielt“ hat nach „spiel“ kein
+              e."
           - text: ver
             correct: false
-            info: "„ver“ kommt nur in „verspielt“ vor. Es ist eine Vorsilbe."
-        explanation: "Der gleiche Teil heißt Wortstamm."
+            info: „ver“ kommt nur in „verspielt“ vor.
+        explanation: Der gleiche Teil heißt Wortstamm.
   - type: section
     id: regel
-    title: Bausteine
+    title: Vorne, Stamm, hinten
     blocks:
+      - type: text
+        text: "In allen drei Wörtern steckt **spiel**. Was davor und dahinter steht, wechselt: **ver-** und **-t** bei
+          „verspielt“, **-er** bei „Spieler“, **-en** bei „spielen“. Der Teil, der bleibt und die Bedeutung trägt, ist
+          der **Wortstamm**. Die Bausteine davor heißen Vorsilben, die dahinter Nachsilben oder Endungen."
+      - type: definition
+        term: Wortstamm
+        explanation: "Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en."
       - type: definition
         term: Vorsilbe
         explanation: "Ein Baustein vor dem Stamm: **ab**fahren, **ge**spielt."
@@ -33,24 +47,10 @@ blocks:
         term: Nachsilbe
         explanation: "Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten."
       - type: text
-        text: "Alle Wörter mit demselben Stamm bilden eine **Wortfamilie**, zum Beispiel spielen, Spieler, verspielt."
-      - type: table
-        caption: Welche Teile stecken in diesen Wörtern?
-        header: [Wort, Vorsilbe, Stamm und Rest]
-        rows:
-          - ["abfahren", "ab", "fahr + en"]
-          - ["Gebäck", "Ge", "bäck"]
-          - ["freundlich", "keine", "freund + lich"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bleibt, ist der **Stamm**."
-      - type: example
-        title: So gehst du vor
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.\n\n**Gegenbeispiel:** „Geld“ fängt mit „Ge“ an, aber der Rest „ld“ ist kein Stamm. Also ist „Ge“ hier keine Vorsilbe.\n\n**Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen."
+        text: |-
+          Darum schneidest du zuerst vorn ab und dann hinten. In „Einfahrt“ fällt vorn „Ein“ weg und hinten „t“, übrig bleibt **fahr**. Aber Vorsicht: Nur weil ein Wort mit „Ge“ anfängt, ist das noch keine Vorsilbe. Bei „Geld“ bliebe „ld“ übrig, und das ist kein Stamm, der etwas bedeutet.
+
+          **Merke: Ein Baustein darf nur weg, wenn das, was übrig bleibt, noch ein Stamm mit Bedeutung ist.**
   - type: section
     id: uebung
     title: Übung
@@ -97,14 +97,28 @@ blocks:
             correct: true
             info: "„Bäck“ passt zu „backen“, mit Umlaut."
         explanation: "Der Stamm „back“ wird hier zu „bäck“."
+  - type: section
+    id: selbst
+    title: Ein Streit über „Geld“
+    blocks:
       - type: open-task
         id: eigene-staemme
-        task: "Wähl einen Stamm, zum Beispiel „lauf“. Schreib drei Wörter mit diesem Stamm auf und unterstreiche auf Papier jedes Mal den Stamm. Erkläre in einem Satz, was sich an einem der Wörter ändert."
+        task: |-
+          Dein Freund Ali hat Wörter zerlegt (ausgedacht) und fragt dich, ob alles stimmt:
+
+          „**Gelaufen** = Ge + lauf + en. **Geld** = Ge + ld. **Vergessen** und **Verkauf**: Bei beiden ist vorn ‚Ver‘ die Vorsilbe, also ist der Stamm ‚gess‘ und ‚kauf‘. **Läufer** hat den Stamm ‚läuf‘, deshalb gehört es nicht zu ‚laufen‘.“
+
+          Antworte Ali in drei bis fünf Sätzen. Sag, was bei „Geld“ und bei „Läufer“ nicht stimmt, und warum.
         points:
-          - { text: "Alle drei Wörter haben denselben Stamm.", source: /wortfamilie/stamm/#regel }
-          - {
-              text: "Du hast erklärt, was vor oder hinter dem Stamm steht oder wie er sich ändert.",
-              source: /wortfamilie/stamm/#regel,
-            }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: laufen, der Läufer, verlaufen. In „Läufer“ wird aus au ein äu, hinten steht -er."
+          - text: "„Geld“: Ge ist hier keine Vorsilbe, denn „ld“ ist kein Stamm mit Bedeutung. Das Wort bleibt ganz."
+            source: /wortfamilie/stamm/#regel
+          - text: "„Läufer“: Er gehört zu „laufen“. Der Stamm „lauf“ wird hier nur zu „läuf“."
+            source: /wortfamilie/stamm/#regel
+          - text:
+              "Ich habe erklärt, woran man eine Vorsilbe erkennt: Was übrig bleibt, muss noch ein Stamm mit Bedeutung
+              sein."
+            source: /wortfamilie/stamm/#regel
+        solution:
+          "„Bei ‚Geld‘ darfst du ‚Ge‘ nicht abschneiden. Übrig bliebe ‚ld‘, und das bedeutet nichts. Und ‚Läufer‘
+          gehört sehr wohl zu ‚laufen‘: Ein Läufer läuft. Der Stamm ‚lauf‘ bekommt hier nur einen Umlaut und heißt ‚läuf‘.
+          Ein Baustein ist nur dann eine Vorsilbe, wenn danach noch ein Stamm mit Bedeutung steht.“"

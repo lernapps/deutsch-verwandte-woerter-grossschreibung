@@ -4,66 +4,84 @@ description: "Aus Stämmen mit Nachsilben Nomen und Adjektive bilden und richtig
 competencies: [ableitung]
 scope: "Nachsilben wie -heit, -keit, -ung, -schaft, -nis bilden Nomen (groß). Nachsilben wie -lich, -ig, -isch, -bar, -los bilden Adjektive (klein). Vorsilben, Stamm und Nachsilben werden zusammen geschrieben."
 blocks:
+  - type: text
+    text: "Vorsilben ändern, was ein Wort bedeutet. Nachsilben hinten können noch mehr: Sie entscheiden oft, ob du
+      ein Wort groß oder klein schreibst. Das hilft dir, wenn du ein Plakat oder eine Einladung schreibst."
   - type: section
     id: einstieg
-    title: Groß oder klein?
+    title: Zwei Wörter aus „frei“
     blocks:
+      - type: text
+        text: Aus „frei“ kann man **frei**heit und **frei**lich machen. Nur eines davon schreibt man groß.
       - type: single-choice
         id: nach-erst
-        text: "Aus „frei“ wird ein Nomen. Wie schreibst du es richtig?"
+        text: Aus „frei“ wird ein Nomen. Wie schreibst du es richtig?
         options:
           - text: freiheit
             correct: false
-            info: "Wörter auf -heit sind Nomen, und Nomen schreibst du groß."
+            info: Wörter auf -heit sind Nomen, und Nomen schreibst du groß.
           - text: Freilich
             correct: false
-            info: "„freilich“ ist kein Nomen und heißt so viel wie „natürlich“."
+            info: „freilich“ ist kein Nomen und heißt so viel wie „natürlich“.
           - text: Freiheit
             correct: true
-            info: "-heit macht aus „frei“ ein Nomen. Nomen schreibst du groß."
-        explanation: "Die Nachsilbe sagt dir die Wortart."
+            info: -heit macht aus „frei“ ein Nomen. Nomen schreibst du groß.
+        explanation: Die Nachsilbe sagt dir die Wortart.
   - type: section
     id: regel
-    title: Nachsilben und Wortarten
+    title: Die Nachsilbe verrät die Wortart
     blocks:
+      - type: text
+        text: "„Freiheit“ ist groß, weil **-heit** aus dem Stamm ein Nomen macht. „freilich“ ist klein, weil **-lich**
+          kein Nomen macht. Du musst also nicht raten: Schau hinten auf das Wort."
       - type: table
         caption: Welche Wortart macht die Nachsilbe?
-        header: [Nachsilbe, Wortart, Beispiel]
+        header:
+          - Nachsilbe
+          - Wortart
+          - Beispiel
         rows:
-          - ["-heit, -keit, -ung", "Nomen", "Freiheit, Heiterkeit, Meinung"]
-          - ["-schaft, -nis", "Nomen", "Freundschaft, Zeugnis"]
-          - ["-lich, -ig, -isch", "Adjektiv", "freundlich, sonnig, kindisch"]
-          - ["-bar, -los", "Adjektiv", "essbar, sorglos"]
-          - ["-chen", "Nomen", "Händchen"]
-          - ["-igen, -ieren, -eln", "Verb", "reinigen, halbieren, lächeln"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mit -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß)."
-      - type: example
-        title: So hilft die Nachsilbe
-        blocks:
-          - type: text
-            text: "**Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.\n\n**Gegenbeispiel:** „Der Fisch“ hat nicht die Nachsilbe „-isch“: Ohne „isch“ bleibt kein Stamm übrig.\n\n**Typischer Fehler:** „die freundschaft“ klein schreiben."
+          - - -heit, -keit, -ung
+            - Nomen
+            - Freiheit, Heiterkeit, Meinung
+          - - -schaft, -nis
+            - Nomen
+            - Freundschaft, Zeugnis
+          - - -chen
+            - Nomen
+            - Händchen
+          - - -lich, -ig, -isch
+            - Adjektiv
+            - freundlich, sonnig, kindisch
+          - - -bar, -los
+            - Adjektiv
+            - essbar, sorglos
+          - - -igen, -ieren, -eln
+            - Verb
+            - reinigen, halbieren, lächeln
+      - type: text
+        text: |-
+          Eine Nachsilbe zählt nur, wenn davor ein Stamm übrig bleibt: In „Fisch“ steckt keine Nachsilbe „-isch“. Am Satzanfang schreibst du natürlich auch ein Adjektiv groß.
+
+          **Merke: -heit, -keit, -ung, -schaft, -nis: groß. -lich, -ig, -isch, -bar, -los: klein.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
         id: nachsilbe-finden
-        text: "Welche Nachsilbe steckt in „Freiheit“?"
+        text: Aus „Sorge“ soll ein Adjektiv werden. Welches Wort ist es?
         options:
-          - text: "frei"
+          - text: sorgen
             correct: false
-            info: "„frei“ ist der Stamm."
-          - text: "heit"
+            info: "„sorgen“ sagt, was man tut: ein Verb."
+          - text: sorglos
             correct: true
-            info: "frei + heit: „-heit“ macht ein Nomen."
-          - text: "keit"
+            info: "Sorg + los: „-los“ macht ein Adjektiv."
+          - text: die Sorgfalt
             correct: false
-            info: "„-keit“ steht in „Heiterkeit“. Hier steht „heit“."
-        explanation: "Die Nachsilbe steht hinter dem Stamm."
+            info: "Vor „Sorgfalt“ steht ein Artikel: ein Nomen."
+        explanation: Die Nachsilbe verrät die Wortart.
       - type: vue-component
         id: nachsilbe
         component: Wortbau
@@ -108,14 +126,27 @@ blocks:
             correct: false
             info: "-lich macht kein Nomen, und „sicherlich“ schreibst du klein."
         explanation: "Die Nachsilbe -ung oder -heit zeigt ein Nomen an."
+  - type: section
+    id: selbst
+    title: Das Plakat für den Schulhof
+    blocks:
       - type: open-task
         id: eigene-ableitungen
-        task: "Wähl einen Stamm: „freund“, „sicher“ oder „glück“. Schreib ein Nomen, ein Adjektiv und ein Verb mit diesem Stamm auf und unterstreich die Vorsilben und Nachsilben. Schreib dann mit einem der Wörter einen Satz."
+        task: |-
+          Die Klasse plant ein Plakat (ausgedacht). Das steht im Entwurf:
+
+          „**Für mehr sauberkeit auf dem Hof! Er soll wieder Freundlich aussehen. Jede meldung zählt. Sonnig wird es erst, wenn alle mitmachen.**“
+
+          Gib dem Team Rückmeldung: Schreib drei Wörter richtig und erkläre bei jedem, welche Nachsilbe entscheidet. Sag auch, ob „Sonnig“ am Satzanfang richtig ist.
         points:
-          - {
-              text: "Jedes Wort ist mit Vorsilbe oder Nachsilbe aus dem Stamm gebaut und es gibt es wirklich.",
-              source: /wortfamilie/nachsilben/#regel,
-            }
-          - { text: "Das Nomen ist groß geschrieben, Adjektiv und Verb klein.", source: /wortfamilie/nachsilben/#regel }
-          - { text: "Der Satz ist vollständig und beginnt groß.", kind: form }
-        solution: "Zum Beispiel zu **freund**: die Freundschaft (Nachsilbe -schaft), unfreundlich (Vorsilbe un-, Nachsilbe -lich), sich befreunden (Vorsilbe be-, Endung -en). Satz: Die Freundschaft zwischen den beiden ist alt."
+          - text: „Sauberkeit“ schreibe ich groß, weil -keit ein Nomen macht.
+            source: /wortfamilie/nachsilben/#regel
+          - text: „freundlich“ schreibe ich klein, weil -lich ein Adjektiv macht.
+            source: /wortfamilie/nachsilben/#regel
+          - text: „Meldung“ schreibe ich groß, weil -ung ein Nomen macht.
+            source: /wortfamilie/nachsilben/#regel
+          - text: „Sonnig“ ist richtig groß, weil es am Satzanfang steht, obwohl -ig ein Adjektiv macht.
+            source: /wortfamilie/nachsilben/#regel
+        solution: "„Bitte ändert drei Wörter: **Sauberkeit** (Nachsilbe -keit, Nomen, groß), **freundlich** (-lich,
+          Adjektiv, klein) und **Meldung** (-ung, Nomen, groß). ‚Sonnig‘ dürft ihr lassen: Am Satzanfang schreibt man
+          auch ein Adjektiv groß.“"

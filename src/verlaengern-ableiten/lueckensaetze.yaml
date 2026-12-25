@@ -4,44 +4,51 @@ description: "In ganzen Sätzen entscheiden, welche Probe hilft, und Lücken ric
 competencies: [verlaengern-und-ableiten]
 scope: "Verlängern prüft den Buchstaben am Wortende (b/p, d/t, g/k), Ableiten prüft ä/e und äu/eu. Man wählt die Probe je nach Lücke."
 blocks:
+  - type: text
+    text: "Du kennst zwei Proben: Verlängern und Ableiten. Beim Schreiben sagt dir niemand, welche du brauchst. Das
+      entscheidest du selbst, wie bei einem Aushang, den viele lesen sollen."
   - type: section
     id: einstieg
     title: Welche Probe?
     blocks:
+      - type: text
+        text: "Hier fehlt ein Buchstabe: **Die H_ser sind hoch.**"
       - type: single-choice
         id: welche
-        text: "„Die H_ser sind hoch.“ Welche Probe brauchst du?"
+        text: Welche Probe brauchst du?
         options:
           - text: "Ableiten: das Haus"
             correct: true
-            info: "Die Lücke ist der Vokal in der Mitte. Ein verwandtes Wort entscheidet."
+            info: Die Lücke ist der Vokal in der Mitte. Ein verwandtes Wort entscheidet.
           - text: "Verlängern: die Häuser"
             correct: false
-            info: "Das Wort ist schon lang. Am Ende ist hier nichts unsicher."
+            info: Das Wort ist schon lang. Am Ende ist hier nichts unsicher.
           - text: "Verlängern: hoch, höher"
             correct: false
-            info: "„höher“ verlängert „hoch“, nicht das Wort mit der Lücke."
-        explanation: "Am Wortende hilft Verlängern, beim Vokal Ableiten."
+            info: „höher“ verlängert „hoch“, nicht das Wort mit der Lücke.
+        explanation: Am Wortende hilft Verlängern, beim Vokal Ableiten.
   - type: section
     id: regel
-    title: Zwei Proben im Überblick
+    title: Erst die Stelle ansehen
     blocks:
+      - type: text
+        text: "Bei „H_ser“ liegt die Unsicherheit beim **Vokal**, also leitest du ab: das Haus. Wäre es „Hau_“ gewesen,
+          läge sie am **Ende**, und du hättest verlängern müssen. Schau deshalb zuerst, **wo** die Lücke ist."
       - type: table
         caption: Wann hilft welche Probe?
-        header: [Stelle, Probe]
+        header:
+          - Stelle
+          - Probe
         rows:
-          - ["Wortende: b/p, d/t, g/k", "Verlängern"]
-          - ["Vokal: ä/e, äu/eu", "Ableiten"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Schau dir die Lücke an: **Ende oder Vokal?** Dann weißt du, welche Probe hilft."
-      - type: example
-        title: Ein Satz
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Der Zwer_ putzt die B_me im Wal_.“: die Zwerge (g), der Baum (äu), die Wälder (d).\n\n**Gegenbeispiel:** „Stuhl“ am Ende: Hier gibt es nichts zu prüfen, man hört das l.\n\n**Typischer Fehler:** nur die erste Lücke prüfen und den Rest raten."
+          - - "Wortende: b/p, d/t, g/k"
+            - Verlängern
+          - - "Vokal: ä/e, äu/eu"
+            - Ableiten
+      - type: text
+        text: |-
+          Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke leitest du von „Wald“ ab, die zweite verlängerst du zu „Wälder“.
+
+          **Merke: Erst schauen, wo die Lücke ist, dann die Probe wählen.**
   - type: section
     id: uebung
     title: Übung
@@ -87,17 +94,26 @@ blocks:
             correct: false
             info: "Das d am Ende zeigt kein Wort mit a. Du musst es hörbar machen."
         explanation: "Ein Wort kann beide Proben brauchen."
+  - type: section
+    id: selbst
+    title: Der Aushang
+    blocks:
       - type: open-task
         id: erklaeren
-        task: "Schreib drei Sätze mit je einer Lücke für eine andere Person: einen mit einem Buchstaben am Wortende, einen mit ä oder äu, den dritten wie du willst. Schreib zu jeder Lücke die Probe dazu."
+        task: |-
+          Jemand hängt diesen Aushang an die Tür (ausgedacht):
+
+          „Verloren: ein Han_schuh. Er ist gel_ und liegt vielleicht bei den B_nken vor der Halle. Die L_te in der Pause haben ihn gesehen.“
+
+          Fülle die vier Lücken. Schreib zu jeder die Probe auf, die du nimmst, oder warum keine hilft, ein Wort zu finden.
         points:
-          - {
-              text: "Bei Lücken am Wortende steht eine längere Form desselben Wortes.",
-              source: /verlaengern-ableiten/verlaengern/#regel,
-            }
-          - {
-              text: "Bei Lücken mit ä oder äu steht ein verwandtes Wort mit a oder au.",
-              source: /verlaengern-ableiten/ableiten/#regel,
-            }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: „Der Frosch hat eine grüne Han_.“ (verlängern: die Hände, also d). „Die Gl_ser stehen im Schrank.“ (ableiten: das Glas, also ä). „Der Kor_ ist leer.“ (verlängern: die Körbe, also b)."
+          - text: "„Handschuh“ mit d: verlängern, die Hände."
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: "„gelb“ mit b: verlängern, ein gelber Schuh."
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: "„Bänken“ mit ä: ableiten, die Bank."
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: "„Leute“ mit eu: Es gibt kein verwandtes Wort mit au."
+            source: /verlaengern-ableiten/ableiten/#regel
+        solution: "„**Handschuh** (die Hände, also d), **gelb** (ein gelber Schuh, also b), **Bänken** (die Bank, also
+          ä) und **Leute**: Dazu finde ich kein Wort mit au, also eu.“"

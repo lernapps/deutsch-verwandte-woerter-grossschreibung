@@ -4,45 +4,56 @@ description: "Wörter alphabetisch ordnen, auch bis zum zweiten und dritten Buch
 competencies: [alphabet-und-grundform]
 scope: "Man ordnet nach dem ersten Buchstaben, bei Gleichheit nach dem zweiten, dann dem dritten. Umlaute ä, ö, ü stehen wie a, o, u (Duden-Ordnung in Wörterbüchern)."
 blocks:
+  - type: text
+    text:
+      Die Proben zeigen dir viele Schreibungen. Bei manchen Wörtern hilft keine, dann schlägst du nach. Ein Wörterbuch
+      hat sehr viele Seiten. Du findest dein Wort nur schnell, wenn du weißt, in welcher Reihenfolge die Wörter stehen.
   - type: section
     id: einstieg
     title: Was kommt zuerst?
     blocks:
+      - type: text
+        text: "Drei Wörter: **Haus**, **Hund**, **Hahn**. Alle beginnen mit H."
       - type: single-choice
         id: zuerst
-        text: "Welches Wort steht im Wörterbuch ganz vorn?"
+        text: Welches Wort steht im Wörterbuch ganz vorn?
         options:
           - text: Haus
             correct: false
-            info: "„Haus“ und „Hahn“ beginnen beide mit Ha. Beim dritten Buchstaben kommt h vor u."
+            info: „Haus“ und „Hahn“ beginnen beide mit Ha. Beim dritten Buchstaben kommt h vor u.
           - text: Hund
             correct: false
-            info: "Hu kommt nach Ha."
+            info: Hu kommt nach Ha.
           - text: Hahn
             correct: true
             info: "Ha und dann h: h kommt im Alphabet vor u."
-        explanation: "Vergleiche Buchstabe für Buchstabe."
+        explanation: Vergleiche Buchstabe für Buchstabe.
   - type: section
     id: regel
-    title: So ordnest du
+    title: Buchstabe für Buchstabe
     blocks:
+      - type: text
+        text: "Beim H waren alle drei gleich, also entschied der **zweite** Buchstabe: a kommt vor u. Bei „Haus“ und
+          „Hahn“ war auch der gleich, erst der **dritte** entschied: h vor u. So vergleichst du immer weiter, bis sich
+          zwei Buchstaben unterscheiden. **Umlaute** stehen wie die Grundbuchstaben: ä wie a, ö wie o, ü wie u. Ist
+          ein Wort zu Ende, steht das kürzere vorn: „Sau“ vor „Säule“."
       - type: table
         caption: Welcher Buchstabe entscheidet?
-        header: [Wörter, Entscheidung]
+        header:
+          - Wörter
+          - Entscheidung
         rows:
-          - ["Ball, Dach", "1. Buchstabe: B vor D"]
-          - ["Bach, Ball", "3. Buchstabe: c vor l"]
-          - ["Bär, Bart", "ä wie a: Bär vor Bart"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so weiter. Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule)."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** Stadt, Stall, Stein: Sta vor Ste.\n\n**Gegenbeispiel:** Ein langes Wort steht nicht automatisch hinten: „Zahnbürste“ steht vor „Zug“.\n\n**Typischer Fehler:** nur auf den ersten Buchstaben achten."
+          - - Ball, Dach
+            - "1. Buchstabe: B vor D"
+          - - Bach, Ball
+            - "3. Buchstabe: c vor l"
+          - - Bär, Bart
+            - "ä wie a: Bär vor Bart"
+      - type: text
+        text: |-
+          Die Länge sagt nichts: „Zahnbürste“ steht vor „Zug“, weil a vor u kommt.
+
+          **Merke: Vergleiche von vorn, bis sich die Buchstaben unterscheiden.**
   - type: section
     id: uebung
     title: Übung
@@ -94,10 +105,24 @@ blocks:
             correct: true
             info: "Bär zählt wie Bar: nach Ball, vor Bart."
         explanation: "Ä wird beim Ordnen wie a behandelt."
+  - type: section
+    id: selbst
+    title: Das Register der Tierkartei
+    blocks:
       - type: open-task
         id: eigene-ordnung
-        task: "Schreib fünf Wörter auf, die alle mit demselben Buchstaben beginnen, und ordne sie. Erkläre bei zwei Nachbarn, welcher Buchstabe entscheidet."
+        task: |-
+          Jemand hat für eine Tierkartei ein Register geschrieben (ausgedacht):
+
+          **Eber · Elefant · Elch · Ente · Eule · Esel**
+
+          Beim Suchen findet niemand „Elch“ und „Esel“. Ordne das Register neu. Erkläre der Person bei den zwei Fehlern, welcher Buchstabe entscheidet.
         points:
-          - { text: "Die Wörter stehen in der richtigen Reihenfolge.", source: /nachschlagen/alphabet/#regel }
-          - { text: "Du hast den entscheidenden Buchstaben genannt.", source: /nachschlagen/alphabet/#regel }
-        solution: "Zum Beispiel: Sack, Saft, Salz, Sand, Sofa. Bei „Saft“ und „Salz“ entscheidet der 3. Buchstabe: f vor l."
+          - text: "Die richtige Reihenfolge ist: Eber, Elch, Elefant, Ente, Esel, Eule."
+            source: /nachschlagen/alphabet/#regel
+          - text: "„Elch“ steht vor „Elefant“: Bei „El“ sind sie gleich, dann kommt c vor e."
+            source: /nachschlagen/alphabet/#regel
+          - text: "„Esel“ steht vor „Eule“: Beim zweiten Buchstaben kommt s vor u."
+            source: /nachschlagen/alphabet/#regel
+        solution: "„Eber, Elch, Elefant, Ente, Esel, Eule. Bei Elch und Elefant entscheidet der dritte Buchstabe: c
+          steht vor e. Bei Esel und Eule entscheidet der zweite: s steht vor u.“"
