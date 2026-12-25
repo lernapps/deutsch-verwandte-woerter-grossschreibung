@@ -67,7 +67,7 @@ Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund**
 
 - Aufgabe `anrede` (unten)
 
-### Eine Nachricht an Jonas
+### Eine Nachricht an Frau Kaya
 
 - Aufgabe `eigene-grossschreibung` (unten)
 

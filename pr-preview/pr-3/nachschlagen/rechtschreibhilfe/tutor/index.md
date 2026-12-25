@@ -161,9 +161,9 @@ Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft n
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P2 (Inhalt) „seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P3 (Inhalt) „Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P4 (Inhalt) „Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P2 (Inhalt) „seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+  - P3 (Inhalt) „Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+  - P4 (Inhalt) „Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
 - Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachschlagen](../?via=tutor#nachschlagen)

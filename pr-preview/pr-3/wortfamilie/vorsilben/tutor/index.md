@@ -65,7 +65,7 @@ Was macht die Vorsilbe mit „schreiben“?:
 - sich verschreiben | aus Versehen falsch schreiben
 - beschreiben | sagen, wie etwas ist
 
-In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Angel“ ist „An“ keine Vorsilbe: „gel“ ist kein Stamm.
+In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Angel“ ist „An“ keine Vorsilbe, denn „gel“ ist kein Stamm.
 
 **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
 
