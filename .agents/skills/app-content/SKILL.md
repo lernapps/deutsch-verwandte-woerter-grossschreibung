@@ -9,7 +9,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch.json, Status Entwurf), Bildungsstandards Deutsch laut
 Karte. Rechtschreibung: Amtliches Regelwerk 2024 (rechtschreibrat.com). Keine Jahrgangsstufe in Titeln oder Texten.
-Vorgabe: Issue lernapps/apps#1481 und die gemeinsamen Regeln des Epics lernapps/apps#488 (mit Nachträgen).
+Vorgabe: Issue lernapps/apps#1481 und die gemeinsamen Regeln des Epics lernapps/apps#488 (mit Nachträgen, zuletzt Nachtrag 7).
 
 ## Competencies
 
@@ -29,11 +29,23 @@ Vorgabe: Issue lernapps/apps#1481 und die gemeinsamen Regeln des Epics lernapps/
 
 ## Content structure
 
-Jede Lernseite: Sektion `einstieg` (erst eine `single-choice` zum Ausprobieren), `regel` (Definition, Tabelle mit
-Frage in der Bildunterschrift, Kasten „Merke“, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht zu
-schwer: erkennen, anwenden, Grenzfall, offen). Jede Übungsseite endet mit einer `open-task` (Checkliste `points`, Musterlösung). Erste
-Seite eines Kapitels mit Vorwissen aus anderen Explainern: `recap`-Seite. Jede Seite hat `scope`. Muster:
-`src/wortfamilie/familie.yaml`.
+Jede Lernseite (Nachtrag 7 des Epics, Vorbild Kapitel „Wandel“ in deutsch-sprache-und-wirkung):
+
+1. Erster Textblock: knüpft an die vorige Seite an und sagt an einer Lage aus dem Alltag, wozu (kein „Hier lernst du“).
+2. Sektion `einstieg`: ein Fund am Material (Wörter, Satz, Nachricht), dazu eine `single-choice`.
+3. Sektion `regel`: **eine** Erklärung als Fließtext, die genau diesen Fund erklärt, mit Gegenbeispiel und typischem
+   Fehler im Text, höchstens ein **Merke**-Satz. `definition` nur für neue Fachwörter, `table` nur zum Nachschlagen.
+   Keine `note`- oder `example`-Kästen mit demselben Inhalt.
+4. Sektion `uebung`: von leicht zu schwer.
+5. Sektion `selbst`: eine `open-task` mit Lage, Adressat und abgedrucktem Material („ausgedacht“), die mehr verlangt als
+   die Übungen davor; 3 bis 5 `points`, die den Inhalt zu genau diesem Material nennen (keine Form-Punkte);
+   Musterlösung, die genau diese Punkte erfüllt.
+
+Erste Seite eines Kapitels mit Vorwissen aus anderen Explainern: `recap`-Seite. Jede Seite hat `scope`.
+Muster: `src/wortfamilie/familie.yaml`.
+
+Kategorien zum Zuordnen überlappen nicht. Fehlerarten fragt man in fester Reihenfolge (Tabelle auf
+`fehleranalyse/fehler-finden`): die erste passende gilt, „Merkwort“ nur, wenn nichts anderes hilft.
 
 ## Terminology
 
@@ -84,3 +96,5 @@ Amtliches Regelwerk 2024 (§ 4 E2 dass, § 13 ä, § 23 Auslaut, § 57 Nominalis
 - das/dass-Sätze: Folge der beiden Wörter wechseln, sonst ist sie ohne Probe lösbar.
 - Nominalisierung nur nach Artikel; „beim“, „zum“, „etwas“ gehören nicht hierher (E18).
 - Keine leeren Zeichenketten in Datendateien: „-“ steht für keine.
+- Offene Aufgaben „Schreib eigene Wörter“ sind zu unkonkret: immer Material und jemanden, dem man antwortet.
+- Zuordnungen, deren Etiketten auf einen Eintrag zugeschnitten sind, verraten die Lösung.
