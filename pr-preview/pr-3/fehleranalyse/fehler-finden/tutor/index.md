@@ -65,7 +65,7 @@ Welche Probe gehört zu welchem Fehler? Frag von oben nach unten.:
 - langer oder kurzer Vokal | deutlich sprechen
 - Merkwort: nichts davon hilft | nachschlagen
 
-**Langer Vokal:** klingt gedehnt, oft mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
+**Langer Vokal:** klingt gedehnt, manchmal mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
 
 Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „Epfel“ wird „Äpfel“, das ist „ä oder e“, und die Probe ist das Ableiten (Apfel).
 

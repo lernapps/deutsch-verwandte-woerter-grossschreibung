@@ -96,11 +96,11 @@ Die Länge sagt nichts: „Zahnbürste“ steht vor „Zug“, weil a vor u komm
 - Aufgabe: Welches Wort steht im Wörterbuch zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nest – N kommt nach M und L.
-  - ✗ Maus – M kommt nach L.
-  - ✓ Löwe – L kommt vor M und N.
-- Lösung: Löwe
-- Erklärung: Zuerst zählt der erste Buchstabe.
+  - ✗ Stall – Sta ist gleich, dann l: l kommt nach d.
+  - ✗ Stahl – Sta ist gleich, dann h: h kommt nach d.
+  - ✓ Stadt – Sta ist gleich, dann d: d kommt vor h und l.
+- Lösung: Stadt
+- Erklärung: Hier entscheidet erst der vierte Buchstabe.
 - Link: [../?via=tutor#erster](../?via=tutor#erster)
 
 ### Aufgabe ordnen

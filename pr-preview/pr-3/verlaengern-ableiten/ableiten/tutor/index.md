@@ -53,7 +53,7 @@ Verlängern hilft am Wortende. Manchmal steht die Unsicherheit aber in der Mitte
 
 ### Ein verwandtes Wort mit a oder au
 
-In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä** oder **äu**. Findest du keins, schreibst du **e** oder **eu**. Das heißt **Ableiten**.
+In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä** oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**.
 
 Welches Wort hilft weiter?:
 - Wort | Verwandtes Wort | Also
@@ -64,7 +64,9 @@ Welches Wort hilft weiter?:
 
 Das Wort muss wirklich verwandt sein: „Becken“ klingt wie „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
 
-**Merke: ä und äu brauchen ein Wort mit a oder au aus derselben Familie.**
+Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au findest, zum Beispiel „Bär“, „Käse“ und „Säule“.
+
+**Merke: Such zuerst ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu.**
 
 ### Übung
 
@@ -92,16 +94,16 @@ Das Wort muss wirklich verwandt sein: „Becken“ klingt wie „backen“, hat 
 
 ### Aufgabe mit-ae
 
-- Aufgabe: Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?
+- Aufgabe: In welche Lücken gehört ä oder Ä? Such zu jedem Wort ein verwandtes mit a.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gärten – Von „Garten“.
-  - ✓ Bälle – Von „Ball“.
-  - ✗ Fenster – Es gibt kein verwandtes Wort mit a. Du schreibst e.
-  - ✓ Nächte – Von „Nacht“.
-  - ✗ Zettel – Kein verwandtes Wort mit a, du schreibst e.
-  - ✗ Eltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
-- Lösung: Gärten; Bälle; Nächte
+  - ✓ G_rten – Gärten: von „Garten“.
+  - ✓ B_lle – Bälle: von „Ball“.
+  - ✗ F_nster – Fenster: Es gibt kein verwandtes Wort mit a.
+  - ✓ N_chte – Nächte: von „Nacht“.
+  - ✗ Z_ttel – Zettel: kein verwandtes Wort mit a.
+  - ✗ _ltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
+- Lösung: G_rten; B_lle; N_chte
 - Erklärung: Gärten, Bälle und Nächte haben ein Wort mit a neben sich.
 - Link: [../?via=tutor#mit-ae](../?via=tutor#mit-ae)
 
@@ -197,7 +199,7 @@ Das Wort muss wirklich verwandt sein: „Becken“ klingt wie „backen“, hat 
 
 ### Aufgabe eigene-ableitung
 
-- Aufgabe: Ein Kind aus deiner Klasse hat geschrieben (ausgedacht): „Die **Bletter** fallen von den **Beumen**. Die **Eltern** kehren sie mit dem **Besen** weg.“ Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Und was ist mit „Eltern“?
+- Aufgabe: Ein Kind aus deiner Klasse hat geschrieben (ausgedacht): „Die **Bletter** fallen von den **Beumen**. Die **Eltern** kehren sie mit dem **Besen** weg.“ Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Was ist mit „Eltern“, und was mit „Besen“?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Blätter“ mit ä, denn das Blatt. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)

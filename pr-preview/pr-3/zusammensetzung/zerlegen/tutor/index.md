@@ -94,7 +94,7 @@ Lange Wörter liest du so von hinten: „der Haustürschlüssel“ ist ein Schl�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gartenzaun – Garten + Zaun: zwei Wörter, die es allein gibt.
   - ✗ Garage – „Garage“ lässt sich nicht in zwei Wörter teilen.
-  - ✗ Gärtner – „-ner“ ist kein Wort, sondern eine Nachsilbe.
+  - ✗ Gärtner – „-er“ ist kein Wort, sondern eine Nachsilbe.
 - Lösung: Gartenzaun
 - Erklärung: Beide Teile gibt es auch allein.
 - Link: [../?via=tutor#zusammen-erkennen](../?via=tutor#zusammen-erkennen)

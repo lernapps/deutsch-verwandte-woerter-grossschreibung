@@ -188,7 +188,7 @@ Darum schneidest du zuerst vorn ab und dann hinten. In „Einfahrt“ fällt vor
 
 ### Aufgabe eigene-staemme
 
-- Aufgabe: Dein Freund Ali hat Wörter zerlegt (ausgedacht) und fragt dich, ob alles stimmt: „**Gelaufen** = Ge + lauf + en. **Geld** = Ge + ld. **Vergessen** und **Verkauf**: Bei beiden ist vorn ‚Ver‘ die Vorsilbe, also ist der Stamm ‚gess‘ und ‚kauf‘. **Läufer** hat den Stamm ‚läuf‘, deshalb gehört es nicht zu ‚laufen‘.“ Antworte Ali in drei bis fünf Sätzen. Sag, was bei „Geld“ und bei „Läufer“ nicht stimmt, und warum.
+- Aufgabe: Dein Freund Ali hat Wörter zerlegt (ausgedacht) und fragt dich, ob alles stimmt: „**Gelaufen** = Ge + lauf + en. **Geld** = Ge + ld. **Verlaufen** und **Verkauf**: Bei beiden ist vorn ‚Ver‘ die Vorsilbe, also sind die Stämme ‚lauf‘ und ‚kauf‘. **Läufer** hat den Stamm ‚läuf‘, deshalb gehört es nicht zu ‚laufen‘.“ Antworte Ali in drei bis fünf Sätzen. Sag, was bei „Geld“ und bei „Läufer“ nicht stimmt, und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Geld“: Ge ist hier keine Vorsilbe, denn „ld“ ist kein Stamm mit Bedeutung. Das Wort bleibt ganz. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)

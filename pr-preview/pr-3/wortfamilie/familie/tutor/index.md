@@ -64,7 +64,7 @@ Wie hängen diese Wörter an „fahr“?:
 - Gefährt | Ge + fähr + t
 - Fähre | fähr + e
 
-Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Deshalb schreibst du „Fähre“ mit ä und nicht mit e. Bei „Backe“ und „backen“ ist es umgekehrt: Die Buchstaben „back“ stehen in beiden, aber die Backe ist die Wange. Sie gehört nicht zur Familie.
+Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Deshalb schreibst du „Fähre“ mit ä und nicht mit e. Manchmal wechselt der Vokal ganz: fahren, ich fuhr, die Fuhre. Bei „Backe“ und „backen“ ist es umgekehrt: Die Buchstaben „back“ stehen in beiden, aber die Backe ist die Wange. Sie gehört nicht zur Familie.
 
 **Merke: Zur Familie gehört ein Wort nur, wenn Stamm und Bedeutung passen.**
 

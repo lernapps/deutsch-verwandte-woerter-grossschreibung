@@ -46,7 +46,7 @@ Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es�
 
 ### Ableiten
 
-Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man e oder eu (Welt, Leute, heute). Ausnahmen lernt man als Merkwörter.
+Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man meistens e oder eu (Welt, Leute, heute); wenige Wörter wie Bär, Käse, Säule sind Merkwörter. Ausnahmen lernt man als Merkwörter.
 
 ### Beide Proben gemischt
 
@@ -60,7 +60,7 @@ Wiederholung: Nomen haben einen Artikel. Pronomen (ich, du, er, sie, es) stehen 
 
 ### Was schreibst du groß?
 
-Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang. Nomen erkennt man, wenn man der, die oder das davorsetzen kann.
+Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang; die höfliche Anrede Sie, Ihr, Ihnen schreibt man immer groß. Nomen erkennt man, wenn man der, die oder das davorsetzen kann.
 
 ### Die Artikelprobe
 

@@ -57,7 +57,7 @@ Bei „H_ser“ liegt die Unsicherheit beim **Vokal**, also leitest du ab: das H
 
 Wann hilft welche Probe?:
 - Stelle | Probe
-- Wortende: b/p, d/t, g/k | Verlängern
+- Wortende oder vor t: b/p, d/t, g/k | Verlängern
 - Vokal: ä/e, äu/eu | Ableiten
 
 Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke leitest du von „Wald“ ab, die zweite verlängerst du zu „Wälder“.
@@ -111,7 +111,7 @@ Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke l
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die L▢ (äu, eu)te tanzen auf dem F▢ (ä, e)ld herum. → Lösung: Die Leute tanzen auf dem Feld herum.
   - Nr. 2: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die ▢ (Äu, Eu)le trin▢ (k, g)t im N▢ (ä, e)st einen Tee. → Lösung: Die Eule trinkt im Nest einen Tee.
-  - Nr. 3: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (ä, e)gde fe▢ (k, g)en den Hof. → Lösung: Die Mägde fegen den Hof.
+  - Nr. 3: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (ä, e)gd fe▢ (k, g)t den Hof. → Lösung: Die Mägd fegt den Hof.
   - Nr. 4: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. H▢ (eu, äu)te fliegt der Zu▢ (k, g) über den Ber▢ (g, k) hinweg. → Lösung: Heute fliegt der Zug über den Berg hinweg.
   - Nr. 5: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die B▢ (e, ä)nder flattern im Win▢ (d, t). → Lösung: Die Bänder flattern im Wind.
   - Nr. 6: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der Wir▢ (d, t) trä▢ (g, k)t das Tablett. → Lösung: Der Wirt trägt das Tablett.
@@ -131,7 +131,7 @@ Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke l
   - Nr. 20: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der Ko▢ (rb, rp) h▢ (e, ä)ngt am Zaun. → Lösung: Der Korb hängt am Zaun.
   - Nr. 21: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Er zei▢ (k, g)t auf den höchsten Zwei▢ (g, k). → Lösung: Er zeigt auf den höchsten Zweig.
   - Nr. 22: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die ▢ (Eu, Äu)le trin▢ (g, k)t im N▢ (e, ä)st einen Tee. → Lösung: Die Eule trinkt im Nest einen Tee.
-  - Nr. 23: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (e, ä)gde fe▢ (g, k)en den Hof. → Lösung: Die Mägde fegen den Hof.
+  - Nr. 23: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (e, ä)gd fe▢ (g, k)t den Hof. → Lösung: Die Mägd fegt den Hof.
   - Nr. 24: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Am Ran▢ (d, t) der W▢ (e, ä)lder wohnt ein Uhu. → Lösung: Am Rand der Wälder wohnt ein Uhu.
   - Nr. 25: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Das Sie▢ (b, p) h▢ (e, ä)ngt an der Wan▢ (t, d). → Lösung: Das Sieb hängt an der Wand.
   - Nr. 26: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der Wir▢ (d, t) trä▢ (k, g)t das Tablett. → Lösung: Der Wirt trägt das Tablett.
@@ -148,7 +148,7 @@ Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke l
   - Nr. 37: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der San▢ (d, t) am Stran▢ (d, t) ist weich. → Lösung: Der Sand am Strand ist weich.
   - Nr. 38: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Ihr Hem▢ (d, t) hat kurze ▢ (Ä, E)rmel. → Lösung: Ihr Hemd hat kurze Ärmel.
   - Nr. 39: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Am Ran▢ (t, d) der W▢ (ä, e)lder wohnt ein Uhu. → Lösung: Am Rand der Wälder wohnt ein Uhu.
-  - Nr. 40: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (e, ä)gde fe▢ (k, g)en den Hof. → Lösung: Die Mägde fegen den Hof.
+  - Nr. 40: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Die M▢ (e, ä)gd fe▢ (k, g)t den Hof. → Lösung: Die Mägd fegt den Hof.
   - Nr. 41: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der B▢ (ä, e)cker trägt einen Hu▢ (d, t), der gel▢ (b, p) ist. → Lösung: Der Bäcker trägt einen Hut, der gelb ist.
   - Nr. 42: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Der Zwer▢ (k, g) putzt die B▢ (äu, eu)me im Wal▢ (d, t). → Lösung: Der Zwerg putzt die Bäume im Wald.
   - Nr. 43: Ergänze jede Lücke. Mach bei jeder die Probe: verlängern oder ein verwandtes Wort suchen. Er zei▢ (g, k)t auf den höchsten Zwei▢ (k, g). → Lösung: Er zeigt auf den höchsten Zweig.
@@ -191,7 +191,7 @@ Ein Wort kann auch beides brauchen: „die W_lder im Wal_“. Die erste Lücke l
 
 ### Aufgabe erklaeren
 
-- Aufgabe: Jemand hängt diesen Aushang an die Tür (ausgedacht): „Verloren: ein Han_schuh. Er ist gel_ und liegt vielleicht bei den B_nken vor der Halle. Die L_te in der Pause haben ihn gesehen.“ Fülle die vier Lücken. Schreib zu jeder die Probe auf, die du nimmst, oder warum keine hilft, ein Wort zu finden.
+- Aufgabe: Jemand hängt diesen Aushang an die Tür (ausgedacht): „Verloren: ein Han_schuh. Er ist gel_ und liegt vielleicht bei den B_nken vor der Halle. Die L_te in der Pause haben ihn gesehen.“ Fülle die vier Lücken. Schreib zu jeder Lücke auf, wie du sie geprüft hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Handschuh“ mit d: verlängern, die Hände. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)

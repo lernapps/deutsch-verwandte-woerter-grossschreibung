@@ -65,7 +65,7 @@ Was macht die Vorsilbe mit „schreiben“?:
 - sich verschreiben | aus Versehen falsch schreiben
 - beschreiben | sagen, wie etwas ist
 
-Zusammen bleibt das Wort im Infinitiv: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+Im Infinitiv schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
 
 **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
 
@@ -95,14 +95,14 @@ Zusammen bleibt das Wort im Infinitiv: „Ich muss **abschreiben**.“ Und nicht
 
 ### Aufgabe vorsilbe-finden
 
-- Aufgabe: In welchem Wort ist „ver“ eine Vorsilbe?
+- Aufgabe: In welchem Wort ist „be“ eine Vorsilbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ verlaufen – ver + laufen: Ohne „ver“ bleibt ein Wort.
-  - ✗ Vers – Ohne „Ver“ bleibt nur ein s.
-  - ✗ Verb – Ohne „Ver“ bleibt nur ein b.
-- Lösung: verlaufen
-- Erklärung: Die Vorsilbe steht vor dem Stamm.
+  - ✗ Beere – Ohne „Be“ bleibt „ere“, kein Stamm.
+  - ✗ Besen – Ohne „Be“ bleibt „sen“, kein Stamm.
+  - ✓ beladen – be + laden: Ohne „be“ bleibt ein Wort.
+- Lösung: beladen
+- Erklärung: Eine Vorsilbe darf nur weg, wenn ein Stamm übrig bleibt.
 - Link: [../?via=tutor#vorsilbe-finden](../?via=tutor#vorsilbe-finden)
 
 ### Aufgabe vorsilbe-waehlen

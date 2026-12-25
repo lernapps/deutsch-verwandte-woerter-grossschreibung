@@ -92,13 +92,13 @@ Nach „glauben“, „hoffen“ und „wissen“ folgt oft „dass“. Verlass 
 
 ### Aufgabe welches
 
-- Aufgabe: In welchem Satz kannst du „das“ durch „welches“ ersetzen?
+- Aufgabe: In welche Lücke passt „welches“ als Ersatz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich weiß, das Eis ist kalt. – Hier passt „dieses“: dieses Eis.
-  - ✓ Das Kind, das lacht, ist mein Bruder. – „Das Kind, welches lacht“ passt.
-  - ✗ Er sagt, dass er kommt. – Hier passt weder „dieses“ noch „welches“: dass.
-- Lösung: Das Kind, das lacht, ist mein Bruder.
+  - ✗ Ich mag da_ Eis. – Hier passt „dieses“: dieses Eis.
+  - ✓ Das Kind, da_ lacht, ist mein Bruder. – „Das Kind, welches lacht“ passt: das.
+  - ✗ Er sagt, da_ er kommt. – Hier passt weder „dieses“ noch „welches“: dass.
+- Lösung: Das Kind, da_ lacht, ist mein Bruder.
 - Erklärung: „welches“ passt, wenn „das“ sich auf ein Nomen davor bezieht.
 - Link: [../?via=tutor#welches](../?via=tutor#welches)
 

@@ -59,7 +59,7 @@ Was findet die Hilfe, was nicht?:
 - Fehler | Findet die Hilfe ihn?
 - Hunt (gibt es nicht) | meist ja
 - Rat statt Rad | meist nein
-- das das Sofa | oft nein
+- das statt dass | oft nein
 
 Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft nicht.
 
@@ -136,7 +136,7 @@ Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft n
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „seid“ statt „seit“ – Beide Wörter gibt es.
-  - ✗ „Walt“ statt „Wald“ in einem Satz über Bäume – „Walt“ ist kein Wort für Wald. Die Hilfe unterstreicht es meist.
+  - ✗ „Hnud“ statt „Hund“ – „Hnud“ gibt es nicht. Die Hilfe unterstreicht es.
   - ✓ „Mal“ statt „Mahl“ – Beide Wörter gibt es.
   - ✓ „das“ statt „dass“ – Beides sind echte Wörter.
 - Lösung: „seid“ statt „seit“; „Mal“ statt „Mahl“; „das“ statt „dass“
@@ -161,9 +161,9 @@ Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft n
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P2 (Inhalt) „seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+  - P2 (Inhalt) „seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit. Prüfen: nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
   - P3 (Inhalt) „Rad“: Verlängern zeigt das d (die Räder), gemeint ist das Fahrrad. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P4 (Inhalt) „wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
-- Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (Zeit, nicht ‚ihr seid‘), mit dem **Rad** (die Räder), wir sehen uns **wieder** (noch einmal; ‚wider‘ heißt gegen).“
+  - P4 (Inhalt) „wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint. Prüfen: nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+- Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (nachschlagen: Zeit, nicht ‚ihr seid‘), mit dem **Rad** (die Räder), wir sehen uns **wieder** (nachschlagen: noch einmal; ‚wider‘ heißt gegen).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachschlagen](../?via=tutor#nachschlagen)

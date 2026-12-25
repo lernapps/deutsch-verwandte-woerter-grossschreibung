@@ -63,7 +63,7 @@ Wann wird ein Wort groß?:
 
 Aber nicht jedes „das“ ist ein Artikel. In „Das Kind, das lacht“ heißt das zweite „das“ so viel wie „welches“. Ein Adjektiv passt nicht dazwischen, und „lacht“ bleibt klein.
 
-**Merke: Vor einem Nomen passt ein Artikel, und bei einem Verb danach auch ein Adjektiv mit Endung.**
+**Merke: Vor ein Nomen passt ein Artikel, und dazwischen passt ein Adjektiv: das laute Lachen.**
 
 ### Übung
 
@@ -148,7 +148,7 @@ Aber nicht jedes „das“ ist ein Artikel. In „Das Kind, das lacht“ heißt 
   - P1 (Inhalt) Satz 1: „Laufen“ ist groß, weil „das schnelle Laufen“ geht. Hier ist es ein Nomen. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
   - P2 (Inhalt) Satz 2: „lacht“ ist klein, weil das zweite „das“ für „welches“ steht. Es ist kein Artikel. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
   - P3 (Inhalt) Satz 3: „schön“ ist klein, weil es sagt, wie etwas ist. Nach diesem „das“ kommt kein Nomen. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-  - P4 (Inhalt) Die Regel ist falsch: Ein Wort nach „das“ ist nur groß, wenn „das“ sein Artikel ist. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-- Musterantwort: „Richtig ist: ‚Das schnelle Laufen macht durstig.‘ ‚Das Kind, das lacht, ist mein Bruder.‘ ‚Ich finde, das ist schön.‘ Nicht jedes ‚das‘ ist ein Artikel. Im zweiten Satz steht es für ‚welches‘, im dritten für ‚dieses‘. Groß wird ein Wort nur, wenn ‚das‘ sein Artikel ist.“
+  - P4 (Inhalt) Die Regel ist falsch: „das“ allein macht kein Wort groß. Es wird groß, wenn es ein Nomen ist oder hier als Nomen gebraucht wird. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+- Musterantwort: „Richtig ist: ‚Das schnelle Laufen macht durstig.‘ ‚Das Kind, das lacht, ist mein Bruder.‘ ‚Ich finde, das ist schön.‘ Nicht jedes ‚das‘ ist ein Artikel. Im zweiten Satz steht es für ‚welches‘, im dritten für ‚dieses‘. ‚das‘ allein macht also kein Wort groß, es muss ein Nomen sein.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-nomen](../?via=tutor#eigene-nomen)
