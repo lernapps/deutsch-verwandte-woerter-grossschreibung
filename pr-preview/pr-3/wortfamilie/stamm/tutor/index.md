@@ -53,7 +53,7 @@ Lies die drei Wörter: **spielen**, der **Spieler**, **verspielt**. Alle haben e
 
 ### Vorne, Stamm, hinten
 
-In allen drei Wörtern steckt **spiel**. Was davor und dahinter steht, wechselt: **ver-** und **-t** bei „verspielt“, **-er** bei „Spieler“, **-en** bei „spielen“. Der Teil, der bleibt und die Bedeutung trägt, ist der **Wortstamm**. Die Bausteine davor heißen Vorsilben, die dahinter Nachsilben oder Endungen.
+In allen drei Wörtern steckt **spiel**. Was davor und dahinter steht, wechselt: **ver-** und **-t** bei „verspielt“, **-er** bei „Spieler“, **-en** bei „spielen“. Der Teil, der bleibt und die Bedeutung trägt, ist der **Wortstamm**. Manchmal ändert sich darin nur ein Selbstlaut, zum Beispiel wird a zu ä (das nennt man Umlaut). Die Bausteine davor heißen Vorsilben, die dahinter Nachsilben oder Endungen.
 
 - **Wortstamm**: Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en.
 

@@ -81,7 +81,7 @@ Interaktiv: Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier m
 
 ### Aufgabe drei-woerter
 
-- Aufgabe: Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht): „**Hunt**, **Kint**, **Walt**, **Beume**, das **buch**, **Fater**“ Nico hat nur wenig Zeit. Rate: Was übt Nico zuerst, und warum? Sag auch zu jedem anderen Fehler, was hilft.
+- Aufgabe: Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht): „**Hunt**, **Kint**, **Walt**, **Beume**, das **buch**, **Fater**“ Nico hat nur wenig Zeit. Gib Nico einen Rat: Was zuerst üben, und warum? Sag auch zu jedem anderen Fehler, was hilft.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zuerst Verlängern: „Hund“, „Kind“ und „Wald“ sind dieselbe Art, das sind die meisten. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)

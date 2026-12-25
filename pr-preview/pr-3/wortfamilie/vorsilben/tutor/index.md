@@ -65,7 +65,7 @@ Was macht die Vorsilbe mit „schreiben“?:
 - sich verschreiben | aus Versehen falsch schreiben
 - beschreiben | sagen, wie etwas ist
 
-Im Infinitiv schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
 
 **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
 
@@ -203,6 +203,6 @@ Im Infinitiv schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben*
   - P1 (Inhalt) „eingepackt“ passt nicht: Sie hat das Paket ausgepackt, denn sie kennt das Buch schon. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
   - P2 (Inhalt) „abgeschlossen“ passt nicht: Sie meint aufgeschlossen, denn du sollst reinkommen können. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
   - P3 (Inhalt) Ich habe gesagt, dass die Vorsilbe die Bedeutung ändert, obwohl der Stamm gleich bleibt. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
-- Musterantwort: „Du meinst bestimmt: Du hast das Paket **ausgepackt**, sonst wüsstest du nicht, dass es ein Buch ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Es sind dieselben Stämme ‚pack‘ und ‚schloss‘. Nur die Vorsilbe sagt, in welche Richtung es geht.“
+- Musterantwort: „Du meinst bestimmt: Du hast das Paket **ausgepackt**, sonst wüsstest du nicht, dass es ein Buch ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Der Stamm bleibt jeweils gleich. Nur die Vorsilbe sagt, in welche Richtung es geht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-vorsilben](../?via=tutor#eigene-vorsilben)

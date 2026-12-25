@@ -62,7 +62,7 @@ Welche Wortart macht die Nachsilbe?:
 - -chen | Nomen | Händchen
 - -lich, -ig, -isch | Adjektiv | freundlich, sonnig, kindisch
 - -bar, -los | Adjektiv | essbar, sorglos
-- -igen, -ieren, -eln | Verb | reinigen, halbieren, lächeln
+- -en, -igen, -ieren, -eln | Verb | spielen, reinigen, halbieren, lächeln
 
 Eine Nachsilbe zählt nur, wenn davor ein Stamm übrig bleibt: In „Fisch“ steckt keine Nachsilbe „-isch“. Am Satzanfang schreibst du natürlich auch ein Adjektiv groß.
 

@@ -53,7 +53,7 @@ Hier fehlt ein Buchstabe: **Die H_ser sind hoch.**
 
 ### Erst die Stelle ansehen
 
-Bei „H_ser“ liegt die Unsicherheit beim **Vokal**, also leitest du ab: das Haus. Wäre es „Hau_“ gewesen, läge sie am **Ende**, und du hättest verlängern müssen. Schau deshalb zuerst, **wo** die Lücke ist.
+Bei „H_ser“ liegt die Unsicherheit beim **Selbstlaut** (Vokal), also leitest du ab: das Haus. Wäre es „Hau_“ gewesen, läge sie am **Ende**, und du hättest verlängern müssen. Schau deshalb zuerst, **wo** die Lücke ist.
 
 Wann hilft welche Probe?:
 - Stelle | Probe

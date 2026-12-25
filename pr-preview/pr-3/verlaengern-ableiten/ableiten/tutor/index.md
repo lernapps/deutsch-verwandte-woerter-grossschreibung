@@ -53,7 +53,7 @@ Verlängern hilft am Wortende. Manchmal steht die Unsicherheit aber in der Mitte
 
 ### Ein verwandtes Wort mit a oder au
 
-In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä** oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**.
+In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä** oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**. (Eine **Ableitung** aus der Wortfamilie ist etwas anderes, nämlich ein neues Wort mit Vorsilbe oder Nachsilbe.)
 
 Welches Wort hilft weiter?:
 - Wort | Verwandtes Wort | Also
@@ -86,7 +86,7 @@ Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au fi
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil man ein e hört. – Ein e-Klang sagt nicht, ob du e oder ä schreibst.
-  - ✓ Weil es von „Glas“ kommt. – „Glas“ hat ein a, im Plural wird daraus ä.
+  - ✓ Weil es von „Glas“ kommt. – „Glas“ hat ein a, in der Mehrzahl wird daraus ä.
   - ✗ Weil es ein Nomen ist. – Ob ein Wort ein Nomen ist, ändert nicht den Vokal.
 - Lösung: Weil es von „Glas“ kommt.
 - Erklärung: Das verwandte Wort entscheidet.

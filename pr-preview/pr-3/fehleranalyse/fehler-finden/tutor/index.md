@@ -62,10 +62,10 @@ Welche Probe gehört zu welchem Fehler? Frag von oben nach unten.:
 - Wortende: b/p, d/t, g/k | Verlängern
 - ä oder e, äu oder eu | Ableiten
 - s-Laut: s, ss, ß | sprechen, verlängern
-- langer oder kurzer Vokal | deutlich sprechen
+- langer oder kurzer Vokal | sprechen (lang oder kurz?), nachschlagen
 - Merkwort: nichts davon hilft | nachschlagen
 
-**Langer Vokal:** klingt gedehnt, manchmal mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
+Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen. **Langer Vokal:** Der Selbstlaut (a, e, i, o, u, ä, ö, ü) klingt gedehnt. Manchmal schreibt man dann ie, h oder ihn doppelt (sie, sehr, See); welches davon, schlägst du nach. **Kurzer Vokal:** Er klingt knapp. Danach stehen meist zwei Mitlaute, also andere Buchstaben als Selbstlaute (kommen, Brille); tz und ck zählen auch dazu (Mütze, Bäcker). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
 
 Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „Epfel“ wird „Äpfel“, das ist „ä oder e“, und die Probe ist das Ableiten (Apfel).
 

@@ -53,7 +53,7 @@ Alles klein: **der kleine hund läuft**.
 
 ### Anfang, Namen, Nomen
 
-Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit und -ung sind ebenfalls Nomen. Und wenn du jemanden höflich anredest, schreibst du **Sie**, **Ihr** und **Ihnen** groß: „Haben Sie Zeit, Frau Kaya?“
+Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit, -ung, -schaft, -nis und -chen sind ebenfalls Nomen, das kennst du von den Nachsilben. Und wenn du jemanden höflich anredest, schreibst du **Sie**, **Ihr** und **Ihnen** groß: „Haben Sie Zeit, Frau Kaya?“
 
 **Merke: Groß sind Satzanfang, Namen, Nomen und die höfliche Anrede „Sie“.**
 

@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Wortende die richtige Schreibung finden, indem du das Wort länger machst.
 
-Beim Bauen von Wörtern hast du gesehen: Verwandte schreibt man gleich. Genau das hilft dir, wenn du ein Wort am Ende nicht sicher hörst, zum Beispiel wenn du jemandem vom Hund deiner Nachbarn schreibst: „Hunt“ oder „Hund“?
+Bei der Wortfamilie hast du gesehen: Verwandte schreibt man im Stamm möglichst gleich. Genau das hilft dir, wenn du ein Wort am Ende nicht sicher hörst, zum Beispiel wenn du jemandem vom Hund deiner Nachbarn schreibst: „Hunt“ oder „Hund“?
 
 ### Was hörst du am Ende?
 

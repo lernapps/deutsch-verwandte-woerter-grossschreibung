@@ -55,13 +55,14 @@ Im Text steht **Zwerk**. Du bist beim letzten Buchstaben unsicher.
 
 Bei „Zwerg“ ging es um den **letzten Buchstaben**, also hilft das Verlängern. Eine andere Probe hätte nichts gezeigt: Ein Artikel passt vor „Zwerk“ genauso wie vor „Zwerg“. Schau deshalb zuerst, **was** unsicher ist.
 
-Sechs Wege zur richtigen Schreibung.:
+Wege zur richtigen Schreibung.:
 - Frage | So prüfst du
 - b/p, d/t, g/k am Ende? | Verlängern: Wald, die Wälder
 - ä oder e, äu oder eu? | Ableiten: die Bäume, der Baum
 - groß oder klein? | Artikelprobe: die Milch
 - das oder dass? | Ersatzprobe: dieses, welches
-- langer oder kurzer Vokal? | Deutlich sprechen
+- s, ss oder ß? | Verlängern und hinhören: Gras, Gräser
+- langer oder kurzer Vokal? | Hinhören, im Zweifel nachschlagen
 - keine Probe passt? | Nachschlagen
 
 **Merke: Frag erst, was unsicher ist, dann wähl die Probe.**
