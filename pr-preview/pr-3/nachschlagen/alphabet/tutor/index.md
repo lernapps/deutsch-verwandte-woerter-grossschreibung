@@ -203,12 +203,13 @@ Die Länge sagt nichts: „Zahnbürste“ steht vor „Zug“, weil a vor u komm
 
 ### Aufgabe eigene-ordnung
 
-- Aufgabe: Jemand hat für eine Tierkartei ein Register geschrieben (ausgedacht): **Eber · Elefant · Elch · Ente · Eule · Esel** Beim Suchen findet niemand „Elch“ und „Esel“. Ordne das Register neu. Erkläre der Person bei den zwei Fehlern, welcher Buchstabe entscheidet.
+- Aufgabe: Jemand hat für eine Tierkartei ein Register geschrieben (ausgedacht): **Barsch · Bär · Eber · Elefant · Elch · Elster · Ente · Emu · Eule · Esel** Beim Suchen findet niemand alles sofort. Ordne das Register neu. Erkläre bei den Fehlern, welcher Buchstabe entscheidet.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die richtige Reihenfolge ist: Eber, Elch, Elefant, Ente, Esel, Eule. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
-  - P2 (Inhalt) „Elch“ steht vor „Elefant“: Bei „El“ sind sie gleich, dann kommt c vor e. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
-  - P3 (Inhalt) „Esel“ steht vor „Eule“: Beim zweiten Buchstaben kommt s vor u. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
-- Musterantwort: „Eber, Elch, Elefant, Ente, Esel, Eule. Bei Elch und Elefant entscheidet der dritte Buchstabe: c steht vor e. Bei Esel und Eule entscheidet der zweite: s steht vor u.“
+  - P1 (Inhalt) Die richtige Reihenfolge ist: Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P2 (Inhalt) „Bär“ steht vor „Barsch“: ä zählt wie a, und „Bär“ ist früher zu Ende. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P3 (Inhalt) „Elch“ steht vor „Elefant“ (c vor e), „Emu“ vor „Ente“ (m vor n). Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P4 (Inhalt) „Esel“ steht vor „Eule“: s steht vor u. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+- Musterantwort: „Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule. Bei Bär und Barsch zählt ä wie a, und Bär ist zuerst zu Ende. Bei Elch und Elefant entscheidet der dritte Buchstabe (c vor e), bei Emu und Ente der zweite (m vor n), bei Esel und Eule auch der zweite (s vor u).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-ordnung](../?via=tutor#eigene-ordnung)

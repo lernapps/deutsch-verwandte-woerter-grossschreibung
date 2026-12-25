@@ -65,7 +65,11 @@ Welche Probe gehört zu welchem Fehler? Frag von oben nach unten.:
 - langer oder kurzer Vokal | sprechen (lang oder kurz?), nachschlagen
 - Merkwort: nichts davon hilft | nachschlagen
 
-Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen. **Langer Vokal:** Der Selbstlaut (a, e, i, o, u, ä, ö, ü) klingt gedehnt. Manchmal schreibt man dann ie, h oder ihn doppelt (sie, sehr, See); welches davon, schlägst du nach. **Kurzer Vokal:** Er klingt knapp. Danach stehen meist zwei Mitlaute, also andere Buchstaben als Selbstlaute (kommen, Brille); tz und ck zählen auch dazu (Mütze, Bäcker). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
+Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen.
+
+- **Langer Vokal** (der Selbstlaut klingt gedehnt): „Se“ → „See“.
+- **Kurzer Vokal** (er klingt knapp, danach zwei Mitlaute oder tz, ck): „Müze“ → „Mütze“.
+- **s-Laut** (s, ss oder ß): „gros“ → „groß“.
 
 Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „Epfel“ wird „Äpfel“, das ist „ä oder e“, und die Probe ist das Ableiten (Apfel).
 
@@ -291,13 +295,14 @@ Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „
 
 ### Aufgabe eigener-text
 
-- Aufgabe: Mira gibt dir ihren Text (ausgedacht): „Gestern sah ich einen **Hunt**. **er** lag vor dem **Heuschen**. Ich glaube, **das** er müde war.“ Mach für jeden der vier Fehler drei Angaben: richtig geschrieben, Fehlerart, Probe.
+- Aufgabe: Mira gibt dir ihren Text (ausgedacht): „Gestern war ein Fest. Ich sah einen Könik. er stand vor dem Heuschen. Ich glaube, das er müde war. Zum Abschied gab ich meiner Oma einen Kus.“ Finde die Fehler. Schreib zu jedem die richtige Schreibung, die Fehlerart und die Probe.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Hund“: Wortende, Verlängern (die Hunde). Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P1 (Inhalt) „König“: Wortende, Verlängern (die Könige). Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
   - P2 (Inhalt) „Er“: groß oder klein, weil hier ein Satz beginnt. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-  - P3 (Inhalt) „Häuschen“: ä oder e (äu oder eu), Ableiten (das Haus). Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P3 (Inhalt) „Häuschen“: äu oder eu, Ableiten (das Haus). Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
   - P4 (Inhalt) „dass“: das oder dass, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-- Musterantwort: „**Hund** (Wortende, Verlängern: die Hunde). **Er** (groß oder klein, Satzanfang). **Häuschen** (äu oder eu, Ableiten: das Haus). **dass** (das oder dass, Ersatzprobe: weder ‚dieses‘ noch ‚welches‘ passt).“
+  - P5 (Inhalt) „Kuss“: s-Laut, denn diese Zeile passt in der Tabelle zuerst; Verlängern (die Küsse). Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: „**König** (Wortende, Verlängern: die Könige). **Er** (groß oder klein, Satzanfang). **Häuschen** (äu oder eu, Ableiten: das Haus). **dass** (das oder dass, Ersatzprobe). **Kuss** (s-Laut, Verlängern: die Küsse).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-text](../?via=tutor#eigener-text)

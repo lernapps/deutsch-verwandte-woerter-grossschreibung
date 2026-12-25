@@ -47,13 +47,13 @@ Du kannst Fehler berichtigen und einordnen. Ein einzelner Fehler sagt aber wenig
 
 ### Warum sammeln?
 
-Du hast „Hunt“ geschrieben.
+Du hast „Korp“ geschrieben.
 
 - Aufgabe `warum` (unten)
 
 ### Fächer zeigen, wo du übst
 
-Wenn du „Hunt“ ins Fach **Wortende** legst, lernst du nicht nur dieses Wort. Du übst mit dem Verlängern alle Wörter dieser Art. Liegen in einem Fach viele Wörter, lohnt sich diese Probe zuerst. Ein Wort im Fach **Merkwort** ist anders: Keine Probe hilft, du schlägst nach und merkst es dir.
+Wenn du „Korb“ ins Fach **Wortende** legst, lernst du nicht nur dieses Wort. Du übst mit dem Verlängern alle Wörter dieser Art. Liegen in einem Fach viele Wörter, lohnt sich diese Probe zuerst. Ein Wort im Fach **Merkwort** ist anders: Keine Probe hilft, du schlägst nach und merkst es dir.
 
 **Merke: Das vollste Fach übst du zuerst.**
 
@@ -81,13 +81,13 @@ Interaktiv: Die Fehlerkartei braucht JavaScript. Du kannst sie auch auf Papier m
 
 ### Aufgabe drei-woerter
 
-- Aufgabe: Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht): „**Hunt**, **Kint**, **Walt**, **Beume**, das **buch**, **Fater**“ Nico hat nur wenig Zeit. Gib Nico einen Rat: Was zuerst üben, und warum? Sag auch zu jedem anderen Fehler, was hilft.
+- Aufgabe: Nico hat seine Fehler aus zwei Wochen aufgeschrieben (ausgedacht): „**Korp**, **Zwerk**, **Stap**, **Treume**, das **buch**, **Fater**“ Nico hat nur wenig Zeit. Gib Nico einen Rat: Was zuerst üben, und warum? Sag auch zu jedem anderen Fehler, was hilft.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zuerst Verlängern: „Hund“, „Kind“ und „Wald“ sind dieselbe Art, das sind die meisten. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P2 (Inhalt) „Bäume“: Ableiten von „Baum“. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P1 (Inhalt) Zuerst Verlängern: „Korb“, „Zwerg“ und „Stab“ sind dieselbe Art, das sind die meisten. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P2 (Inhalt) „Träume“: Ableiten von „Traum“. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
   - P3 (Inhalt) „Buch“: Artikelprobe, „das Buch“. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-  - P4 (Inhalt) „Vater“ ist ein Merkwort: nachschlagen und merken. Quelle: [/fehleranalyse/fehler-finden/#regel](../../../fehleranalyse/fehler-finden/#regel)
-- Musterantwort: „Fang mit dem Verlängern an: **Hund**, **Kind** und **Wald** sind drei Fehler derselben Art. Danach **Bäume** (Ableiten: Baum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen, das schlägst du nach und merkst es dir.“
+  - P4 (Inhalt) „Vater“ ist ein Merkwort: nachschlagen und merken. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: „Fang mit dem Verlängern an: **Korb**, **Zwerg** und **Stab** sind drei Fehler derselben Art. Danach **Träume** (Ableiten: Traum) und **Buch** (Artikelprobe: das Buch). **Vater** kannst du mit keiner Probe lösen, das schlägst du nach und merkst es dir.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#drei-woerter](../?via=tutor#drei-woerter)

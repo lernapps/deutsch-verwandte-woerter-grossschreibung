@@ -94,7 +94,7 @@ Lange Wörter liest du so von hinten: „der Haustürschlüssel“ ist ein Schl�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gartenzaun – Garten + Zaun: zwei Wörter, die es allein gibt.
   - ✗ Garage – „Garage“ lässt sich nicht in zwei Wörter teilen.
-  - ✗ Gärtner – „-er“ ist kein Wort, sondern eine Nachsilbe.
+  - ✗ Gärtner – „Gärtn“ gibt es nicht allein, „-er“ ist eine Nachsilbe.
 - Lösung: Gartenzaun
 - Erklärung: Beide Teile gibt es auch allein.
 - Link: [../?via=tutor#zusammen-erkennen](../?via=tutor#zusammen-erkennen)
@@ -146,12 +146,12 @@ Lange Wörter liest du so von hinten: „der Haustürschlüssel“ ist ein Schl�
 
 ### Aufgabe eigene-zerlegung
 
-- Aufgabe: Ben und Ella streiten (ausgedacht): Ben: „Es heißt **das** Hausschlüssel, weil man damit das Haus aufschließt.“ Ella: „Und **Gardine** ist zusammengesetzt aus ‚Gar‘ und ‚Dine‘.“ Antworte beiden in drei bis fünf Sätzen. Sag, wer sich irrt, und zeig an den Wörtern, warum.
+- Aufgabe: Ben und Ella streiten (ausgedacht): Ben: „**Gartentor** und **Torgarten** sind dasselbe, es sind ja die gleichen Teile.“ Ella: „Und **Papagei** ist zusammengesetzt aus ‚Papa‘ und ‚Gei‘.“ Antworte beiden in drei bis fünf Sätzen. Sag, wer sich irrt, und zeig an den Wörtern, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ben irrt sich: Es heißt der Hausschlüssel, weil das Grundwort „Schlüssel“ den Artikel gibt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P2 (Inhalt) Ich habe gesagt, dass „Haus“ nur beschreibt, wofür der Schlüssel ist. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P3 (Inhalt) Ella irrt sich: „Gardine“ lässt sich nicht in zwei Wörter teilen, weil es „Dine“ nicht gibt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-- Musterantwort: „Ben, es heißt **der** Hausschlüssel. Das Ding ist ein Schlüssel, also entscheidet ‚Schlüssel‘. ‚Haus‘ sagt nur, wofür er ist. Ella, ‚Gardine‘ ist kein zusammengesetztes Wort: ‚Dine‘ ist kein Wort.“
+  - P1 (Inhalt) Ben irrt sich: Ein Gartentor ist ein Tor, ein Torgarten ist ein Garten. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P2 (Inhalt) Der Artikel kommt vom letzten Wort: das Gartentor, der Torgarten. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P3 (Inhalt) Ella irrt sich: „Papagei“ lässt sich nicht teilen, weil es „Gei“ nicht gibt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+- Musterantwort: „Ben, das Grundwort steht hinten: **Das** Gartentor ist ein Tor am Garten, **der** Torgarten wäre ein Garten am Tor. Ella, ‚Papagei‘ ist kein zusammengesetztes Wort, denn ‚Gei‘ ist kein Wort.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-zerlegung](../?via=tutor#eigene-zerlegung)

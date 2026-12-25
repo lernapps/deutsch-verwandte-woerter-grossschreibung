@@ -157,13 +157,13 @@ Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft n
 
 ### Aufgabe nachschlagen
 
-- Aufgabe: Vor dem Abschicken zeigt das Programm nichts an (ausgedacht): „Liebe Oma, ich hoffe, **das** es dir gut geht. Wir sind **seid** Montag mit dem **Rat** unterwegs. Wir sehen uns **wider**!“ Finde die vier Fehler. Schreib bei jedem, wie das Wort richtig heißt und wie du das prüfst (Probe oder Nachschlagen).
+- Aufgabe: Bevor du die Mail abschickst, ist im Programm nur ein Wort rot unterstrichen: „Smilla“ (ausgedacht): „Liebe Oma, ich hoffe, das es dir gut geht. Wir sind seid Montag am Mehr. Hier gibt es fiel Eis. Tante Smilla ist auch da.“ Welche Wörter sind wirklich falsch, und ist „Smilla“ ein Fehler? Schreib jeden Fehler richtig und wie du ihn prüfst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P2 (Inhalt) „seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit. Prüfen: nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
-  - P3 (Inhalt) „Rad“: Verlängern zeigt das d (die Räder), gemeint ist das Fahrrad. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P4 (Inhalt) „wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint. Prüfen: nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
-- Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (nachschlagen: Zeit, nicht ‚ihr seid‘), mit dem **Rad** (die Räder), wir sehen uns **wieder** (nachschlagen: noch einmal; ‚wider‘ heißt gegen).“
+  - P2 (Inhalt) „seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P3 (Inhalt) „Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P4 (Inhalt) „Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+- Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachschlagen](../?via=tutor#nachschlagen)

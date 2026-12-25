@@ -65,6 +65,8 @@ Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund**
 
 - Aufgabe `namen` (unten)
 
+- Aufgabe `anrede` (unten)
+
 ### Eine Nachricht an Jonas
 
 - Aufgabe `eigene-grossschreibung` (unten)
@@ -131,15 +133,27 @@ Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund**
 - Erklärung: Prüfe jedes Wort: Passt ein Artikel davor?
 - Link: [../?via=tutor#namen](../?via=tutor#namen)
 
+### Aufgabe anrede
+
+- Aufgabe: Du fragst eine Lehrerin in einer Nachricht. Welcher Satz ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Haben sie heute Zeit? – Du redest die Lehrerin direkt und höflich an, dann schreibst du „Sie“ groß.
+  - ✓ Haben Sie heute Zeit? – „Sie“ ist hier die höfliche Anrede.
+  - ✗ Haben Sie Heute Zeit? – „heute“ ist kein Nomen und bleibt klein.
+- Lösung: Haben Sie heute Zeit?
+- Erklärung: Die höfliche Anrede schreibst du groß.
+- Link: [../?via=tutor#anrede](../?via=tutor#anrede)
+
 ### Aufgabe eigene-grossschreibung
 
-- Aufgabe: Diese Nachricht wurde ganz klein getippt (ausgedacht): „hallo jonas! morgen bringt mila ihren hund mit. wir treffen uns im park und essen kuchen.“ Schreib sie richtig ab. Erkläre dann zu „kuchen“ und zu einem Wort, das klein bleibt, warum.
+- Aufgabe: Diese Nachricht an eine Lehrerin wurde ganz klein getippt (ausgedacht): „guten tag, frau kaya! können sie mir sagen, ob mila morgen ihren hund mitbringen darf? wir wollen im park kuchen essen.“ Schreib sie richtig ab. Erkläre dann, warum du „sie“ und „ihren“ so geschrieben hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Hallo“, „Morgen“ und „Wir“ sind groß, weil sie am Satzanfang stehen. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-  - P2 (Inhalt) „Jonas“ und „Mila“ sind Namen und darum groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-  - P3 (Inhalt) „Hund“, „Park“ und „Kuchen“ sind Nomen, auch „Kuchen“ ohne Artikel: den Kuchen. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-  - P4 (Inhalt) Mein Wort, das klein bleibt, ist kein Nomen, zum Beispiel „bringt“: Es sagt, was jemand tut. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-- Musterantwort: „Hallo Jonas! Morgen bringt Mila ihren Hund mit. Wir treffen uns im Park und essen Kuchen.“ „Kuchen“ ist groß, weil man „den Kuchen“ sagen kann. „bringt“ bleibt klein, weil es sagt, was Mila tut.
+  - P1 (Inhalt) Die Satzanfänge „Guten“, „Können“ und „Wir“ sind groß, ebenso der Name „Mila“ und „Frau Kaya“. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P2 (Inhalt) „Hund“, „Park“, „Kuchen“ und „Tag“ sind Nomen und darum groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P3 (Inhalt) „Sie“ ist groß, weil ich Frau Kaya höflich anrede. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P4 (Inhalt) „ihren“ bleibt klein, weil Milas Hund gemeint ist und nicht der von Frau Kaya. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+- Musterantwort: „Guten Tag, Frau Kaya! Können Sie mir sagen, ob Mila morgen ihren Hund mitbringen darf? Wir wollen im Park Kuchen essen.“ „Sie“ ist die höfliche Anrede für Frau Kaya. „ihren“ meint Milas Hund, darum ist es klein.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-grossschreibung](../?via=tutor#eigene-grossschreibung)

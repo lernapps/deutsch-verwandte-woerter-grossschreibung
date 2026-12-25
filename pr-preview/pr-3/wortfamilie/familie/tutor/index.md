@@ -189,7 +189,7 @@ Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre),
 - Aufgabe: Warum schreibt man „Zähler“ mit ä?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil man ein langes ä hört. – Ein langes a oder e hört man in vielen Wörtern. Der Klang verrät den Buchstaben nicht.
+  - ✗ Weil man ein langes ä hört. – Ob du ä oder e schreibst, hörst du nicht sicher.
   - ✗ Weil Wörter auf -er immer ein ä haben. – Das stimmt nicht: „Lehrer“ und „Fahrer“ enden auf -er und haben kein ä.
   - ✓ Weil es zu „Zahl“ gehört. – Der Stamm „zahl“ wird hier zu „zähl“. Verwandte schreibt man im Stamm möglichst gleich.
 - Lösung: Weil es zu „Zahl“ gehört.
@@ -206,9 +206,9 @@ Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre),
   - ✓ Gemälde – Ge-mäl-de: Ein gemaltes Bild. Der Stamm „mal“ steht hier mit ä.
   - ✗ Malz – Malz ist gekeimtes Getreide. Es hat nichts mit dem Malen zu tun.
   - ✓ anmalen – an-mal-en: mit Farbe bemalen.
-  - ✗ Mahlzeit – Eine Mahlzeit ist ein Essen. Stamm „mahl“ mit h.
+  - ✗ Mahlzeit – Eine Mahlzeit ist ein Essen. Sie gehört zu „das Mahl“, nicht zu „malen“.
 - Lösung: Maler; Gemälde; anmalen
-- Erklärung: Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen gleich, haben aber einen anderen Stamm.
+- Erklärung: Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen ähnlich, gehören aber nicht zu „malen“.
 - Link: [../?via=tutor#malen](../?via=tutor#malen)
 
 ### Aufgabe eigene-familie

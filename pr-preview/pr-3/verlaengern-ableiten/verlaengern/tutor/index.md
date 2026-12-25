@@ -158,13 +158,13 @@ Wichtig ist, dass du **dasselbe** Wort verlängerst. Bei „Rad“ hilft „die 
 
 ### Aufgabe eigene-proben
 
-- Aufgabe: Deine kleine Schwester hat einen Zettel geschrieben (ausgedacht): „Der **Hunt** liegt im **Korp**. Er sieht so **liep** aus.“ Sie will wissen, warum du etwas änderst. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Ein Wort, das du prüfen musst, ist schon richtig: Welches, und woran siehst du das?
+- Aufgabe: Deine kleine Schwester hat eine Geschichte begonnen (ausgedacht): „Der **Zwerk** hält ein **Schilt** und einen **Stap**. Dann **hupt** er.“ Sie will wissen, was du änderst und warum. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Eines der vier fett gedruckten Wörter ist schon richtig: Welches, und woran siehst du das?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Hund“ mit d, denn die Hunde. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P2 (Inhalt) „Korb“ mit b, denn die Körbe. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P3 (Inhalt) „lieb“ mit b, denn ein lieber Hund. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P4 (Inhalt) „liegt“ ist schon richtig, denn wir liegen. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-- Musterantwort: „Der **Hund** liegt im **Korb**. Er sieht so **lieb** aus. Ich habe geprüft: die Hunde, die Körbe, ein lieber Hund. ‚liegt‘ durfte bleiben, denn bei ‚wir liegen‘ hört man das g.“
+  - P1 (Inhalt) „Zwerg“ mit g, denn die Zwerge. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P2 (Inhalt) „Schild“ mit d, denn die Schilder. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P3 (Inhalt) „Stab“ mit b, denn die Stäbe. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P4 (Inhalt) „hupt“ ist schon richtig, denn wir hupen. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: „Der **Zwerg** hält ein **Schild** und einen **Stab**. Dann hupt er.“ Ich habe verlängert: die Zwerge, die Schilder, die Stäbe. „hupt“ durfte bleiben, denn bei „wir hupen“ hört man das p.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-proben](../?via=tutor#eigene-proben)

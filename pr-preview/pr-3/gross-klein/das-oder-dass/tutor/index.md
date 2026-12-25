@@ -53,12 +53,13 @@ Die Artikelprobe hat gezeigt: Nicht jedes „das“ ist ein Artikel. Gleich klin
 
 ### Die Ersatzprobe
 
-In „Ich sehe das Haus“ kannst du „dieses Haus“ sagen. „das“ ist dort ein Artikel oder ein Pronomen. In „Ich sehe, ___ du müde bist“ passt weder „dieses“ noch „welches“, denn dort verbindet das Wort zwei Teilsätze. Das ist die Konjunktion **dass**. Diese Prüfung heißt **Ersatzprobe**.
+In „Ich sehe das Haus“ kannst du „dieses Haus“ sagen. „das“ ist dort ein Artikel. Es kann auch ein Pronomen sein. In „Ich sehe, ___ du müde bist“ passt weder „dieses“ noch „welches“, denn dort verbindet das Wort zwei Teilsätze. Das ist die Konjunktion **dass**. Diese Prüfung heißt **Ersatzprobe**.
 
-Welches Wort passt an die Stelle?:
-- Passt ein Ersatz? | Schreibung
-- dieses oder welches passt | das
-- keines passt | dass
+Wie sieht die Probe an drei Sätzen aus?:
+- Satz | Eingesetzt | Also
+- Ich mag da_ Eis. | dieses Eis | das
+- Das Buch, da_ dort liegt. | welches dort liegt | das
+- Ich hoffe, da_ du kommst. | nichts passt | dass
 
 Nach „glauben“, „hoffen“ und „wissen“ folgt oft „dass“. Verlass dich aber nicht darauf: In „Ich weiß das“ passt „dieses“. Auch nach einem Komma steht nicht immer „dass“: „Das Buch, das ich lese“ ist „welches“.
 

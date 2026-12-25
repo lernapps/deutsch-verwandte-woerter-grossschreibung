@@ -59,7 +59,7 @@ Ganz oben auf einer Wörterbuchseite stehen zwei Wörter: **Kamm** und **Kiste**
 
 Was verrät dir ein Eintrag?:
 - Teil des Eintrags | Bedeutung
-- Baum, der; Bäu|me | Schreibung, Artikel, Mehrzahl
+- Baum, der; die Bäu|me | Schreibung, Artikel, Mehrzahl
 - Trennstrich | | Hier darfst du trennen
 - ge|hen; du gehst, er ging | Trennung und Formen
 
@@ -95,10 +95,10 @@ Die Mehrzahl endet nicht immer auf -e: „das Kind, die Kinder“.
 
 ### Aufgabe eintrag
 
-- Aufgabe: Eintrag: „Blu|me, die; -n“. Was darfst du daraus schließen?
+- Aufgabe: Eintrag: „Blu|me, die; die Blu|men“. Was darfst du daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“. – „-n“ wird an „Blume“ angehängt, der Strich zeigt die Trennstelle.
+  - ✓ Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“. – Nach dem Strichpunkt steht die Mehrzahl, der Strich zeigt die Trennstelle.
   - ✗ Die Mehrzahl heißt „Blumen“, und du trennst „Blum-e“. – Der Strich steht zwischen „Blu“ und „me“.
   - ✗ Die Einzahl heißt „der Blume“, und du trennst „Blu-me“. – Vor „die“ steht „Blu|me“: Der Artikel ist „die“.
 - Lösung: Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“.

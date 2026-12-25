@@ -55,12 +55,6 @@ Du weißt: Nomen schreibt man groß. Doch oft steht kein Artikel da, und manchma
 
 „die Milch“ geht, also ist „Milch“ ein Nomen. Diese **Artikelprobe** funktioniert auch, wenn kein Artikel im Satz steht. Und sie funktioniert bei Verben: Steht ein Artikel davor, wird das Tun zu einem Ding, „das Lachen“, „ein Summen“. Prüfen kannst du das mit einem Adjektiv dazwischen: „das laut**e** Lachen“ geht, also groß.
 
-Wann wird ein Wort groß?:
-- Probe | Beispiel
-- Artikel passt davor | Wurst: die Wurst
-- Verb mit Artikel | das Lachen
-- Adjektiv passt dazwischen | das laute Lachen
-
 Aber nicht jedes „das“ ist ein Artikel. In „Das Kind, das lacht“ heißt das zweite „das“ so viel wie „welches“. Ein Adjektiv passt nicht dazwischen, und „lacht“ bleibt klein.
 
 **Merke: Vor ein Nomen passt ein Artikel, und dazwischen passt ein Adjektiv: das laute Lachen.**

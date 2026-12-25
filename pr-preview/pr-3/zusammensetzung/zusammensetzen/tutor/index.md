@@ -63,7 +63,7 @@ Welche Buchstaben stehen manchmal dazwischen?:
 - -er- | das Kinderzimmer
 - -es- | der Jahresanfang
 
-Für viele Fugenzeichen gibt es keine Regel. Sprich das Wort laut, und schlag im Zweifel im Wörterbuch nach. „das große Haus“ bleibt übrigens zwei Wörter: „groß“ beschreibt nur.
+Für viele Fugenzeichen gibt es keine Regel. Sprich das Wort laut, und schlag im Zweifel im Wörterbuch nach. „das große Haus“ bleibt übrigens zwei Wörter: „große“ hat eine Endung, die sich ändert (ein großes Haus). In „Hochhaus“ ist „hoch“ fest eingebaut.
 
 **Merke: Was das Ding ist, steht hinten, und alles wird ein Wort.**
 

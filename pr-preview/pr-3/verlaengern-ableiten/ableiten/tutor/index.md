@@ -62,7 +62,7 @@ Welches Wort hilft weiter?:
 - Leute | keins mit au | eu
 - Welt | keins mit a | e
 
-Das Wort muss wirklich verwandt sein: „Becken“ klingt wie „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
+Das Wort muss wirklich verwandt sein: „Becken“ sieht aus, als käme es von „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
 
 Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au findest, zum Beispiel „Bär“, „Käse“ und „Säule“.
 
