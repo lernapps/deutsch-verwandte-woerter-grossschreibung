@@ -32,7 +32,8 @@ blocks:
     title: Erst die Stelle ansehen
     blocks:
       - type: text
-        text: "Bei „H_ser“ liegt die Unsicherheit beim **Vokal**, also leitest du ab: das Haus. Wäre es „Hau_“ gewesen,
+        text:
+          "Bei „H_ser“ liegt die Unsicherheit beim **Selbstlaut** (Vokal), also leitest du ab: das Haus. Wäre es „Hau_“ gewesen,
           läge sie am **Ende**, und du hättest verlängern müssen. Schau deshalb zuerst, **wo** die Lücke ist."
       - type: table
         caption: Wann hilft welche Probe?

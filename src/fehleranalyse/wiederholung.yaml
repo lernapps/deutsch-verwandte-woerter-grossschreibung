@@ -36,7 +36,7 @@ blocks:
           nichts gezeigt: Ein Artikel passt vor „Zwerk“ genauso wie vor „Zwerg“. Schau deshalb zuerst, **was** unsicher
           ist."
       - type: table
-        caption: Sechs Wege zur richtigen Schreibung.
+        caption: Wege zur richtigen Schreibung.
         header:
           - Frage
           - So prüfst du
@@ -49,8 +49,10 @@ blocks:
             - "Artikelprobe: die Milch"
           - - das oder dass?
             - "Ersatzprobe: dieses, welches"
+          - - s, ss oder ß?
+            - "Verlängern und hinhören: Gras, Gräser"
           - - langer oder kurzer Vokal?
-            - Deutlich sprechen
+            - "Hinhören, im Zweifel nachschlagen"
           - - keine Probe passt?
             - Nachschlagen
       - type: text

@@ -278,7 +278,7 @@
 - { id: kartei.seite.lang, text: "../fehler-finden/" }
 - { id: kartei.seite.kurz, text: "../fehler-finden/" }
 - { id: kartei.seite.s, text: "../fehler-finden/" }
-- { id: kartei.seite.merk, text: "../fehler-finden/" }
+- { id: kartei.seite.merk, text: "../../nachschlagen/woerterbuch/" }
 - { id: bau.nach.igen, text: "Die Endung -igen macht aus einem Wort ein Verb." }
 - { id: bau.nach.ieren, text: "Die Endung -ieren macht aus einem Wort ein Verb." }
 - { id: bau.nach.eln, text: "Die Endung -eln macht aus einem Wort ein Verb." }

@@ -22,7 +22,7 @@ blocks:
             info: Ein e-Klang sagt nicht, ob du e oder ä schreibst.
           - text: Weil es von „Glas“ kommt.
             correct: true
-            info: „Glas“ hat ein a, im Plural wird daraus ä.
+            info: „Glas“ hat ein a, in der Mehrzahl wird daraus ä.
           - text: Weil es ein Nomen ist.
             correct: false
             info: Ob ein Wort ein Nomen ist, ändert nicht den Vokal.
@@ -34,7 +34,7 @@ blocks:
       - type: text
         text: In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein
           ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä**
-          oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**.
+          oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**. (Eine **Ableitung** aus der Wortfamilie ist etwas anderes, nämlich ein neues Wort mit Vorsilbe oder Nachsilbe.)
       - type: table
         caption: Welches Wort hilft weiter?
         header:

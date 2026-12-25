@@ -59,7 +59,7 @@ blocks:
             - sagen, wie etwas ist
       - type: text
         text: |-
-          Im Infinitiv schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+          In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
 
           **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
   - type: section
@@ -128,5 +128,4 @@ blocks:
           - text: Ich habe gesagt, dass die Vorsilbe die Bedeutung ändert, obwohl der Stamm gleich bleibt.
             source: /wortfamilie/vorsilben/#regel
         solution: "„Du meinst bestimmt: Du hast das Paket **ausgepackt**, sonst wüsstest du nicht, dass es ein Buch
-          ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Es sind dieselben Stämme ‚pack‘ und
-          ‚schloss‘. Nur die Vorsilbe sagt, in welche Richtung es geht.“"
+          ist. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Der Stamm bleibt jeweils gleich. Nur die Vorsilbe sagt, in welche Richtung es geht.“"

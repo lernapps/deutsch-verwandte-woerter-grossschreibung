@@ -5,7 +5,8 @@ competencies: [verlaengern-und-ableiten]
 scope: "Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k), auch vor einem t (liegt, liegen). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe)."
 blocks:
   - type: text
-    text: "Beim Bauen von Wörtern hast du gesehen: Verwandte schreibt man gleich. Genau das hilft dir, wenn du ein
+    text:
+      "Bei der Wortfamilie hast du gesehen: Verwandte schreibt man im Stamm möglichst gleich. Genau das hilft dir, wenn du ein
       Wort am Ende nicht sicher hörst, zum Beispiel wenn du jemandem vom Hund deiner Nachbarn schreibst: „Hunt“ oder
       „Hund“?"
   - type: section

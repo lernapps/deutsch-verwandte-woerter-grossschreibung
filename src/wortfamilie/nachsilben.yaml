@@ -56,9 +56,9 @@ blocks:
           - - -bar, -los
             - Adjektiv
             - essbar, sorglos
-          - - -igen, -ieren, -eln
+          - - -en, -igen, -ieren, -eln
             - Verb
-            - reinigen, halbieren, lächeln
+            - spielen, reinigen, halbieren, lächeln
       - type: text
         text: |-
           Eine Nachsilbe zählt nur, wenn davor ein Stamm übrig bleibt: In „Fisch“ steckt keine Nachsilbe „-isch“. Am Satzanfang schreibst du natürlich auch ein Adjektiv groß.
