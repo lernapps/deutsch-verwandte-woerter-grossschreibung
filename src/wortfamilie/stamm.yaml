@@ -40,6 +40,13 @@ blocks:
       - type: definition
         term: Wortstamm
         explanation: "Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en."
+      - type: table
+        caption: Welche Teile stecken in diesen Wörtern?
+        header: [Wort, Vorsilbe, Stamm und Rest]
+        rows:
+          - [abfahren, ab, fahr + en]
+          - [Gebäck, Ge, bäck]
+          - [freundlich, keine, freund + lich]
       - type: definition
         term: Vorsilbe
         explanation: "Ein Baustein vor dem Stamm: **ab**fahren, **ge**spielt."
