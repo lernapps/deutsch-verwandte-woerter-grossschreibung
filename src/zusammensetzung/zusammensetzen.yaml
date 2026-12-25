@@ -137,10 +137,10 @@ blocks:
             source: /zusammensetzung/zusammensetzen/#regel
           - text: "„Apfelkuchen“: Die Reihenfolge war falsch. Das Ding ist ein Kuchen, also steht „Kuchen“ hinten."
             source: /zusammensetzung/zusammensetzen/#regel
-          - text: "„ein Getränkekasten“ (der Kasten): Der Artikel kommt vom Grundwort."
+          - text: "„einen Getränkekasten“: Der Artikel kommt vom Grundwort „Kasten“ (der Kasten)."
             source: /zusammensetzung/zusammensetzen/#regel
           - text: "„Geburtstagskerze“: Zwischen „Geburtstag“ und „Kerze“ fehlte das Fugen-s."
             source: /zusammensetzung/zusammensetzen/#regel
-        solution: "„drei **Kuchenteller** (der Kuchenteller): in einem Wort. Ein **Apfelkuchen** (der Apfelkuchen):
-          Kuchen steht hinten, weil es ein Kuchen ist. **Ein** Getränkekasten (der Kasten). Eine **Geburtstagskerze**
+        solution: "„drei **Kuchenteller** (der Kuchenteller): in einem Wort. Einen **Apfelkuchen** (der Apfelkuchen):
+          Kuchen steht hinten, weil es ein Kuchen ist. **Einen** Getränkekasten (der Kasten). Eine **Geburtstagskerze**
           (die Kerze): Hier gehört ein s in die Fuge.“"

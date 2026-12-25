@@ -45,7 +45,7 @@ blocks:
             - meist ja
           - - Rat statt Rad
             - meist nein
-          - - das das Sofa
+          - - das statt dass
             - oft nein
       - type: text
         text: |-
@@ -89,11 +89,7 @@ blocks:
         text: "Welche Fehler kann eine Rechtschreibhilfe leicht übersehen?"
         options:
           - { text: "„seid“ statt „seit“", correct: true, info: "Beide Wörter gibt es." }
-          - {
-              text: "„Walt“ statt „Wald“ in einem Satz über Bäume",
-              correct: false,
-              info: "„Walt“ ist kein Wort für Wald. Die Hilfe unterstreicht es meist.",
-            }
+          - { text: "„Hnud“ statt „Hund“", correct: false, info: "„Hnud“ gibt es nicht. Die Hilfe unterstreicht es." }
           - { text: "„Mal“ statt „Mahl“", correct: true, info: "Beide Wörter gibt es." }
           - { text: "„das“ statt „dass“", correct: true, info: "Beides sind echte Wörter." }
         explanation: "Echte, aber unpassende Wörter rutschen durch."
@@ -126,11 +122,11 @@ blocks:
         points:
           - text: "„dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe."
             source: /gross-klein/das-oder-dass/#regel
-          - text: "„seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit."
+          - text: "„seit“: „seid“ kommt von „ihr seid“, hier geht es um die Zeit. Prüfen: nachschlagen."
             source: /nachschlagen/rechtschreibhilfe/#regel
           - text: "„Rad“: Verlängern zeigt das d (die Räder), gemeint ist das Fahrrad."
             source: /verlaengern-ableiten/verlaengern/#regel
-          - text: "„wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint."
+          - text: "„wieder“: „wider“ heißt gegen, hier ist „noch einmal“ gemeint. Prüfen: nachschlagen."
             source: /nachschlagen/rechtschreibhilfe/#regel
-        solution: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (Zeit, nicht ‚ihr seid‘), mit dem
-          **Rad** (die Räder), wir sehen uns **wieder** (noch einmal; ‚wider‘ heißt gegen).“
+        solution: |-
+          „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag (nachschlagen: Zeit, nicht ‚ihr seid‘), mit dem **Rad** (die Räder), wir sehen uns **wieder** (nachschlagen: noch einmal; ‚wider‘ heißt gegen).“

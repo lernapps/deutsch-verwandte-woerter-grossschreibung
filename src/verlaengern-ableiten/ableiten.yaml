@@ -2,7 +2,7 @@
 title: Ableiten
 description: "Mit verwandten Wörtern entscheiden, ob du ä, äu oder e, eu schreibst."
 competencies: [verlaengern-und-ableiten]
-scope: "Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man e oder eu (Welt, Leute, heute). Ausnahmen lernt man als Merkwörter."
+scope: "Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man meistens e oder eu (Welt, Leute, heute); wenige Wörter wie Bär, Käse, Säule sind Merkwörter. Ausnahmen lernt man als Merkwörter."
 blocks:
   - type: text
     text: "Verlängern hilft am Wortende. Manchmal steht die Unsicherheit aber in der Mitte: **e** oder **ä**, **eu**
@@ -34,7 +34,7 @@ blocks:
       - type: text
         text: In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein
           ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä**
-          oder **äu**. Findest du keins, schreibst du **e** oder **eu**. Das heißt **Ableiten**.
+          oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**.
       - type: table
         caption: Welches Wort hilft weiter?
         header:
@@ -58,22 +58,24 @@ blocks:
         text: |-
           Das Wort muss wirklich verwandt sein: „Becken“ klingt wie „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
 
-          **Merke: ä und äu brauchen ein Wort mit a oder au aus derselben Familie.**
+          Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au findest, zum Beispiel „Bär“, „Käse“ und „Säule“.
+
+          **Merke: Such zuerst ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
         id: mit-ae
-        text: "Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?"
+        text: "In welche Lücken gehört ä oder Ä? Such zu jedem Wort ein verwandtes mit a."
         options:
-          - { text: "Gärten", correct: true, info: "Von „Garten“." }
-          - { text: "Bälle", correct: true, info: "Von „Ball“." }
-          - { text: "Fenster", correct: false, info: "Es gibt kein verwandtes Wort mit a. Du schreibst e." }
-          - { text: "Nächte", correct: true, info: "Von „Nacht“." }
-          - { text: "Zettel", correct: false, info: "Kein verwandtes Wort mit a, du schreibst e." }
+          - { text: "G_rten", correct: true, info: "Gärten: von „Garten“." }
+          - { text: "B_lle", correct: true, info: "Bälle: von „Ball“." }
+          - { text: "F_nster", correct: false, info: "Fenster: Es gibt kein verwandtes Wort mit a." }
+          - { text: "N_chte", correct: true, info: "Nächte: von „Nacht“." }
+          - { text: "Z_ttel", correct: false, info: "Zettel: kein verwandtes Wort mit a." }
           - {
-              text: "Eltern",
+              text: "_ltern",
               correct: false,
               info: "Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.",
             }
@@ -117,7 +119,7 @@ blocks:
 
           „Die **Bletter** fallen von den **Beumen**. Die **Eltern** kehren sie mit dem **Besen** weg.“
 
-          Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Und was ist mit „Eltern“?
+          Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Was ist mit „Eltern“, und was mit „Besen“?
         points:
           - text: „Blätter“ mit ä, denn das Blatt.
             source: /verlaengern-ableiten/ableiten/#regel

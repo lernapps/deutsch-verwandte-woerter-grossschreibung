@@ -65,7 +65,7 @@ blocks:
             info: "„Garage“ lässt sich nicht in zwei Wörter teilen."
           - text: "Gärtner"
             correct: false
-            info: "„-ner“ ist kein Wort, sondern eine Nachsilbe."
+            info: "„-er“ ist kein Wort, sondern eine Nachsilbe."
         explanation: "Beide Teile gibt es auch allein."
       - type: vue-component
         id: zerlegen

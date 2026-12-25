@@ -62,16 +62,16 @@ blocks:
         id: erster
         text: "Welches Wort steht im Wörterbuch zuerst?"
         options:
-          - text: "Nest"
+          - text: "Stall"
             correct: false
-            info: "N kommt nach M und L."
-          - text: "Maus"
+            info: "Sta ist gleich, dann l: l kommt nach d."
+          - text: "Stahl"
             correct: false
-            info: "M kommt nach L."
-          - text: "Löwe"
+            info: "Sta ist gleich, dann h: h kommt nach d."
+          - text: "Stadt"
             correct: true
-            info: "L kommt vor M und N."
-        explanation: "Zuerst zählt der erste Buchstabe."
+            info: "Sta ist gleich, dann d: d kommt vor h und l."
+        explanation: "Hier entscheidet erst der vierte Buchstabe."
       - type: vue-component
         id: ordnen
         component: Woerterbuchseite

@@ -59,7 +59,7 @@ blocks:
             - sagen, wie etwas ist
       - type: text
         text: |-
-          Zusammen bleibt das Wort im Infinitiv: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
+          Im Infinitiv schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Ampel“ bleibt ohne „Am“ kein Wort übrig.
 
           **Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
   - type: section
@@ -68,18 +68,18 @@ blocks:
     blocks:
       - type: single-choice
         id: vorsilbe-finden
-        text: "In welchem Wort ist „ver“ eine Vorsilbe?"
+        text: "In welchem Wort ist „be“ eine Vorsilbe?"
         options:
-          - text: "verlaufen"
+          - text: "Beere"
+            correct: false
+            info: "Ohne „Be“ bleibt „ere“, kein Stamm."
+          - text: "Besen"
+            correct: false
+            info: "Ohne „Be“ bleibt „sen“, kein Stamm."
+          - text: "beladen"
             correct: true
-            info: "ver + laufen: Ohne „ver“ bleibt ein Wort."
-          - text: "Vers"
-            correct: false
-            info: "Ohne „Ver“ bleibt nur ein s."
-          - text: "Verb"
-            correct: false
-            info: "Ohne „Ver“ bleibt nur ein b."
-        explanation: "Die Vorsilbe steht vor dem Stamm."
+            info: "be + laden: Ohne „be“ bleibt ein Wort."
+        explanation: "Eine Vorsilbe darf nur weg, wenn ein Stamm übrig bleibt."
       - type: vue-component
         id: vorsilbe-waehlen
         component: Wortbau

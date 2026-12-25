@@ -52,7 +52,7 @@ blocks:
         text: |-
           Aber nicht jedes „das“ ist ein Artikel. In „Das Kind, das lacht“ heißt das zweite „das“ so viel wie „welches“. Ein Adjektiv passt nicht dazwischen, und „lacht“ bleibt klein.
 
-          **Merke: Vor einem Nomen passt ein Artikel, und bei einem Verb danach auch ein Adjektiv mit Endung.**
+          **Merke: Vor ein Nomen passt ein Artikel, und dazwischen passt ein Adjektiv: das laute Lachen.**
   - type: section
     id: uebung
     title: Übung
@@ -119,9 +119,9 @@ blocks:
             source: /gross-klein/artikelprobe/#regel
           - text: "Satz 3: „schön“ ist klein, weil es sagt, wie etwas ist. Nach diesem „das“ kommt kein Nomen."
             source: /gross-klein/artikelprobe/#regel
-          - text: "Die Regel ist falsch: Ein Wort nach „das“ ist nur groß, wenn „das“ sein Artikel ist."
+          - text: "Die Regel ist falsch: „das“ allein macht kein Wort groß. Es wird groß, wenn es ein Nomen ist oder hier als Nomen gebraucht wird."
             source: /gross-klein/artikelprobe/#regel
         solution:
           "„Richtig ist: ‚Das schnelle Laufen macht durstig.‘ ‚Das Kind, das lacht, ist mein Bruder.‘ ‚Ich finde,
           das ist schön.‘ Nicht jedes ‚das‘ ist ein Artikel. Im zweiten Satz steht es für ‚welches‘, im dritten für
-          ‚dieses‘. Groß wird ein Wort nur, wenn ‚das‘ sein Artikel ist.“"
+          ‚dieses‘. ‚das‘ allein macht also kein Wort groß, es muss ein Nomen sein.“"

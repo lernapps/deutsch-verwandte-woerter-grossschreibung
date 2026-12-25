@@ -56,15 +56,15 @@ blocks:
     blocks:
       - type: single-choice
         id: welches
-        text: "In welchem Satz kannst du „das“ durch „welches“ ersetzen?"
+        text: "In welche Lücke passt „welches“ als Ersatz?"
         options:
-          - text: "Ich weiß, das Eis ist kalt."
+          - text: "Ich mag da_ Eis."
             correct: false
             info: "Hier passt „dieses“: dieses Eis."
-          - text: "Das Kind, das lacht, ist mein Bruder."
+          - text: "Das Kind, da_ lacht, ist mein Bruder."
             correct: true
-            info: "„Das Kind, welches lacht“ passt."
-          - text: "Er sagt, dass er kommt."
+            info: "„Das Kind, welches lacht“ passt: das."
+          - text: "Er sagt, da_ er kommt."
             correct: false
             info: "Hier passt weder „dieses“ noch „welches“: dass."
         explanation: "„welches“ passt, wenn „das“ sich auf ein Nomen davor bezieht."

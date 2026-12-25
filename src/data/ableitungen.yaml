@@ -3,7 +3,7 @@
 - { id: freiheit, wort: "freiheit", art: nomen, stamm: "frei", nach: "heit" }
 - { id: wohnung, wort: "Wohnung", art: nomen, stamm: "wohn", nach: "ung" }
 - { id: freundschaft, wort: "Freundschaft", art: nomen, stamm: "freund", nach: "schaft" }
-- { id: ereignis, wort: "Ereignis", art: nomen, stamm: "ereig", nach: "nis" }
+- { id: finsternis, wort: "Finsternis", art: nomen, stamm: "finster", nach: "nis" }
 - { id: gesundheit, wort: "Gesundheit", art: nomen, stamm: "gesund", nach: "heit" }
 - { id: heiterkeit, wort: "Heiterkeit", art: nomen, stamm: "heiter", nach: "keit" }
 - { id: meinung, wort: "Meinung", art: nomen, stamm: "mein", nach: "ung" }

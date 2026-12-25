@@ -12,7 +12,7 @@
 - { id: l11, satz: "Der San{d|t~v} am Stran{d|t~v} ist weich." }
 - { id: l12, satz: "Der Ko{rb|rp~v} h{ä|e~a}ngt am Zaun." }
 - { id: l13, satz: "Er zei{g|k~v}t auf den höchsten Zwei{g|k~v}." }
-- { id: l14, satz: "Die M{ä|e~a}gde fe{g|k~v}en den Hof." }
+- { id: l14, satz: "Die M{ä|e~a}gd fe{g|k~v}t den Hof." }
 - { id: l15, satz: "Der Schmie{d|t~v} h{ä|e~a}mmert laut." }
 - { id: l16, satz: "Am Ran{d|t~v} der W{ä|e~a}lder wohnt ein Uhu." }
 - { id: l17, satz: "Das Sie{b|p~v} h{ä|e~a}ngt an der Wan{d|t~v}." }

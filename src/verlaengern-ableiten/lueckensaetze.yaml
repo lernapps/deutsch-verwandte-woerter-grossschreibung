@@ -40,7 +40,7 @@ blocks:
           - Stelle
           - Probe
         rows:
-          - - "Wortende: b/p, d/t, g/k"
+          - - "Wortende oder vor t: b/p, d/t, g/k"
             - Verlängern
           - - "Vokal: ä/e, äu/eu"
             - Ableiten
@@ -105,7 +105,7 @@ blocks:
 
           „Verloren: ein Han_schuh. Er ist gel_ und liegt vielleicht bei den B_nken vor der Halle. Die L_te in der Pause haben ihn gesehen.“
 
-          Fülle die vier Lücken. Schreib zu jeder die Probe auf, die du nimmst, oder warum keine hilft, ein Wort zu finden.
+          Fülle die vier Lücken. Schreib zu jeder Lücke auf, wie du sie geprüft hast.
         points:
           - text: "„Handschuh“ mit d: verlängern, die Hände."
             source: /verlaengern-ableiten/verlaengern/#regel

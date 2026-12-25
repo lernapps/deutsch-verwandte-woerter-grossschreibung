@@ -2,7 +2,7 @@
 title: Was schreibst du groß?
 description: "Satzanfänge, Namen und Nomen groß schreiben."
 competencies: [grossschreibung]
-scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang. Nomen erkennt man, wenn man der, die oder das davorsetzen kann."
+scope: "Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang; die höfliche Anrede Sie, Ihr, Ihnen schreibt man immer groß. Nomen erkennt man, wenn man der, die oder das davorsetzen kann."
 blocks:
   - type: text
     text: "Bisher ging es um Buchstaben in einem Wort. Jetzt geht es um den ersten: groß oder klein? In einer Nachricht
@@ -33,9 +33,9 @@ blocks:
     blocks:
       - type: text
         text: |-
-          Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit und -ung sind ebenfalls Nomen.
+          Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit und -ung sind ebenfalls Nomen. Und wenn du jemanden höflich anredest, schreibst du **Sie**, **Ihr** und **Ihnen** groß: „Haben Sie Zeit, Frau Kaya?“
 
-          **Merke: Groß sind Satzanfang, Namen und Nomen.**
+          **Merke: Groß sind Satzanfang, Namen, Nomen und die höfliche Anrede „Sie“.**
   - type: section
     id: uebung
     title: Übung
