@@ -132,10 +132,10 @@ page, which a link. -->
 - [x] Kapitel zu nachschlagen nach Nachtrag 7 umbauen: Wozu, Fund, eine Erklärung, offene Aufgabe an Material
 - [x] Kapitel zu rechtschreibfehler-analysieren nach Nachtrag 7 umbauen: Wozu, Fund, eine Erklärung, offene Aufgabe an Material
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
@@ -176,12 +176,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code abgeschlossen; Vorschau-PR offen; Checkpoints Recherche und Plan vom Orchestrator bestätigt; „Veröffentlichen“ offen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 Nachrichten des Creators.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` und Ablauf nach dem Auftrag, wo der Plan anderes vorsah.
+- Neue Fälle in offenen Aufgaben sind ausgedacht; Rechtschreibung nicht am Wörterverzeichnis einzeln nachgeschlagen (Fachprüfer: §§ 13-17, 65-66 und einige DWDS-Einträge).
+- Offen gelassen: einige leichte Einstiegsfragen; `fehlertexte.yaml` nutzt weiter Hunt, Walt, Beume; die Fehlerkartei speichert im Browser (Issue verlangt es, Nachtrag 6 widerspricht).
