@@ -10,7 +10,7 @@ Wiederholung: Wörter lassen sich in Bausteine zerlegen. Eine Vorsilbe steht vor
 
 ### Den Wortstamm finden
 
-Der Wortstamm ist der Teil, der in verwandten Wörtern gleich bleibt. Vorsilben stehen davor (ab-, ge-, ver-), Nachsilben und Endungen dahinter (-er, -lich, -chen, -en). Der Stamm kann einen Umlaut bekommen (fahr, Fähr).
+Der Wortstamm ist der Teil, der in verwandten Wörtern gleich bleibt oder sich nur im Selbstlaut ändert. Vorsilben stehen davor (ab-, ge-, ver-), Nachsilben und Endungen dahinter (-er, -lich, -chen, -en). Der Stamm kann einen Umlaut bekommen (fahr, Fähr).
 
 ### Die Wortfamilie
 
@@ -46,7 +46,7 @@ Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es�
 
 ### Ableiten
 
-Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man e oder eu (Welt, Leute, heute). Ausnahmen lernt man als Merkwörter.
+Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man meistens e oder eu (Welt, Leute, heute); wenige Wörter wie Bär, Käse, Säule sind Merkwörter. Ausnahmen lernt man als Merkwörter.
 
 ### Beide Proben gemischt
 
@@ -60,7 +60,7 @@ Wiederholung: Nomen haben einen Artikel. Pronomen (ich, du, er, sie, es) stehen 
 
 ### Was schreibst du groß?
 
-Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang.
+Groß schreibt man den Satzanfang, Namen (Menschen, Orte) und Nomen. Adjektive, Verben, Pronomen und Konjunktionen schreibt man klein, außer am Satzanfang; die höfliche Anrede Sie, Ihr, Ihnen schreibt man immer groß. Nomen erkennt man, wenn man der, die oder das davorsetzen kann.
 
 ### Die Artikelprobe
 
@@ -100,7 +100,7 @@ Wiederholung der Proben: Verlängern (Wortende), Ableiten (ä, äu), Artikelprob
 
 ### Fehler finden und berichtigen
 
-Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).
+Man fragt die Fehlerarten von oben nach unten und nimmt die erste, die passt; Merkwort nur, wenn nichts anderes hilft. Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).
 
 ### Deine Fehlerkartei
 

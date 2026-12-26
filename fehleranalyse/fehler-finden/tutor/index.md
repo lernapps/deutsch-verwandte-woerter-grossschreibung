@@ -43,35 +43,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Fehler in einem Text finden, berichtigen und nach Art und Probe einordnen.
 
+Nach einem Diktat oder einem eigenen Text stehen rote Striche da. Nur abschreiben hilft wenig. Wenn du weißt, welche **Art** Fehler es ist, weißt du auch, mit welcher Probe du ihn beim nächsten Mal selbst findest.
+
 ### Welche Art von Fehler?
+
+Jemand hat geschrieben: „Wir gehen in den **Walt**.“
 
 - Aufgabe `art-erst` (unten)
 
-### Fehlerarten und Proben
+### Fragen der Reihe nach
 
-Welche Probe gehört zu welchem Fehler?:
+Bei „Walt“ ist der letzte Buchstabe falsch, das ist ein **Wortende**-Fehler, und dazu gehört das Verlängern. Damit du jeden Fehler in **genau ein** Fach legst, fragst du von oben nach unten und nimmst die erste Zeile, die passt.
+
+Welche Probe gehört zu welchem Fehler? Frag von oben nach unten.:
 - Fehlerart | Probe
-- Groß oder klein | Artikelprobe
+- Groß oder klein | Artikelprobe, Satzanfang, Name
 - das oder dass | Ersatzprobe
-- Wortende | Verlängern
-- ä oder e | Ableiten
-- langer oder kurzer Vokal | deutlich sprechen
-- s-Laut | sprechen, verlängern
-- Merkwort | nachschlagen
+- Wortende: b/p, d/t, g/k | Verlängern
+- ä oder e, äu oder eu | Ableiten
+- s-Laut: s, ss, ß | sprechen, verlängern
+- langer oder kurzer Vokal | sprechen (lang oder kurz?), nachschlagen
+- Merkwort: nichts davon hilft | nachschlagen
 
-**Langer Vokal:** klingt gedehnt, oft mit ie, h oder doppelt geschrieben (sie, sehr, See). **Kurzer Vokal:** danach stehen meist zwei Mitlaute (kommen, Brille). **s-Laut:** ss nach kurzem Vokal (Kuss), ß nach langem Vokal oder ei, au (Fuß, weiß), s, wenn es beim Verlängern summt (Gras, Gräser).
+Die letzten drei Fächer kennst du vielleicht schon von den Silben und Lauten. Hier musst du sie nur erkennen.
 
-**Merke: Merke**
+- **Langer Vokal** (der Selbstlaut klingt gedehnt): „Se“ → „See“.
+- **Kurzer Vokal** (er klingt knapp, danach zwei Mitlaute oder tz, ck): „Müze“ → „Mütze“.
+- **s-Laut** (s, ss oder ß): „gros“ → „groß“.
 
-Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die Probe.
+Ein Fehler hat also drei Schritte: berichtigen, einordnen, Probe nennen. Aus „Epfel“ wird „Äpfel“, das ist „ä oder e“, und die Probe ist das Ableiten (Apfel).
 
-**Beispiel: Ein Fehler, drei Schritte**
-
-**Beispiel:** „Epfel“: berichtigen „Äpfel“, Fehlerart „ä oder e“, Probe „Ableiten“ (Apfel).
-
-**Gegenbeispiel:** „Welt“ sieht aus wie ein ä-Fehler, ist aber richtig.
-
-**Typischer Fehler:** berichtigen, aber nicht einordnen. Dann passiert derselbe Fehler wieder.
+**Merke: Erst berichtigen, dann fragen: Was genau war falsch?**
 
 ### Übung
 
@@ -85,11 +87,13 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 
 - Aufgabe `merk` (unten)
 
+### Miras Text
+
 - Aufgabe `eigener-text` (unten)
 
 ### Aufgabe art-erst
 
-- Aufgabe: Jemand hat „Walt“ statt „Wald“ geschrieben. Welche Probe hätte geholfen?
+- Aufgabe: Welche Probe hätte geholfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Artikelprobe – Die Artikelprobe sagt, ob ein Wort groß wird, nicht welcher Buchstabe am Ende steht.
@@ -291,13 +295,14 @@ Erst den Fehler finden, dann fragen: **Was genau ist falsch?** Daraus folgt die 
 
 ### Aufgabe eigener-text
 
-- Aufgabe: Schreib drei bis fünf Sätze über ein Erlebnis. Lies deinen Text dann wie ein Fehlerdetektiv: Prüfe jedes Wort am Ende, die Nomen und jedes das.
+- Aufgabe: Mira gibt dir ihren Text (ausgedacht): „Gestern war ein Fest. Ich sah einen Könik. er stand vor dem Heuschen. Ich glaube, das er müde war. Zum Abschied gab ich meiner Oma einen Kus.“ Finde die Fehler. Schreib zu jedem die richtige Schreibung, die Fehlerart und die Probe.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du hast bei unsicheren Wortenden verlängert. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P2 (Inhalt) Nomen sind groß, auch ohne Artikel. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-  - P3 (Inhalt) Bei jedem das oder dass hast du die Ersatzprobe gemacht. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P4 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Ein gutes Ergebnis ist ein Text, in dem du zu jedem unsicheren Wort die Probe nennen kannst. Beispiel: „Am Sonntag waren wir im Zoo. Ich glaube, dass der Affe lachte. Das Lachen klang laut.“
+  - P1 (Inhalt) „König“: Wortende, Verlängern (die Könige). Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P2 (Inhalt) „Er“: groß oder klein, weil hier ein Satz beginnt. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P3 (Inhalt) „Häuschen“: äu oder eu, Ableiten (das Haus). Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P4 (Inhalt) „dass“: das oder dass, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P5 (Inhalt) „Kuss“: s-Laut, denn diese Zeile passt in der Tabelle zuerst; Verlängern (die Küsse). Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: „**König** (Wortende, Verlängern: die Könige). **Er** (groß oder klein, Satzanfang). **Häuschen** (äu oder eu, Ableiten: das Haus). **dass** (das oder dass, Ersatzprobe). **Kuss** (s-Laut, Verlängern: die Küsse).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-text](../?via=tutor#eigener-text)

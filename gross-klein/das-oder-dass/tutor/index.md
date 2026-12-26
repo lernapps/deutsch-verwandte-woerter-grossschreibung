@@ -43,28 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit der Ersatzprobe das und dass unterscheiden.
 
+Die Artikelprobe hat gezeigt: Nicht jedes „das“ ist ein Artikel. Gleich klingt auch „dass“, und das schreibt man mit zwei s. Wer jemandem schreibt „Ich hoffe, das es dir gut geht“, hat eine Stelle verwechselt.
+
 ### Welches Wort?
+
+„Ich sehe, ___ du müde bist.“ und „Ich sehe ___ Haus.“ In beiden Lücken hörst du dasselbe.
 
 - Aufgabe `das-erst` (unten)
 
 ### Die Ersatzprobe
 
-Welches Wort passt an die Stelle?:
-- Passt ein Ersatz? | Schreibung
-- dieses oder welches passt | das
-- keines passt | dass
+In „Ich sehe das Haus“ kannst du „dieses Haus“ sagen. „das“ ist dort ein Artikel. Es kann auch ein Pronomen sein. In „Ich sehe, ___ du müde bist“ passt weder „dieses“ noch „welches“, denn dort verbindet das Wort zwei Teilsätze. Das ist die Konjunktion **dass**. Diese Prüfung heißt **Ersatzprobe**.
 
-**Merke: Merke**
+Wie sieht die Probe an drei Sätzen aus?:
+- Satz | Eingesetzt | Also
+- Ich mag da_ Eis. | dieses Eis | das
+- Das Buch, da_ dort liegt. | welches dort liegt | das
+- Ich hoffe, da_ du kommst. | nichts passt | dass
 
-Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt keines, schreibst du **dass**. „das“ ist Artikel oder Pronomen, „dass“ ist eine Konjunktion. Nach „glauben“, „hoffen“, „wissen“ steht oft „dass“, aber prüfe immer.
+Nach „glauben“, „hoffen“ und „wissen“ folgt oft „dass“. Verlass dich aber nicht darauf: In „Ich weiß das“ passt „dieses“. Auch nach einem Komma steht nicht immer „dass“: „Das Buch, das ich lese“ ist „welches“.
 
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Das Buch, das ich lese.“: „Dieses Buch, welches ich lese.“
-
-**Gegenbeispiel:** „Ich weiß das.“: „Ich weiß dieses.“ geht. Nach „wissen“ kommt hier kein „dass“.
-
-**Typischer Fehler:** nach dem Komma immer „dass“ schreiben.
+**Merke: Passt „dieses“ oder „welches“, schreibst du „das“, sonst „dass“.**
 
 ### Übung
 
@@ -76,11 +75,13 @@ Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt k
 
 - Aufgabe `richtiger-satz` (unten)
 
+### Eine Frage an die Klassenzeitung
+
 - Aufgabe `eigene-saetze` (unten)
 
 ### Aufgabe das-erst
 
-- Aufgabe: „Ich sehe, ___ du müde bist.“ Was gehört in die Lücke?
+- Aufgabe: Was gehört in die erste Lücke: „Ich sehe, ___ du müde bist.“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ dass – Weder „dieses“ noch „welches“ passt. Es ist eine Konjunktion.
@@ -92,13 +93,13 @@ Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt k
 
 ### Aufgabe welches
 
-- Aufgabe: In welchem Satz kannst du „das“ durch „welches“ ersetzen?
+- Aufgabe: In welche Lücke passt „welches“ als Ersatz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich weiß, das Eis ist kalt. – Hier passt „dieses“: dieses Eis.
-  - ✓ Das Kind, das lacht, ist mein Bruder. – „Das Kind, welches lacht“ passt.
-  - ✗ Er sagt, dass er kommt. – Hier passt weder „dieses“ noch „welches“: dass.
-- Lösung: Das Kind, das lacht, ist mein Bruder.
+  - ✗ Ich mag da_ Eis. – Hier passt „dieses“: dieses Eis.
+  - ✓ Das Kind, da_ lacht, ist mein Bruder. – „Das Kind, welches lacht“ passt: das.
+  - ✗ Er sagt, da_ er kommt. – Hier passt weder „dieses“ noch „welches“: dass.
+- Lösung: Das Kind, da_ lacht, ist mein Bruder.
 - Erklärung: „welches“ passt, wenn „das“ sich auf ein Nomen davor bezieht.
 - Link: [../?via=tutor#welches](../?via=tutor#welches)
 
@@ -270,12 +271,13 @@ Setz **dieses** oder **welches** ein. Passt eines, schreibst du **das**. Passt k
 
 ### Aufgabe eigene-saetze
 
-- Aufgabe: Schreib drei Sätze: einen mit „das“, einen mit „dass“ und einen mit beiden. Schreib bei jedem die Ersatzprobe dazu.
+- Aufgabe: In der Klassenzeitung fragt jemand (ausgedacht): „Ich habe geschrieben: ‚Ich glaube, **das** **das** Eis, **das** du gekauft hast, schmilzt.‘ Mein Freund sagt, da stimmt etwas nicht. Wie merke ich das?“ Antworte in vier bis fünf Sätzen. Schreib den Satz richtig und mach bei allen drei „das“ die Ersatzprobe an diesem Satz.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Bei jedem „das“ passt dieses oder welches. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P2 (Inhalt) Bei jedem „dass“ passt keins von beiden. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: „Das Eis schmeckt gut.“ (Dieses Eis: das). „Ich glaube, dass es regnet.“ (kein Ersatz: dass). „Ich weiß, dass das Brot hart ist.“ (dass: kein Ersatz; das: dieses Brot).
+  - P1 (Inhalt) Erstes „das“: „Ich glaube, dieses/welches …“ passt nicht, also „dass“. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P2 (Inhalt) Zweites „das“: „dieses Eis“ passt, also „das“. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P3 (Inhalt) Drittes „das“: „das Eis, welches du gekauft hast“ passt, also „das“. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P4 (Inhalt) Ich habe den Satz richtig geschrieben: „Ich glaube, dass das Eis, das du gekauft hast, schmilzt.“ Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+- Musterantwort: „Richtig heißt es: ‚Ich glaube, **dass das** Eis, **das** du gekauft hast, schmilzt.‘ Beim ersten kannst du weder ‚dieses‘ noch ‚welches‘ einsetzen, darum ‚dass‘. Beim zweiten geht ‚dieses Eis‘, beim dritten ‚das Eis, welches du gekauft hast‘. Darum beide Male ‚das‘.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-saetze](../?via=tutor#eigene-saetze)

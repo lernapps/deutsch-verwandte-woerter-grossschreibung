@@ -43,29 +43,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Auch Nomen ohne Artikel und Verben als Nomen erkennen.
 
+Du weißt: Nomen schreibt man groß. Doch oft steht kein Artikel da, und manchmal wird sogar ein Verb zum Nomen. Das passiert zum Beispiel, wenn du aufschreibst, was dich beim Lernen stört: das Schnarchen, das Summen.
+
 ### Versteckte Nomen
+
+„**Ich trinke gern milch.**“ Vor „milch“ steht kein Artikel.
 
 - Aufgabe `versteckt` (unten)
 
-### Probe und Ergebnis
+### Die Artikelprobe
 
-Wann wird ein Wort groß?:
-- Probe | Beispiel
-- Artikel passt davor | Wurst: die Wurst
-- Verb mit Artikel | das Lachen
-- Adjektiv passt dazwischen | das laute Lachen
+„die Milch“ geht, also ist „Milch“ ein Nomen. Diese **Artikelprobe** funktioniert auch, wenn kein Artikel im Satz steht. Und sie funktioniert bei Verben: Steht ein Artikel davor, wird das Tun zu einem Ding, „das Lachen“, „ein Summen“. Prüfen kannst du das mit einem Adjektiv dazwischen: „das laut**e** Lachen“ geht, also groß.
 
-**Merke: Merke**
+Aber nicht jedes „das“ ist ein Artikel. In „Das Kind, das lacht“ heißt das zweite „das“ so viel wie „welches“. Ein Adjektiv passt nicht dazwischen, und „lacht“ bleibt klein.
 
-Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **ein**, prüfe: Passt ein Adjektiv mit Endung dazwischen (das laut**e** Lachen)? Dann ist es ein Nomen und wird groß.
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Das Schnarchen stört.“: „das“ davor, also groß.
-
-**Gegenbeispiel:** „Das Kind, das lacht.“: Das zweite „das“ steht für „welches“. „lacht“ bleibt klein.
-
-**Typischer Fehler:** ein Verb nach „das“ klein schreiben: *das lachen*.
+**Merke: Vor ein Nomen passt ein Artikel, und dazwischen passt ein Adjektiv: das laute Lachen.**
 
 ### Übung
 
@@ -75,11 +67,13 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
 
 - Aufgabe `neues` (unten)
 
+### Lios Regel
+
 - Aufgabe `eigene-nomen` (unten)
 
 ### Aufgabe versteckt
 
-- Aufgabe: „Ich trinke gern milch.“ Wie prüfst du „milch“?
+- Aufgabe: Wie prüfst du „milch“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich setze „ich“ davor. – Mit „ich“ prüfst du Verben, nicht Nomen.
@@ -142,12 +136,13 @@ Passt ein Artikel davor, ist es ein Nomen. Steht ein Verb hinter **das** oder **
 
 ### Aufgabe eigene-nomen
 
-- Aufgabe: Schreib drei Sätze, in denen ein Verb als Nomen vorkommt, zum Beispiel mit „das“ oder „ein“. Schreib bei jedem ein Adjektiv dazwischen, um die Probe zu zeigen.
+- Aufgabe: Lio hat eine Regel erfunden (ausgedacht): „**Nach ‚das‘ schreibt man immer groß.**“ Zum Beweis schreibt Lio: 1. „Das schnelle laufen macht durstig.“ 2. „Das Kind, das Lacht, ist mein Bruder.“ 3. „Ich finde, das ist Schön.“ Prüfe die drei Sätze. Schreib sie richtig und erkläre Lio, warum die Regel nicht stimmt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vor jedem dieser Verben steht ein Artikel. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-  - P2 (Inhalt) Das Verb als Nomen ist groß geschrieben. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: „Das laute Schnarchen stört alle.“ „Ein leises Kichern kommt aus dem Schrank.“ „Das schnelle Laufen macht durstig.“
+  - P1 (Inhalt) Satz 1: „Laufen“ ist groß, weil „das schnelle Laufen“ geht. Hier ist es ein Nomen. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P2 (Inhalt) Satz 2: „lacht“ ist klein, weil das zweite „das“ für „welches“ steht. Es ist kein Artikel. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P3 (Inhalt) Satz 3: „schön“ ist klein, weil es sagt, wie etwas ist. Nach diesem „das“ kommt kein Nomen. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P4 (Inhalt) Die Regel ist falsch: „das“ allein macht kein Wort groß. Es wird groß, wenn es ein Nomen ist oder hier als Nomen gebraucht wird. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+- Musterantwort: „Richtig ist: ‚Das schnelle Laufen macht durstig.‘ ‚Das Kind, das lacht, ist mein Bruder.‘ ‚Ich finde, das ist schön.‘ Nicht jedes ‚das‘ ist ein Artikel. Im zweiten Satz steht es für ‚welches‘, im dritten für ‚dieses‘. ‚das‘ allein macht also kein Wort groß, es muss ein Nomen sein.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-nomen](../?via=tutor#eigene-nomen)

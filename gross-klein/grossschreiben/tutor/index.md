@@ -43,29 +43,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Satzanfänge, Namen und Nomen groß schreiben.
 
+Bisher ging es um Buchstaben in einem Wort. Jetzt geht es um den ersten: groß oder klein? In einer Nachricht an eine Lehrerin oder an eine neue Bekannte sieht man sofort, ob du darauf geachtet hast.
+
 ### Was ist groß?
+
+Alles klein: **der kleine hund läuft**.
 
 - Aufgabe `welches-gross` (unten)
 
-### Die Großschreibung
+### Anfang, Namen, Nomen
 
-Was schreibst du groß?:
-- Was | Beispiel
-- Satzanfang | Heute regnet es.
-- Namen | Mila, Köln
-- Nomen | der Kürbis, die Katze
+Von den vier Wörtern wird nur „Hund“ groß, außer dem ersten. Ein **Hund** ist ein Ding oder Wesen, vor das du „der“ setzen kannst: ein Nomen. Groß schreibst du außerdem den **Satzanfang** und **Namen** (Mila, Köln). Adjektive wie „kleine“ und Verben wie „läuft“ bleiben klein. Manchmal fehlt der Artikel im Satz, dann setzt du ihn probeweise davor: „Sie backt Kuchen“ wird zu „den Kuchen“. Wörter mit -heit, -keit, -ung, -schaft, -nis und -chen sind ebenfalls Nomen, das kennst du von den Nachsilben. Und wenn du jemanden höflich anredest, schreibst du **Sie**, **Ihr** und **Ihnen** groß: „Haben Sie Zeit, Frau Kaya?“
 
-**Merke: Merke**
-
-Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die oder das davorpasst (die Artikelprobe, die du gleich genauer übst). Wörter mit -heit, -keit oder -ung sind auch Nomen.
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Der Hund rennt.“: „Der“ (Satzanfang) und „Hund“ (Nomen).
-
-**Gegenbeispiel:** „schnell“ beschreibt, wie etwas geschieht, und bleibt klein.
-
-**Typischer Fehler:** ein Adjektiv groß schreiben, weil es wichtig wirkt.
+**Merke: Groß sind Satzanfang, Namen, Nomen und die höfliche Anrede „Sie“.**
 
 ### Übung
 
@@ -75,11 +65,15 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 
 - Aufgabe `namen` (unten)
 
+- Aufgabe `anrede` (unten)
+
+### Eine Nachricht an Frau Kaya
+
 - Aufgabe `eigene-grossschreibung` (unten)
 
 ### Aufgabe welches-gross
 
-- Aufgabe: Welches Wort gehört in „der kleine hund läuft“ groß geschrieben (ohne Satzanfang)?
+- Aufgabe: Welches Wort schreibst du außer dem Satzanfang noch groß?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ kleine – „kleine“ beschreibt den Hund. Es ist ein Adjektiv.
@@ -139,13 +133,27 @@ Groß: **Satzanfang, Namen und Nomen**. Nomen erkennst du daran, dass der, die o
 - Erklärung: Prüfe jedes Wort: Passt ein Artikel davor?
 - Link: [../?via=tutor#namen](../?via=tutor#namen)
 
+### Aufgabe anrede
+
+- Aufgabe: Du fragst eine Lehrerin in einer Nachricht. Welcher Satz ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Haben sie heute Zeit? – Du redest die Lehrerin direkt und höflich an, dann schreibst du „Sie“ groß.
+  - ✓ Haben Sie heute Zeit? – „Sie“ ist hier die höfliche Anrede.
+  - ✗ Haben Sie Heute Zeit? – „heute“ ist kein Nomen und bleibt klein.
+- Lösung: Haben Sie heute Zeit?
+- Erklärung: Die höfliche Anrede schreibst du groß.
+- Link: [../?via=tutor#anrede](../?via=tutor#anrede)
+
 ### Aufgabe eigene-grossschreibung
 
-- Aufgabe: Schreib zwei Sätze, in denen ein Name und mindestens ein Nomen ohne Artikel vorkommen.
+- Aufgabe: Diese Nachricht an eine Lehrerin wurde ganz klein getippt (ausgedacht): „guten tag, frau kaya! können sie mir sagen, ob mila morgen ihren hund mitbringen darf? wir wollen im park kuchen essen.“ Schreib sie richtig ab. Erkläre dann, warum du „sie“ und „ihren“ so geschrieben hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Satzanfang und der Name sind groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-  - P2 (Inhalt) Auch das Nomen ohne Artikel ist groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
-- Musterantwort: Zum Beispiel: „Heute trinkt Mira Kakao. Morgen backt sie Kuchen.“
+  - P1 (Inhalt) Die Satzanfänge „Guten“, „Können“ und „Wir“ sind groß, ebenso der Name „Mila“ und „Frau Kaya“. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P2 (Inhalt) „Hund“, „Park“, „Kuchen“ und „Tag“ sind Nomen und darum groß. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P3 (Inhalt) „Sie“ ist groß, weil ich Frau Kaya höflich anrede. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+  - P4 (Inhalt) „ihren“ bleibt klein, weil Milas Hund gemeint ist und nicht der von Frau Kaya. Quelle: [/gross-klein/grossschreiben/#regel](../../../gross-klein/grossschreiben/#regel)
+- Musterantwort: „Guten Tag, Frau Kaya! Können Sie mir sagen, ob Mila morgen ihren Hund mitbringen darf? Wir wollen im Park Kuchen essen.“ „Sie“ ist die höfliche Anrede für Frau Kaya. „ihren“ meint Milas Hund, darum ist es klein.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-grossschreibung](../?via=tutor#eigene-grossschreibung)

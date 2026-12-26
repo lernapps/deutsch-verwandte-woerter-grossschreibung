@@ -43,11 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Wortende die richtige Schreibung finden, indem du das Wort länger machst.
 
-### Was hörst du?
+Bei der Wortfamilie hast du gesehen: Verwandte schreibt man im Stamm möglichst gleich. Genau das hilft dir, wenn du ein Wort am Ende nicht sicher hörst, zum Beispiel wenn du jemandem vom Hund deiner Nachbarn schreibst: „Hunt“ oder „Hund“?
+
+### Was hörst du am Ende?
+
+Sprich laut: **der Berg**. Hör auf den letzten Laut.
 
 - Aufgabe `hoeren` (unten)
 
-### So verlängerst du
+### Mach das Wort länger
+
+In „Berge“ steht hinter dem g noch ein e. Jetzt steht der Laut nicht mehr am Ende, und du hörst das **g** deutlich. Dasselbe gilt für b und p, d und t, g und k. Deshalb **verlängerst** du das Wort und schreibst im kurzen Wort den Buchstaben, den du dann hörst. Das geht auch vor einem t: „liegt“ prüfst du mit „wir liegen“.
 
 Wie machst du die Wörter länger?:
 - Wortart | So verlängerst du | Beispiel
@@ -55,17 +61,9 @@ Wie machst du die Wörter länger?:
 - Adjektiv | ein + Nomen | gelb, ein gelbes Auto
 - Verb | wir … | lobt, wir loben
 
-**Merke: Merke**
+Wichtig ist, dass du **dasselbe** Wort verlängerst. Bei „Rad“ hilft „die Räder“, aber nicht „die Ratte“. Und bei „Stuhl“ gibt es nichts zu prüfen, das l hörst du auch so.
 
-Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst.
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Wal_“: die Wälder, also **d**: Wald.
-
-**Gegenbeispiel:** Bei „Stuhl“ gibt es nichts zu prüfen: Das l hörst du auch am Ende.
-
-**Typischer Fehler:** nach dem Klang schreiben: *der Hunt*.
+**Merke: Hörst du den letzten Buchstaben nicht sicher, mach dasselbe Wort länger.**
 
 ### Übung
 
@@ -74,6 +72,8 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
 - Aufgabe `verlaengern` (unten)
 
 - Aufgabe `wald` (unten)
+
+### Ein Zettel am Kühlschrank
 
 - Aufgabe `eigene-proben` (unten)
 
@@ -158,11 +158,13 @@ Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nic
 
 ### Aufgabe eigene-proben
 
-- Aufgabe: Schreib drei Wörter auf, bei denen man den letzten Buchstaben nicht sicher hört. Schreib zu jedem die längere Form und entscheide dann.
+- Aufgabe: Deine kleine Schwester hat eine Geschichte begonnen (ausgedacht): „Der **Zwerk** hält ein **Schilt** und einen **Stap**. Dann **hupt** er.“ Sie will wissen, was du änderst und warum. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Eines der vier fett gedruckten Wörter ist schon richtig: Welches, und woran siehst du das?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zu jedem Wort steht eine längere Form desselben Wortes da. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-  - P2 (Inhalt) Der Buchstabe im kurzen Wort passt zur längeren Form. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
-- Musterantwort: Zum Beispiel: Das Sieb: die Siebe, also b. Der Mund: die Münder, also d. Er trägt: wir tragen, also g.
+  - P1 (Inhalt) „Zwerg“ mit g, denn die Zwerge. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P2 (Inhalt) „Schild“ mit d, denn die Schilder. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P3 (Inhalt) „Stab“ mit b, denn die Stäbe. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P4 (Inhalt) „hupt“ ist schon richtig, denn wir hupen. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+- Musterantwort: „Der **Zwerg** hält ein **Schild** und einen **Stab**. Dann hupt er.“ Ich habe verlängert: die Zwerge, die Schilder, die Stäbe. „hupt“ durfte bleiben, denn bei „wir hupen“ hört man das p.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-proben](../?via=tutor#eigene-proben)

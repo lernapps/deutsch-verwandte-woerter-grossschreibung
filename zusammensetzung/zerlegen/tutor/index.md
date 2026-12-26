@@ -43,33 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Grundwort und Bestimmungswort finden und den richtigen Artikel wählen.
 
+Du hast aus Stämmen mit Vorsilben und Nachsilben neue Wörter gebaut. Es geht auch mit zwei ganzen Wörtern. Dann hast du beim Schreiben eine Frage: Heißt es **der**, **die** oder **das** Hausschlüssel? Die Antwort steckt im Wort selbst.
+
 ### Welcher Artikel?
+
+Du kennst **das Haus** und **die Tür**. Zusammen ergeben sie ein neues Wort.
 
 - Aufgabe `art-erst` (unten)
 
-### Zwei Wörter, ein Wort
+### Das letzte Wort entscheidet
+
+Eine Haustür ist eine **Tür**, und zwar die am Haus. Darum hat sie den Artikel von „Tür“: **die** Haustür. Das hintere Wort sagt, was das Ding ist, das vordere beschreibt es näher. So ein Wort heißt **Zusammensetzung**. Manchmal stehen Buchstaben dazwischen, das Fugenzeichen: In „Sonne**n**blume“ und „Geburt**s**tag“ gehören sie zum ersten Teil.
 
 - **Grundwort**: Das letzte Wort. Es sagt, was das Ding ist, und gibt den Artikel: Haus**tür** ist eine Tür.
 
 - **Bestimmungswort**: Das Wort davor. Es beschreibt das Grundwort näher: **Haus**tür ist eine Tür am Haus.
 
-Wie setzen sich diese Wörter zusammen?:
-- Wort | Teile
-- die Sonnenblume | die Sonne + n + die Blume
-- der Geburtstag | die Geburt + s + der Tag
-- der Haustürschlüssel | die Haustür + der Schlüssel
+Lange Wörter liest du so von hinten: „der Haustürschlüssel“ ist ein Schlüssel, und zwar für die Haustür. Aber nicht jedes lange Wort ist zusammengesetzt. „Gardine“ kann man nicht in zwei Wörter teilen, „Dine“ gibt es nicht.
 
-**Merke: Merke**
-
-**Der Artikel kommt vom Grundwort.** Die Buchstaben dazwischen (Fugenzeichen) gehören zum ersten Teil: Sonne**n**blume.
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** Taschenlampe = Tasche + n + Lampe: die Lampe, also die Taschenlampe.
-
-**Gegenbeispiel:** „Gardine“ sieht lang aus, ist aber kein zusammengesetztes Wort: „Gar“ und „Dine“ sind keine Teile davon.
-
-**Typischer Fehler:** den Artikel des ersten Wortes nehmen: *das* Haustür.
+**Merke: Der Artikel kommt vom Grundwort, also vom letzten Wort.**
 
 ### Übung
 
@@ -78,6 +70,8 @@ Wie setzen sich diese Wörter zusammen?:
 - Aufgabe `zerlegen` (unten)
 
 - Aufgabe `grundwort` (unten)
+
+### Streit am Küchentisch
 
 - Aufgabe `eigene-zerlegung` (unten)
 
@@ -100,7 +94,7 @@ Wie setzen sich diese Wörter zusammen?:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gartenzaun – Garten + Zaun: zwei Wörter, die es allein gibt.
   - ✗ Garage – „Garage“ lässt sich nicht in zwei Wörter teilen.
-  - ✗ Gärtner – „-ner“ ist kein Wort, sondern eine Nachsilbe.
+  - ✗ Gärtner – „Gärtn“ gibt es nicht allein, „-er“ ist eine Nachsilbe.
 - Lösung: Gartenzaun
 - Erklärung: Beide Teile gibt es auch allein.
 - Link: [../?via=tutor#zusammen-erkennen](../?via=tutor#zusammen-erkennen)
@@ -152,12 +146,12 @@ Wie setzen sich diese Wörter zusammen?:
 
 ### Aufgabe eigene-zerlegung
 
-- Aufgabe: Such in deinem Zimmer zwei Dinge mit zusammengesetzten Namen. Zerlege jedes Wort, schreib die Artikel dazu und erkläre in einem Satz, woher der Artikel kommt.
+- Aufgabe: Ben und Ella streiten (ausgedacht): Ben: „**Gartentor** und **Torgarten** sind dasselbe, es sind ja die gleichen Teile.“ Ella: „Und **Papagei** ist zusammengesetzt aus ‚Papa‘ und ‚Gei‘.“ Antworte beiden in drei bis fünf Sätzen. Sag, wer sich irrt, und zeig an den Wörtern, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Wort ist in zwei Wörter zerlegt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P2 (Inhalt) Der Artikel kommt vom letzten Wort. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: die Schreibtischlampe = der Schreibtisch + die Lampe. Der Artikel „die“ kommt vom Grundwort „Lampe“.
+  - P1 (Inhalt) Ben irrt sich: Ein Gartentor ist ein Tor, ein Torgarten ist ein Garten. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P2 (Inhalt) Der Artikel kommt vom letzten Wort: das Gartentor, der Torgarten. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+  - P3 (Inhalt) Ella irrt sich: „Papagei“ lässt sich nicht teilen, weil es „Gei“ nicht gibt. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
+- Musterantwort: „Ben, das Grundwort steht hinten: **Das** Gartentor ist ein Tor am Garten, **der** Torgarten wäre ein Garten am Tor. Ella, ‚Papagei‘ ist kein zusammengesetztes Wort, denn ‚Gei‘ ist kein Wort.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-zerlegung](../?via=tutor#eigene-zerlegung)

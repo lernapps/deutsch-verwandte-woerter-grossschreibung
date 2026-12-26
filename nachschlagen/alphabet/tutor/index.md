@@ -43,11 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter alphabetisch ordnen, auch bis zum zweiten und dritten Buchstaben.
 
+Die Proben zeigen dir viele Schreibungen. Bei manchen Wörtern hilft keine, dann schlägst du nach. Ein Wörterbuch hat sehr viele Seiten. Du findest dein Wort nur schnell, wenn du weißt, in welcher Reihenfolge die Wörter stehen.
+
 ### Was kommt zuerst?
+
+Drei Wörter: **Haus**, **Hund**, **Hahn**. Alle beginnen mit H.
 
 - Aufgabe `zuerst` (unten)
 
-### So ordnest du
+### Buchstabe für Buchstabe
+
+Beim H waren alle drei gleich, also entschied der **zweite** Buchstabe: a kommt vor u. Bei „Haus“ und „Hahn“ war auch der gleich, erst der **dritte** entschied: h vor u. So vergleichst du immer weiter, bis sich zwei Buchstaben unterscheiden. **Umlaute** stehen wie die Grundbuchstaben: ä wie a, ö wie o, ü wie u. Ist ein Wort zu Ende, steht das kürzere vorn: „Sau“ vor „Säule“.
 
 Welcher Buchstabe entscheidet?:
 - Wörter | Entscheidung
@@ -55,17 +61,9 @@ Welcher Buchstabe entscheidet?:
 - Bach, Ball | 3. Buchstabe: c vor l
 - Bär, Bart | ä wie a: Bär vor Bart
 
-**Merke: Merke**
+Die Länge sagt nichts: „Zahnbürste“ steht vor „Zug“, weil a vor u kommt.
 
-Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so weiter. Umlaute (ä, ö, ü) stehen wie a, o, u. Ist ein Wort zu Ende, steht das kürzere vorn (Sau vor Säule).
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** Stadt, Stall, Stein: Sta vor Ste.
-
-**Gegenbeispiel:** Ein langes Wort steht nicht automatisch hinten: „Zahnbürste“ steht vor „Zug“.
-
-**Typischer Fehler:** nur auf den ersten Buchstaben achten.
+**Merke: Vergleiche von vorn, bis sich die Buchstaben unterscheiden.**
 
 ### Übung
 
@@ -76,6 +74,8 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 - Aufgabe `vier` (unten)
 
 - Aufgabe `ae` (unten)
+
+### Das Register der Tierkartei
 
 - Aufgabe `eigene-ordnung` (unten)
 
@@ -96,11 +96,11 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 - Aufgabe: Welches Wort steht im Wörterbuch zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nest – N kommt nach M und L.
-  - ✗ Maus – M kommt nach L.
-  - ✓ Löwe – L kommt vor M und N.
-- Lösung: Löwe
-- Erklärung: Zuerst zählt der erste Buchstabe.
+  - ✗ Stall – Sta ist gleich, dann l: l kommt nach d.
+  - ✗ Stahl – Sta ist gleich, dann h: h kommt nach d.
+  - ✓ Stadt – Sta ist gleich, dann d: d kommt vor h und l.
+- Lösung: Stadt
+- Erklärung: Hier entscheidet erst der vierte Buchstabe.
 - Link: [../?via=tutor#erster](../?via=tutor#erster)
 
 ### Aufgabe ordnen
@@ -203,11 +203,13 @@ Erst der **1. Buchstabe**, bei Gleichheit der **2.**, dann der **3.** und so wei
 
 ### Aufgabe eigene-ordnung
 
-- Aufgabe: Schreib fünf Wörter auf, die alle mit demselben Buchstaben beginnen, und ordne sie. Erkläre bei zwei Nachbarn, welcher Buchstabe entscheidet.
+- Aufgabe: Jemand hat für eine Tierkartei ein Register geschrieben (ausgedacht): **Barsch · Bär · Eber · Elefant · Elch · Elster · Ente · Emu · Eule · Esel** Beim Suchen findet niemand alles sofort. Ordne das Register neu. Erkläre bei den Fehlern, welcher Buchstabe entscheidet.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Wörter stehen in der richtigen Reihenfolge. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
-  - P2 (Inhalt) Du hast den entscheidenden Buchstaben genannt. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
-- Musterantwort: Zum Beispiel: Sack, Saft, Salz, Sand, Sofa. Bei „Saft“ und „Salz“ entscheidet der 3. Buchstabe: f vor l.
+  - P1 (Inhalt) Die richtige Reihenfolge ist: Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P2 (Inhalt) „Bär“ steht vor „Barsch“: ä zählt wie a, und „Bär“ ist früher zu Ende. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P3 (Inhalt) „Elch“ steht vor „Elefant“ (c vor e), „Emu“ vor „Ente“ (m vor n). Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+  - P4 (Inhalt) „Esel“ steht vor „Eule“: s steht vor u. Quelle: [/nachschlagen/alphabet/#regel](../../../nachschlagen/alphabet/#regel)
+- Musterantwort: „Bär, Barsch, Eber, Elch, Elefant, Elster, Emu, Ente, Esel, Eule. Bei Bär und Barsch zählt ä wie a, und Bär ist zuerst zu Ende. Bei Elch und Elefant entscheidet der dritte Buchstabe (c vor e), bei Emu und Ente der zweite (m vor n), bei Esel und Eule auch der zweite (s vor u).“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-ordnung](../?via=tutor#eigene-ordnung)

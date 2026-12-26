@@ -43,29 +43,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zu einer Wortform die Grundform bilden, unter der du sie im Wörterbuch findest.
 
+Du kannst Wörter nach dem Alphabet ordnen. Im Satz steht aber oft eine veränderte Form: „er ging“, „die Häuser“. Wer genau diese Form sucht, sucht oft vergeblich.
+
 ### Wo steht „ging“?
+
+In deinem Text steht **ging**. Du schlägst nach und findest keinen eigenen Eintrag dafür.
 
 - Aufgabe `ging` (unten)
 
-### So findest du die Grundform
+### Zurück zur Grundform
 
-Welche Frage führt zur Grundform?:
-- Wortart | So geht es
-- Verb | „wir …“ in der Gegenwart: heute gehen wir
-- Nomen | Einzahl: ein Haus
-- Adjektiv | ohne Vergleich: größer → groß, besser → gut
+„ging“ ist eine Form von **gehen**. Im Wörterbuch steht jedes Wort in seiner **Grundform**, und unter ihr stehen die anderen Formen. Du findest sie mit einer kurzen Frage: Beim Verb bildest du den Satz mit „wir …“ und „heute“: heute **gehen** wir. Beim Nomen nimmst du die Einzahl: ein **Haus**. Beim Adjektiv die Form ohne Vergleich: größer wird zu **groß**, besser zu **gut**.
 
-**Merke: Merke**
+Aber nicht jedes Wort, das wie eine veränderte Form aussieht, ist eine: „Messer“ ist schon die Grundform.
 
-Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: **ein** oder **eine**. Adjektive: **ohne Vergleich** (größer → groß).
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Häuser“: ein Haus.
-
-**Gegenbeispiel:** „Messer“ ist nicht die Mehrzahl von „Mess“: Es ist schon die Grundform.
-
-**Typischer Fehler:** die gebeugte Form suchen und aufgeben.
+**Merke: Bevor du suchst, bilde die Grundform.**
 
 ### Übung
 
@@ -75,11 +67,13 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 
 - Aufgabe `fand` (unten)
 
+### Lenas Problem
+
 - Aufgabe `eigene-grundformen` (unten)
 
 ### Aufgabe ging
 
-- Aufgabe: Du suchst „ging“. Unter welchem Wort schaust du nach?
+- Aufgabe: Unter welchem Wort schaust du nach?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ ging – Wörterbücher führen nicht jede Form einzeln.
@@ -93,8 +87,8 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 
 - Aufgabe: Welche Grundform gehört zu welcher Form?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: er sah – sehen; die Nüsse – die Nuss; er isst – essen; am liebsten – gern
-- Erklärung: Die Grundformen sind: sehen, die Nuss, essen, gern.
+- Lösung: er sah – sehen; die Nüsse – die Nuss; er isst – essen; am höchsten – hoch
+- Erklärung: Die Grundformen sind: sehen, die Nuss, essen, hoch.
 - Link: [../?via=tutor#paare](../?via=tutor#paare)
 
 ### Aufgabe grundform
@@ -138,12 +132,13 @@ Verben: **heute … wir** (Gegenwart), aus „ging“ wird „gehen“. Nomen: *
 
 ### Aufgabe eigene-grundformen
 
-- Aufgabe: Schreib drei Sätze mit je einem veränderten Wort (zum Beispiel „sang“) und gib dahinter die Grundform an.
+- Aufgabe: Lena schreibt dir (ausgedacht): „Ich will prüfen, ob ich ‚lief‘, ‚Nächte‘, ‚höher‘ und ‚Butter‘ richtig geschrieben habe. Unter welchem Wort suche ich jeweils? Bei ‚Butter‘ suche ich sicher ‚butt‘, oder?“ Antworte ihr und sag, wie du auf jedes Wort kommst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Verben stehen in der Grundform mit „wir … heute“. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
-  - P2 (Inhalt) Nomen stehen in der Einzahl, Adjektive ohne Vergleich. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: „Der Frosch sang laut.“ (singen) „Die Bälle rollen.“ (der Ball, rollen) „Sie aß schnell.“ (essen)
+  - P1 (Inhalt) „lief“: Grundform „laufen“ (heute laufen wir). Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+  - P2 (Inhalt) „Nächte“: Grundform „Nacht“ (eine Nacht). Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+  - P3 (Inhalt) „höher“: Grundform „hoch“ (ohne Vergleich). Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+  - P4 (Inhalt) „Butter“ ist schon die Grundform, auch wenn es auf -er endet. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
+- Musterantwort: „‚lief‘ suchst du unter **laufen** (heute laufen wir), ‚Nächte‘ unter **Nacht** (eine Nacht), ‚höher‘ unter **hoch**, weil es eine Vergleichsform ist. ‚Butter‘ suchst du unter **Butter**: Das ist keine veränderte Form, ein ‚butt‘ gibt es nicht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-grundformen](../?via=tutor#eigene-grundformen)

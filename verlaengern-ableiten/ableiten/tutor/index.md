@@ -43,11 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit verwandten Wörtern entscheiden, ob du ä, äu oder e, eu schreibst.
 
+Verlängern hilft am Wortende. Manchmal steht die Unsicherheit aber in der Mitte: **e** oder **ä**, **eu** oder **äu**? Das hört man nicht, und auf einem Zettel oder in einer Nachricht fällt es gleich auf.
+
 ### ä oder e?
+
+„Gläser“ und „Glas“: Lies beide laut.
 
 - Aufgabe `ae-erst` (unten)
 
-### So leitest du ab
+### Ein verwandtes Wort mit a oder au
+
+In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä** oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**. (Eine **Ableitung** aus der Wortfamilie ist etwas anderes, nämlich ein neues Wort mit Vorsilbe oder Nachsilbe.)
 
 Welches Wort hilft weiter?:
 - Wort | Verwandtes Wort | Also
@@ -56,17 +62,11 @@ Welches Wort hilft weiter?:
 - Leute | keins mit au | eu
 - Welt | keins mit a | e
 
-**Merke: Merke**
+Das Wort muss wirklich verwandt sein: „Becken“ sieht aus, als käme es von „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
 
-Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e oder eu. Verwandt heißt: gleicher Stamm und verwandte Bedeutung.
+Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au findest, zum Beispiel „Bär“, „Käse“ und „Säule“.
 
-**Beispiel: Beispiel und Gegenbeispiel**
-
-**Beispiel:** „Bäcker“ kommt von „backen“, also ä.
-
-**Gegenbeispiel:** „Eltern“ kommt von „alt“, wird aber mit e geschrieben. Solche Merkwörter musst du dir merken.
-
-**Typischer Fehler:** ein Wort nehmen, das nur ähnlich klingt: „Becken“ und „backen“.
+**Merke: Such zuerst ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu.**
 
 ### Übung
 
@@ -76,6 +76,8 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 
 - Aufgabe `heute` (unten)
 
+### Der Zettel aus dem Herbst
+
 - Aufgabe `eigene-ableitung` (unten)
 
 ### Aufgabe ae-erst
@@ -84,7 +86,7 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil man ein e hört. – Ein e-Klang sagt nicht, ob du e oder ä schreibst.
-  - ✓ Weil es von „Glas“ kommt. – „Glas“ hat ein a, im Plural wird daraus ä.
+  - ✓ Weil es von „Glas“ kommt. – „Glas“ hat ein a, in der Mehrzahl wird daraus ä.
   - ✗ Weil es ein Nomen ist. – Ob ein Wort ein Nomen ist, ändert nicht den Vokal.
 - Lösung: Weil es von „Glas“ kommt.
 - Erklärung: Das verwandte Wort entscheidet.
@@ -92,16 +94,16 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 
 ### Aufgabe mit-ae
 
-- Aufgabe: Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?
+- Aufgabe: In welche Lücken gehört ä oder Ä? Such zu jedem Wort ein verwandtes mit a.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gärten – Von „Garten“.
-  - ✓ Bälle – Von „Ball“.
-  - ✗ Fenster – Es gibt kein verwandtes Wort mit a. Du schreibst e.
-  - ✓ Nächte – Von „Nacht“.
-  - ✗ Zettel – Kein verwandtes Wort mit a, du schreibst e.
-  - ✗ Eltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
-- Lösung: Gärten; Bälle; Nächte
+  - ✓ G_rten – Gärten: von „Garten“.
+  - ✓ B_lle – Bälle: von „Ball“.
+  - ✗ F_nster – Fenster: Es gibt kein verwandtes Wort mit a.
+  - ✓ N_chte – Nächte: von „Nacht“.
+  - ✗ Z_ttel – Zettel: kein verwandtes Wort mit a.
+  - ✗ _ltern – Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.
+- Lösung: G_rten; B_lle; N_chte
 - Erklärung: Gärten, Bälle und Nächte haben ein Wort mit a neben sich.
 - Link: [../?via=tutor#mit-ae](../?via=tutor#mit-ae)
 
@@ -197,12 +199,13 @@ Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e od
 
 ### Aufgabe eigene-ableitung
 
-- Aufgabe: Schreib zwei Wörter mit ä oder äu auf und zu jedem das verwandte Wort mit a oder au. Erkläre in einem Satz, warum man „neu“ und „Feld“ nicht mit äu und ä schreibt.
+- Aufgabe: Ein Kind aus deiner Klasse hat geschrieben (ausgedacht): „Die **Bletter** fallen von den **Beumen**. Die **Eltern** kehren sie mit dem **Besen** weg.“ Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Was ist mit „Eltern“, und was mit „Besen“?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zu jedem Wort mit ä oder äu steht ein verwandtes mit a oder au. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
-  - P2 (Inhalt) Du hast gesagt, dass es ohne verwandtes Wort bei e oder eu bleibt. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: die Kälte – kalt, die Räume – der Raum. „neu“ und „Feld“ haben kein verwandtes Wort mit au oder a.
+  - P1 (Inhalt) „Blätter“ mit ä, denn das Blatt. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P2 (Inhalt) „Bäumen“ mit äu, denn der Baum. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P3 (Inhalt) „Eltern“ bleibt mit E: Es ist ein Merkwort, auch wenn es mit „alt“ zusammenhängt. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P4 (Inhalt) „Besen“ bleibt mit e, denn es gibt kein verwandtes Wort mit a. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+- Musterantwort: „Schreib **Blätter** (das Blatt) und **Bäumen** (der Baum). ‚Eltern‘ bleibt so: Das Wort hängt zwar mit ‚alt‘ zusammen, wird aber mit E geschrieben, das muss man sich merken. Bei ‚Besen‘ gibt es kein Wort mit a, also e.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-ableitung](../?via=tutor#eigene-ableitung)

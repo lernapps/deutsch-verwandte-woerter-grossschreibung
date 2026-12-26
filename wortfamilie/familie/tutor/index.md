@@ -43,38 +43,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter mit demselben Stamm finden und von Wörtern unterscheiden, die nur ähnlich klingen.
 
+Du kannst jetzt den Stamm aus einem Wort herausschneiden. Wozu? Wenn du weißt, welche Wörter zusammengehören, weißt du auch, wie du sie schreibst: Ein Wort, bei dem du unsicher bist, fragst du einfach seine Verwandten.
+
 ### Verwandt oder nur ähnlich?
 
-Nach dieser Seite kannst du Wörter zu einer **Wortfamilie** ordnen. Dann weißt du auch, wie du sie schreibst. Probier zuerst selbst.
+Vier Wörter: **fahren**, **Fähre**, **Farbe**, **Fahne**. Alle fangen ähnlich an.
 
 - Aufgabe `erster-versuch` (unten)
 
-### Stamm und Familie
+### Stamm und Bedeutung
 
-- **Wortstamm**: Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en.
+„Fähre“ sieht anders aus als „fahren“, denn dort steht ein ä. Trotzdem gehört sie dazu: Eine Fähre fährt. „Farbe“ sieht fast gleich aus, hat mit dem Fahren aber nichts zu tun. Es kommt also auf **zwei** Dinge an: Steckt der Stamm darin, und passt die Bedeutung? Alle Wörter, bei denen beides stimmt, bilden eine **Wortfamilie**.
 
-- **Wortfamilie**: Alle Wörter mit demselben Wortstamm: fahren, die Fahrt, die Fähre, das Gefährt.
+- **Wortfamilie**: Alle Wörter mit demselben Wortstamm und verwandter Bedeutung: fahren, die Fahrt, die Fähre, das Gefährt.
 
-Vier Wörter der Familie „fahr“, in Bausteine zerlegt (Vorsilbe, Stamm, Nachsilbe oder Endung).:
+Wie hängen diese Wörter an „fahr“?:
 - Wort | Bausteine
 - fahren | fahr + en
 - abfahren | ab + fahr + en
 - Gefährt | Ge + fähr + t
 - Fähre | fähr + e
 
-**Merke: Merke**
+Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Deshalb schreibst du „Fähre“ mit ä und nicht mit e. Manchmal wechselt der Vokal ganz: fahren, ich fuhr, die Fuhre. Bei „Backe“ und „backen“ ist es umgekehrt: Die Buchstaben „back“ stehen in beiden, aber die Backe ist die Wange. Sie gehört nicht zur Familie.
 
-Der Stamm kann sich leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Es bleibt dieselbe Familie, und du schreibst den Stamm möglichst gleich: Fähre mit ä, weil sie von fahren kommt.
-
-**Beispiel: So prüfst du ein Wort**
-
-Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beides stimmt, gehört das Wort dazu.
-
-**Beispiel:** „Fahrer“: Stamm „fahr“, ein Fahrer fährt. Ja.
-
-**Gegenbeispiel:** „Backe“ bei „backen“: Die Buchstaben „back“ sind da, aber die Backe ist die Wange. Nein.
-
-**Typischer Fehler:** Nur auf die Buchstaben schauen und die Bedeutung vergessen.
+**Merke: Zur Familie gehört ein Wort nur, wenn Stamm und Bedeutung passen.**
 
 ### Übung
 
@@ -85,6 +77,8 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
 - Aufgabe `zaehler` (unten)
 
 - Aufgabe `malen` (unten)
+
+### Die Wandzeitung
 
 - Aufgabe `eigene-familie` (unten)
 
@@ -195,7 +189,7 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
 - Aufgabe: Warum schreibt man „Zähler“ mit ä?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil man ein langes ä hört. – Ein langes a oder e hört man in vielen Wörtern. Der Klang verrät den Buchstaben nicht.
+  - ✗ Weil man ein langes ä hört. – Ob du ä oder e schreibst, hörst du nicht sicher.
   - ✗ Weil Wörter auf -er immer ein ä haben. – Das stimmt nicht: „Lehrer“ und „Fahrer“ enden auf -er und haben kein ä.
   - ✓ Weil es zu „Zahl“ gehört. – Der Stamm „zahl“ wird hier zu „zähl“. Verwandte schreibt man im Stamm möglichst gleich.
 - Lösung: Weil es zu „Zahl“ gehört.
@@ -212,19 +206,19 @@ Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beid
   - ✓ Gemälde – Ge-mäl-de: Ein gemaltes Bild. Der Stamm „mal“ steht hier mit ä.
   - ✗ Malz – Malz ist gekeimtes Getreide. Es hat nichts mit dem Malen zu tun.
   - ✓ anmalen – an-mal-en: mit Farbe bemalen.
-  - ✗ Mahlzeit – Eine Mahlzeit ist ein Essen. Stamm „mahl“ mit h.
+  - ✗ Mahlzeit – Eine Mahlzeit ist ein Essen. Sie gehört zu „das Mahl“, nicht zu „malen“.
 - Lösung: Maler; Gemälde; anmalen
-- Erklärung: Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen gleich, haben aber einen anderen Stamm.
+- Erklärung: Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen ähnlich, gehören aber nicht zu „malen“.
 - Link: [../?via=tutor#malen](../?via=tutor#malen)
 
 ### Aufgabe eigene-familie
 
-- Aufgabe: Wähl den Stamm „spiel“ oder „lauf“. Schreib mindestens vier Wörter der Familie auf, darunter ein Nomen und ein Verb. Schreib bei jedem Wort den Stamm dazu.
+- Aufgabe: Deine Klasse sammelt für eine Wandzeitung die Familie von **fahren**. Mira hat diesen Entwurf gemacht (ausgedacht): „Familie **fahren**: Fahrrad, Vorfahrt, Fahne, Farbe, Fähre. Nicht dabei: Fuhre, weil kein a drinsteht.“ Schreib Mira in vier bis fünf Sätzen: Was streichst du, was bleibt, und hat sie mit „Fuhre“ recht? Eine Fuhre ist eine Ladung, die man wegfährt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Wort hat den Stamm, auch mit ä oder äu. Quelle: [/wortfamilie/familie/#regel](../../../wortfamilie/familie/#regel)
-  - P2 (Inhalt) Jedes Wort hat in der Bedeutung etwas mit „spielen“ oder „laufen“ zu tun. Quelle: [/wortfamilie/familie/#regel](../../../wortfamilie/familie/#regel)
-  - P3 (Form) Nomen schreibst du groß.
-- Musterantwort: Zum Beispiel zu **spiel**: spielen (Verb, Stamm spiel), verspielt (spiel), der Spieler (spiel), das Spielzeug (spiel). Zu **lauf**: laufen (Verb, Stamm lauf), der Läufer (läuf), der Verlauf (lauf), weglaufen (lauf).
+  - P1 (Inhalt) „Fahne“ und „Farbe“ streiche ich: Sie klingen ähnlich, haben aber mit dem Fahren nichts zu tun. Quelle: [/wortfamilie/familie/#regel](../../../wortfamilie/familie/#regel)
+  - P2 (Inhalt) „Fahrrad“, „Vorfahrt“ und „Fähre“ bleiben: In allen steckt „fahr“ oder „fähr“, und sie haben mit dem Fahren zu tun. Quelle: [/wortfamilie/familie/#regel](../../../wortfamilie/familie/#regel)
+  - P3 (Inhalt) „Fuhre“ gehört doch dazu: Der Stamm ändert seinen Vokal, und die Bedeutung passt. Quelle: [/wortfamilie/familie/#regel](../../../wortfamilie/familie/#regel)
+- Musterantwort: „Liebe Mira, streich ‚Fahne‘ und ‚Farbe‘. Sie klingen nur ähnlich, mit dem Fahren haben sie nichts zu tun. ‚Fahrrad‘, ‚Vorfahrt‘ und ‚Fähre‘ bleiben, denn alle haben mit dem Fahren zu tun. ‚Fuhre‘ gehört auch dazu: Aus ‚fahr‘ wird hier ‚fuhr‘, so wie bei ‚ich fuhr‘, und eine Fuhre wird gefahren.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-familie](../?via=tutor#eigene-familie)

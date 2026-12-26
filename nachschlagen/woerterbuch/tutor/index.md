@@ -43,31 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit den Leitwörtern suchen und einen Wörterbucheintrag lesen.
 
+Du kennst die Reihenfolge und die Grundform. Jetzt kommt das Buch selbst: Wenn du im Text „Kappe“ oder „Katze“ prüfen willst, musst du nicht jede Seite lesen. Oben auf jeder Seite steht, was auf ihr liegt.
+
 ### Die Seite finden
+
+Ganz oben auf einer Wörterbuchseite stehen zwei Wörter: **Kamm** und **Kiste**.
 
 - Aufgabe `leit` (unten)
 
-### Ein Eintrag
+### Leitwörter und Einträge
+
+„Kamm“ und „Kiste“ sind das erste und das letzte Wort dieser Seite. „Katze“ liegt dazwischen, also steht sie hier. Diese Wörter heißen **Leitwörter**. Hast du die Seite, liest du den Eintrag: Er zeigt die Schreibung, die Stellen zum Trennen (|), bei Nomen den Artikel und die Mehrzahl.
 
 - **Leitwörter**: Die Wörter ganz oben auf der Seite: das erste und das letzte Wort, das auf ihr steht.
 
 Was verrät dir ein Eintrag?:
 - Teil des Eintrags | Bedeutung
-- Baum, der; Bäu|me | Schreibung, Artikel, Mehrzahl
+- Baum, der; die Bäu|me | Schreibung, Artikel, Mehrzahl
 - Trennstrich | | Hier darfst du trennen
 - ge|hen; du gehst, er ging | Trennung und Formen
 
-**Merke: Merke**
+Die Mehrzahl endet nicht immer auf -e: „das Kind, die Kinder“.
 
-Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreibung, Artikel, Mehrzahl** und die Trennstellen.
-
-**Beispiel: Beispiel**
-
-**Beispiel:** Eintrag „Ap|fel, der; Äp|fel“: Du schreibst Apfel, der Artikel ist „der“, die Mehrzahl „Äpfel“.
-
-**Gegenbeispiel:** Die Mehrzahl ist nicht immer mit -e: „Kind, die Kinder“.
-
-**Typischer Fehler:** unter der falschen Form suchen (erst die Grundform bilden).
+**Merke: Erst die Leitwörter, dann der Eintrag.**
 
 ### Übung
 
@@ -79,11 +77,13 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 
 - Aufgabe `finden` (unten)
 
+### Eine Seite, drei Fragen
+
 - Aufgabe `eigener-eintrag` (unten)
 
 ### Aufgabe leit
 
-- Aufgabe: Auf einer Seite stehen oben „Kamm“ und „Kiste“. Wo ist „Katze“?
+- Aufgabe: Wo ist „Katze“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Auf dieser Seite – Ka… nach Kam, weil t nach m kommt, und vor Ki.
@@ -95,10 +95,14 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 
 ### Aufgabe eintrag
 
-- Aufgabe: Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: das Zeichen | – Trennstelle; die – Artikel; -n – Mehrzahl (die Blumen); Blume – Schreibung
-- Erklärung: So liest man einen Eintrag.
+- Aufgabe: Eintrag: „Blu|me, die; die Blu|men“. Was darfst du daraus schließen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“. – Nach dem Strichpunkt steht die Mehrzahl, der Strich zeigt die Trennstelle.
+  - ✗ Die Mehrzahl heißt „Blumen“, und du trennst „Blum-e“. – Der Strich steht zwischen „Blu“ und „me“.
+  - ✗ Die Einzahl heißt „der Blume“, und du trennst „Blu-me“. – Vor „die“ steht „Blu|me“: Der Artikel ist „die“.
+- Lösung: Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“.
+- Erklärung: Ein Eintrag nennt Schreibung, Trennung, Artikel und Mehrzahl.
 - Link: [../?via=tutor#eintrag](../?via=tutor#eintrag)
 
 ### Aufgabe trennen
@@ -216,11 +220,12 @@ Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreib
 
 ### Aufgabe eigener-eintrag
 
-- Aufgabe: Erfinde einen Wörterbucheintrag für „Eule“: Schreibung mit Trennstrich, Artikel und Mehrzahl. Erkläre, unter welchen Leitwörtern du sie suchen würdest.
+- Aufgabe: Das ist eine nachgebaute Seite (ausgedacht). Leitwörter: **Kanne – Karte**. - Kan|te, die; die Kan|ten - Kap|pe, die; die Kap|pen Dein Freund schreibt: „Ich brauche zwei davon, also ‚Kapen‘? Wo trenne ich das? Und steht ‚Kater‘ auch hier?“ Antworte auf alle drei Fragen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Trennstelle, Artikel und Mehrzahl stehen im Eintrag. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
-  - P2 (Inhalt) „Eule“ liegt zwischen deinen beiden Leitwörtern. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
-- Musterantwort: Zum Beispiel: „Eu|le, die; die Eu|len“. Leitwörter „Etui“ und „Euter“.
+  - P1 (Inhalt) Er schreibt „Kappen“ mit pp, denn so steht es im Eintrag. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
+  - P2 (Inhalt) Er trennt „Kap-pen“, dort steht der Strich. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
+  - P3 (Inhalt) „Kater“ steht nicht auf dieser Seite: Er kommt nach „Karte“, weil t nach r kommt. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
+- Musterantwort: „Du schreibst **Kappen** mit zwei p, so steht es im Eintrag. Getrennt wird es **Kap-pen**. ‚Kater‘ findest du erst weiter hinten: Die Seite endet bei ‚Karte‘, und t kommt nach r.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-eintrag](../?via=tutor#eigener-eintrag)

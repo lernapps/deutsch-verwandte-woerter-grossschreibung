@@ -43,17 +43,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den Stamm eines Wortes finden und Vorsilben, Nachsilben und Endungen abtrennen.
 
+Beim Schreiben bist du unsicher: Kommt in **Bäckerei** ein ä oder ein e? Das klärt oft ein verwandtes Wort. Um Verwandte zu finden, musst du zuerst wissen, welcher Teil eines Wortes ihnen gemeinsam ist.
+
 ### Was bleibt gleich?
+
+Lies die drei Wörter: **spielen**, der **Spieler**, **verspielt**. Alle haben etwas mit dem Spielen zu tun.
 
 - Aufgabe `gleich` (unten)
 
-### Bausteine
+### Vorne, Stamm, hinten
 
-- **Vorsilbe**: Ein Baustein vor dem Stamm: **ab**fahren, **ge**spielt.
+In allen drei Wörtern steckt **spiel**. Was davor und dahinter steht, wechselt: **ver-** und **-t** bei „verspielt“, **-er** bei „Spieler“, **-en** bei „spielen“. Der Teil, der bleibt und die Bedeutung trägt, ist der **Wortstamm**. Manchmal ändert sich darin nur ein Selbstlaut, zum Beispiel wird a zu ä (das nennt man Umlaut). Die Bausteine davor heißen Vorsilben, die dahinter Nachsilben oder Endungen.
 
-- **Nachsilbe**: Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten.
-
-Alle Wörter mit demselben Stamm bilden eine **Wortfamilie**, zum Beispiel spielen, Spieler, verspielt.
+- **Wortstamm**: Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en.
 
 Welche Teile stecken in diesen Wörtern?:
 - Wort | Vorsilbe | Stamm und Rest
@@ -61,17 +63,13 @@ Welche Teile stecken in diesen Wörtern?:
 - Gebäck | Ge | bäck
 - freundlich | keine | freund + lich
 
-**Merke: Merke**
+- **Vorsilbe**: Ein Baustein vor dem Stamm: **ab**fahren, **ge**spielt.
 
-Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bleibt, ist der **Stamm**.
+- **Nachsilbe**: Ein Baustein hinter dem Stamm: Fahr**er**, freund**lich**. Endungen wie **-en** stehen auch hinten.
 
-**Beispiel: So gehst du vor**
+Darum schneidest du zuerst vorn ab und dann hinten. In „Einfahrt“ fällt vorn „Ein“ weg und hinten „t“, übrig bleibt **fahr**. Aber Vorsicht: Nur weil ein Wort mit „Ge“ anfängt, ist das noch keine Vorsilbe. Bei „Geld“ bliebe „ld“ übrig, und das ist kein Stamm, der etwas bedeutet.
 
-**Beispiel:** „Einfahrt“: vorn „Ein“, hinten „t“, Stamm „fahr“.
-
-**Gegenbeispiel:** „Geld“ fängt mit „Ge“ an, aber der Rest „ld“ ist kein Stamm. Also ist „Ge“ hier keine Vorsilbe.
-
-**Typischer Fehler:** Die Vorsilbe mit zum Stamm zählen.
+**Merke: Ein Baustein darf nur weg, wenn das, was übrig bleibt, noch ein Stamm mit Bedeutung ist.**
 
 ### Übung
 
@@ -81,16 +79,18 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 
 - Aufgabe `stamm-gebaeck` (unten)
 
+### Ein Streit über „Geld“
+
 - Aufgabe `eigene-staemme` (unten)
 
 ### Aufgabe gleich
 
-- Aufgabe: Was bleibt in „spielen“, „Spieler“ und „verspielt“ gleich?
+- Aufgabe: Welche Buchstaben stehen in allen drei Wörtern und tragen die Bedeutung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ spiel – Die Buchstaben „spiel“ kommen in allen drei Wörtern vor und tragen die Bedeutung.
-  - ✗ spiele – „spiele“ steckt nicht in „Spieler“ als eigener Teil, und „verspielt“ hat kein e nach „spiel“.
-  - ✗ ver – „ver“ kommt nur in „verspielt“ vor. Es ist eine Vorsilbe.
+  - ✓ spiel – „spiel“ kommt in allen drei Wörtern vor und hat mit dem Spielen zu tun.
+  - ✗ spiele – In „Spieler“ und „verspielt“ gehört das e nicht fest zu dem Teil: „verspielt“ hat nach „spiel“ kein e.
+  - ✗ ver – „ver“ kommt nur in „verspielt“ vor.
 - Lösung: spiel
 - Erklärung: Der gleiche Teil heißt Wortstamm.
 - Link: [../?via=tutor#gleich](../?via=tutor#gleich)
@@ -188,12 +188,12 @@ Schneid erst vorn die Vorsilbe ab, dann hinten die Nachsilbe oder Endung. Was bl
 
 ### Aufgabe eigene-staemme
 
-- Aufgabe: Wähl einen Stamm, zum Beispiel „lauf“. Schreib drei Wörter mit diesem Stamm auf und unterstreiche auf Papier jedes Mal den Stamm. Erkläre in einem Satz, was sich an einem der Wörter ändert.
+- Aufgabe: Dein Freund Ali hat Wörter zerlegt (ausgedacht) und fragt dich, ob alles stimmt: „**Gelaufen** = Ge + lauf + en. **Geld** = Ge + ld. **Verlaufen** und **Verkauf**: Bei beiden ist vorn ‚Ver‘ die Vorsilbe, also sind die Stämme ‚lauf‘ und ‚kauf‘. **Läufer** hat den Stamm ‚läuf‘, deshalb gehört es nicht zu ‚laufen‘.“ Antworte Ali in drei bis fünf Sätzen. Sag, was bei „Geld“ und bei „Läufer“ nicht stimmt, und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Alle drei Wörter haben denselben Stamm. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
-  - P2 (Inhalt) Du hast erklärt, was vor oder hinter dem Stamm steht oder wie er sich ändert. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: laufen, der Läufer, verlaufen. In „Läufer“ wird aus au ein äu, hinten steht -er.
+  - P1 (Inhalt) „Geld“: Ge ist hier keine Vorsilbe, denn „ld“ ist kein Stamm mit Bedeutung. Das Wort bleibt ganz. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
+  - P2 (Inhalt) „Läufer“: Er gehört zu „laufen“. Der Stamm „lauf“ wird hier nur zu „läuf“. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
+  - P3 (Inhalt) Ich habe erklärt, woran man eine Vorsilbe erkennt: Was übrig bleibt, muss noch ein Stamm mit Bedeutung sein. Quelle: [/wortfamilie/stamm/#regel](../../../wortfamilie/stamm/#regel)
+- Musterantwort: „Bei ‚Geld‘ darfst du ‚Ge‘ nicht abschneiden. Übrig bliebe ‚ld‘, und das bedeutet nichts. Und ‚Läufer‘ gehört sehr wohl zu ‚laufen‘: Ein Läufer läuft. Der Stamm ‚lauf‘ bekommt hier nur einen Umlaut und heißt ‚läuf‘. Ein Baustein ist nur dann eine Vorsilbe, wenn danach noch ein Stamm mit Bedeutung steht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-staemme](../?via=tutor#eigene-staemme)

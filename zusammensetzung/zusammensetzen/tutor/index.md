@@ -43,15 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus zwei oder drei Wörtern Zusammensetzungen bilden, mit Fugenzeichen und Artikel.
 
+Du kannst jetzt Zusammensetzungen zerlegen. Selbst bauen brauchst du sie, wenn du etwas genau benennen willst, zum Beispiel auf einem Einkaufszettel. Dort zählt die Reihenfolge: Sonst bringt jemand das Falsche mit.
+
 ### Kaktus und Kissen
 
 - Aufgabe `kaktus` (unten)
 
-### So baust du
+### Erst fragen, dann bauen
 
-Frag zuerst: **Was ist das Ding?** Das ist das Grundwort und kommt nach hinten. Dann: **Was beschreibt es?** Das ist das Bestimmungswort und kommt nach vorn.
+„Kaktuskissen“ und „Kissenkaktus“ haben dieselben Teile, aber nur beim ersten kannst du den Kopf drauflegen. Frag deshalb zuerst: **Was ist das Ding?** Das ist das Grundwort und kommt nach hinten. Dann: **Was beschreibt es?** Das kommt nach vorn. Und das Ganze wird **ein** Wort, ohne Abstand. Auch drei Wörter gehen so: die Haustür + der Schlüssel = der Haustürschlüssel.
 
-Welche Fugenzeichen gibt es?:
+Welche Buchstaben stehen manchmal dazwischen?:
 - Fugenzeichen | Beispiel
 - keins | der Apfelbaum
 - -n- | die Taschenlampe
@@ -61,17 +63,9 @@ Welche Fugenzeichen gibt es?:
 - -er- | das Kinderzimmer
 - -es- | der Jahresanfang
 
-**Merke: Merke**
+Für viele Fugenzeichen gibt es keine Regel. Sprich das Wort laut, und schlag im Zweifel im Wörterbuch nach. „das große Haus“ bleibt übrigens zwei Wörter: „große“ hat eine Endung, die sich ändert (ein großes Haus). In „Hochhaus“ ist „hoch“ fest eingebaut.
 
-Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es keine Regel. Schlag im Zweifel im Wörterbuch nach.
-
-**Beispiel: Drei Wörter**
-
-**Beispiel:** die Haustür + der Schlüssel = der Haustürschlüssel: drei Wörter, ein Grundwort (Schlüssel).
-
-**Gegenbeispiel:** „das große Haus“ sind zwei Wörter: „groß“ beschreibt nur, es wird nicht Teil eines neuen Wortes.
-
-**Typischer Fehler:** getrennt schreiben: *Haus Tür*.
+**Merke: Was das Ding ist, steht hinten, und alles wird ein Wort.**
 
 ### Übung
 
@@ -82,6 +76,8 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
 - Aufgabe `drei-teile` (unten)
 
 - Aufgabe `drei` (unten)
+
+### Der Zettel für den Kuchenbasar
 
 - Aufgabe `erfinden` (unten)
 
@@ -279,12 +275,13 @@ Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es ke
 
 ### Aufgabe erfinden
 
-- Aufgabe: Erfinde drei Zusammensetzungen aus Tieren und Dingen, zum Beispiel ein „Giraffenkissen“. Schreib Artikel und Teile dazu und erkläre in einem Satz, was eines deiner Wörter ist.
+- Aufgabe: Für den Basar hat jemand diesen Zettel geschrieben (ausgedacht): „Bitte mitbringen: drei **Kuchen Teller**, einen **Kuchenapfel** (gemeint ist ein Kuchen mit Äpfeln), **eine** Getränke**kasten** und eine **Geburtstagkerze**.“ Verbessere den Zettel. Schreib jedes falsche Wort richtig, mit Artikel, und erkläre in je einem Satz, was falsch war.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Wort ist in einem Wort und groß geschrieben. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P2 (Inhalt) Der Artikel passt zum Grundwort. Quelle: [/zusammensetzung/zerlegen/#regel](../../../zusammensetzung/zerlegen/#regel)
-  - P3 (Inhalt) Deine Erklärung sagt, was das Grundwort ist und was das Bestimmungswort dazu sagt. Quelle: [/zusammensetzung/zusammensetzen/#regel](../../../zusammensetzung/zusammensetzen/#regel)
-- Musterantwort: Zum Beispiel: **das Giraffenkissen** (die Giraffe + n + das Kissen): ein Kissen für eine Giraffe, oder ein Kissen, das so lang ist wie ein Giraffenhals. **der Löffelfisch** (der Löffel + der Fisch): ein Fisch mit einem Maul wie ein Löffel. **die Froschbrille** (der Frosch + die Brille): eine Brille für Frösche.
+  - P1 (Inhalt) „Kuchenteller“: ein Wort, denn die beiden Teile benennen zusammen ein Ding. Quelle: [/zusammensetzung/zusammensetzen/#regel](../../../zusammensetzung/zusammensetzen/#regel)
+  - P2 (Inhalt) „Apfelkuchen“: Die Reihenfolge war falsch. Das Ding ist ein Kuchen, also steht „Kuchen“ hinten. Quelle: [/zusammensetzung/zusammensetzen/#regel](../../../zusammensetzung/zusammensetzen/#regel)
+  - P3 (Inhalt) „einen Getränkekasten“: Der Artikel kommt vom Grundwort „Kasten“ (der Kasten). Quelle: [/zusammensetzung/zusammensetzen/#regel](../../../zusammensetzung/zusammensetzen/#regel)
+  - P4 (Inhalt) „Geburtstagskerze“: Zwischen „Geburtstag“ und „Kerze“ fehlte das Fugen-s. Quelle: [/zusammensetzung/zusammensetzen/#regel](../../../zusammensetzung/zusammensetzen/#regel)
+- Musterantwort: „drei **Kuchenteller** (der Kuchenteller): in einem Wort. Einen **Apfelkuchen** (der Apfelkuchen): Kuchen steht hinten, weil es ein Kuchen ist. **Einen** Getränkekasten (der Kasten). Eine **Geburtstagskerze** (die Kerze): Hier gehört ein s in die Fuge.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#erfinden](../?via=tutor#erfinden)

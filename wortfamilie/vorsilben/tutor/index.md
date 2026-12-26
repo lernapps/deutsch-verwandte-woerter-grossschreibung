@@ -43,11 +43,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verben mit Vorsilben bilden und die neue Bedeutung verstehen.
 
-### Probier zuerst
+Du kennst den Stamm und seine Familie. Mit Vorsilben kommen neue Mitglieder dazu. Das solltest du genau wissen, wenn du jemandem schreibst: Eine falsche Vorsilbe sagt etwas anderes, als du meinst.
+
+### Ein Geschenk
+
+Jonas schreibt: „Ich bin so gespannt! Gleich darf ich das Geschenk **einpacken**.“ Er meint: Er bekommt es und macht das Papier ab.
 
 - Aufgabe `vorsilbe-erst` (unten)
 
-### Vorsilbe plus Stamm
+### Vorsilbe und Stamm
+
+„einpacken“ und „auspacken“ haben denselben Stamm **pack**. Nur die Vorsilbe ist anders, und sie dreht die Richtung um: hinein oder heraus. Ein neues Wort, das du so aus einem Stamm baust, heißt **Ableitung**. Die Vorsilbe ändert die Bedeutung, aber nicht die Schreibung des Stamms: **schreib** bleibt **schreib**. Vorsilben wie ver-, be-, ent-, zer-, un- und miss- machen das auch: entdecken, unklar, missverstehen.
+
+- **Ableitung**: Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er.
 
 Was macht die Vorsilbe mit „schreiben“?:
 - Wort | Bedeutung
@@ -57,19 +65,9 @@ Was macht die Vorsilbe mit „schreiben“?:
 - sich verschreiben | aus Versehen falsch schreiben
 - beschreiben | sagen, wie etwas ist
 
-- **Ableitung**: Ein neues Wort, das du aus einem Stamm mit Vorsilben oder Nachsilben baust: ab + fahren, Fahr + er.
+In der Grundform schreibst du Vorsilbe und Verb zusammen: „Ich muss **abschreiben**.“ Und nicht jeder Wortanfang ist eine Vorsilbe: Bei „Angel“ ist „An“ keine Vorsilbe, denn „gel“ ist kein Stamm.
 
-**Merke: Merke**
-
-Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und seiner Schreibung: **schreib** bleibt **schreib**. Auch **ver-, be-, ent-, zer-, un-, miss-** sind Vorsilben: entdecken, unklar, missverstehen.
-
-**Beispiel: Achtung**
-
-**Beispiel:** vor + lesen = vorlesen (laut für andere).
-
-**Gegenbeispiel:** „Ampel“ hat keine Vorsilbe „am“: Ohne sie bleibt kein Wort.
-
-**Typischer Fehler:** die Vorsilbe einzeln schreiben: ich muss *ab schreiben*. Richtig: abschreiben.
+**Merke: Die Vorsilbe ändert die Bedeutung, der Stamm bleibt, wie er ist.**
 
 ### Übung
 
@@ -79,11 +77,13 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 
 - Aufgabe `vorsilbe-satz` (unten)
 
+### Eine verwirrende Nachricht
+
 - Aufgabe `eigene-vorsilben` (unten)
 
 ### Aufgabe vorsilbe-erst
 
-- Aufgabe: Du holst ein Geschenk aus dem Papier. Welches Wort passt?
+- Aufgabe: Welches Wort sagt, was Jonas meint?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ einpacken – Beim Einpacken steckst du etwas hinein, in Papier oder in eine Tasche.
@@ -95,14 +95,14 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 
 ### Aufgabe vorsilbe-finden
 
-- Aufgabe: In welchem Wort ist „ver“ eine Vorsilbe?
+- Aufgabe: In welchem Wort ist „be“ eine Vorsilbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ verlaufen – ver + laufen: Ohne „ver“ bleibt ein Wort.
-  - ✗ Vers – Ohne „Ver“ bleibt nur ein s.
-  - ✗ Verb – Ohne „Ver“ bleibt nur ein b.
-- Lösung: verlaufen
-- Erklärung: Die Vorsilbe steht vor dem Stamm.
+  - ✗ Beere – Ohne „Be“ bleibt „ere“, kein Stamm.
+  - ✗ Besen – Ohne „Be“ bleibt „sen“, kein Stamm.
+  - ✓ beladen – be + laden: Ohne „be“ bleibt ein Wort.
+- Lösung: beladen
+- Erklärung: Eine Vorsilbe darf nur weg, wenn ein Stamm übrig bleibt.
 - Link: [../?via=tutor#vorsilbe-finden](../?via=tutor#vorsilbe-finden)
 
 ### Aufgabe vorsilbe-waehlen
@@ -197,12 +197,12 @@ Die Vorsilbe ändert die Bedeutung. Die Vorsilbe ändert nichts am Stamm und sei
 
 ### Aufgabe eigene-vorsilben
 
-- Aufgabe: Nimm das Verb „stellen“ und bilde zwei Wörter mit verschiedenen Vorsilben. Schreib zu jedem einen Satz, der die Bedeutung zeigt.
+- Aufgabe: Deine Cousine schickt dir diese Nachricht (ausgedacht): „Gestern habe ich mich im Wald **entlaufen**, aber jetzt bin ich zu Hause. Kommst du heute? Ich habe die Tür **abgeschlossen**, damit du einfach reinkommen kannst.“ Du bist verwirrt. Antworte ihr in drei bis vier Sätzen: Welche zwei Wörter passen nicht, was meint sie, und woran erkennst du es?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beide Wörter beginnen mit einer anderen Vorsilbe. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
-  - P2 (Inhalt) Jeder Satz zeigt, was das Wort bedeutet. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
-  - P3 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: Zum Beispiel: „Ich **bestelle** ein Eis.“ und „Wir **verstellen** den Sitz.“
+  - P1 (Inhalt) „entlaufen“ passt nicht: Sie meint verlaufen, denn sie hat den Weg nicht gefunden. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
+  - P2 (Inhalt) „abgeschlossen“ passt nicht: Sie meint aufgeschlossen, denn du sollst reinkommen können. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
+  - P3 (Inhalt) Die Vorsilbe ändert die Bedeutung, obwohl der Stamm gleich bleibt. Quelle: [/wortfamilie/vorsilben/#regel](../../../wortfamilie/vorsilben/#regel)
+- Musterantwort: „Du meinst bestimmt: Du hast dich im Wald **verlaufen**, also den Weg nicht gefunden. Entlaufen heißt weglaufen, zum Beispiel ein Hund. Und du hast die Tür **aufgeschlossen**, sonst komme ich nicht rein. Der Stamm bleibt gleich, nur die Vorsilbe ändert die Bedeutung.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-vorsilben](../?via=tutor#eigene-vorsilben)

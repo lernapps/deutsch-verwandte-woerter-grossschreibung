@@ -43,29 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Grenzen der Rechtschreibprüfung am Bildschirm kennen und selbst nachprüfen.
 
+Du kannst jetzt selbst nachschlagen. Viele schreiben am Bildschirm und lassen das Programm prüfen. Gerade wenn du eine Nachricht an die Familie schickst, willst du wissen, was diese Prüfung nicht sieht.
+
 ### Findet sie alles?
+
+Jemand schreibt: „**Wir sind seid gestern hier.**“ Nichts ist rot unterstrichen.
 
 - Aufgabe `alles` (unten)
 
-### Lies selbst nach
+### Was die Hilfe sieht
+
+„seid“ ist ein richtiges Wort (ihr seid), nur nicht hier. Das Programm vergleicht vor allem mit den Wörtern, die es kennt. Ein Tippfehler wie „Hnud“ fällt auf. Ein echtes Wort an der falschen Stelle rutscht oft durch.
 
 Was findet die Hilfe, was nicht?:
 - Fehler | Findet die Hilfe ihn?
 - Hunt (gibt es nicht) | meist ja
 - Rat statt Rad | meist nein
-- das das Sofa | oft nein
+- das statt dass | oft nein
 
-**Merke: Merke**
+Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft nicht.
 
-Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du unsicher bist.
-
-**Beispiel: Ein Beispiel**
-
-**Beispiel:** „Ich habe das Rat verloren.“: „Rat“ gibt es, gemeint ist „Rad“.
-
-**Gegenbeispiel:** Ein unterstrichenes Wort muss nicht falsch sein: Namen kennt die Hilfe oft nicht.
-
-**Typischer Fehler:** der Hilfe blind vertrauen.
+**Merke: Keine rote Linie heißt nicht: alles richtig. Lies selbst.**
 
 ### Übung
 
@@ -77,15 +75,17 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 
 - Aufgabe `wieder` (unten)
 
+### Die Mail an Oma
+
 - Aufgabe `nachschlagen` (unten)
 
 ### Aufgabe alles
 
-- Aufgabe: Die Rechtschreibhilfe unterstreicht nichts. Heißt das, der Text ist richtig?
+- Aufgabe: Heißt das, der Satz ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, sie findet alle Fehler. – Sie kennt Wörter, aber nicht immer die Bedeutung im Satz.
-  - ✓ Nein, echte Wörter an der falschen Stelle übersieht sie leicht. – In „Wir sind seid gestern hier“ gibt es jedes Wort, aber „seid“ ist falsch.
+  - ✓ Nein, echte Wörter an der falschen Stelle übersieht sie leicht. – „seid“ gibt es, ist hier aber falsch: Es heißt „seit“.
   - ✗ Ja, wenn alle Nomen groß sind. – Auch dann kann ein falsches, aber echtes Wort im Satz stehen.
 - Lösung: Nein, echte Wörter an der falschen Stelle übersieht sie leicht.
 - Erklärung: Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes.
@@ -136,7 +136,7 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „seid“ statt „seit“ – Beide Wörter gibt es.
-  - ✗ „Walt“ statt „Wald“ in einem Satz über Bäume – „Walt“ ist kein Wort für Wald. Die Hilfe unterstreicht es meist.
+  - ✗ „Hnud“ statt „Hund“ – „Hnud“ gibt es nicht. Die Hilfe unterstreicht es.
   - ✓ „Mal“ statt „Mahl“ – Beide Wörter gibt es.
   - ✓ „das“ statt „dass“ – Beides sind echte Wörter.
 - Lösung: „seid“ statt „seit“; „Mal“ statt „Mahl“; „das“ statt „dass“
@@ -157,12 +157,13 @@ Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du 
 
 ### Aufgabe nachschlagen
 
-- Aufgabe: Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Hast du kein Wörterbuch, nimm diesen Eintrag: „Kür|bis, der; die Kür|bis|se“, Leitwörter „Kur“ und „Kuss“, und erkläre, was er dir sagt. Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf.
+- Aufgabe: Bevor du die Mail abschickst, ist im Programm nur ein Wort rot unterstrichen: „Smilla“ (ausgedacht): „Liebe Oma, ich hoffe, das es dir gut geht. Wir sind seid Montag am Mehr. Hier gibt es fiel Eis. Tante Smilla ist auch da.“ Welche Wörter sind wirklich falsch, und ist „Smilla“ ein Fehler? Schreib jeden Fehler richtig und wie du ihn prüfst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du hast die Grundform gesucht. Quelle: [/nachschlagen/grundform/#regel](../../../nachschlagen/grundform/#regel)
-  - P2 (Inhalt) Zu jedem Wort stehen Schreibung und Trennung. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
-  - P3 (Inhalt) Die Leitwörter liegen vor und nach deinem Wort im Alphabet. Quelle: [/nachschlagen/woerterbuch/#regel](../../../nachschlagen/woerterbuch/#regel)
-- Musterantwort: Zum Beispiel: „Rhyth|mus, der; die Rhythmen“. „ziem|lich“. Die Leitwörter hängen von deinem Wörterbuch ab, sie stehen oben auf der Seite.
+  - P1 (Inhalt) „dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+  - P2 (Inhalt) „seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+  - P3 (Inhalt) „Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+  - P4 (Inhalt) „Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt. Quelle: [/nachschlagen/rechtschreibhilfe/#regel](../../../nachschlagen/rechtschreibhilfe/#regel)
+- Musterantwort: „**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nachschlagen](../?via=tutor#nachschlagen)

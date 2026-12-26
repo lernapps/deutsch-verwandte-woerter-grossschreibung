@@ -1,6 +1,6 @@
 # Fehler finden und berichtigen
 
-Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).
+Man fragt die Fehlerarten von oben nach unten und nimmt die erste, die passt; Merkwort nur, wenn nichts anderes hilft. Fehlerarten: Groß oder klein (Artikelprobe), das oder dass (Ersatzprobe), Wortende (Verlängern), ä oder e (Ableiten), langer und kurzer Vokal (deutlich sprechen, nachschlagen), s-Laut (sprechen, verlängern), Merkwort (nachschlagen).
 
 ## Gehört nicht dazu
 

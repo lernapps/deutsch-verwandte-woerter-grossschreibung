@@ -43,24 +43,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bevor du Fehler ordnest: Welche Probe beantwortet welche Frage?
 
-Kannst du das schon? Ich kann verlängern und ableiten. Ich kann mit der Artikelprobe Nomen erkennen. Ich kann mit der Ersatzprobe das und dass unterscheiden. Ich kann ein Wort nachschlagen.
+Du hast jetzt mehrere Proben und das Wörterbuch. Beim Verbessern eines Textes nützt dir das nur, wenn du für jede Stelle die richtige nimmst. Jede Probe beantwortet genau eine Frage.
 
-Sechs Wege zur richtigen Schreibung.:
+### Welche Probe?
+
+Im Text steht **Zwerk**. Du bist beim letzten Buchstaben unsicher.
+
+- Aufgabe `probe-waehlen` (unten)
+
+### Jede Probe hat eine Frage
+
+Bei „Zwerg“ ging es um den **letzten Buchstaben**, also hilft das Verlängern. Eine andere Probe hätte nichts gezeigt: Ein Artikel passt vor „Zwerk“ genauso wie vor „Zwerg“. Schau deshalb zuerst, **was** unsicher ist.
+
+Wege zur richtigen Schreibung.:
 - Frage | So prüfst du
 - b/p, d/t, g/k am Ende? | Verlängern: Wald, die Wälder
 - ä oder e, äu oder eu? | Ableiten: die Bäume, der Baum
 - groß oder klein? | Artikelprobe: die Milch
 - das oder dass? | Ersatzprobe: dieses, welches
-- langer oder kurzer Vokal? | Deutlich sprechen
+- s, ss oder ß? | Verlängern und hinhören: Gras, Gräser
+- langer oder kurzer Vokal? | Hinhören, im Zweifel nachschlagen
 - keine Probe passt? | Nachschlagen
 
-- Aufgabe `probe-waehlen` (unten)
+**Merke: Frag erst, was unsicher ist, dann wähl die Probe.**
+
+### Toms Zettel
 
 - Aufgabe `proben-erklaeren` (unten)
 
 ### Aufgabe probe-waehlen
 
-- Aufgabe: Wie prüfst du das g in „Zwerg“?
+- Aufgabe: Wie prüfst du ihn?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Verlängern: die Zwerge – Du hörst das g.
@@ -72,11 +85,13 @@ Sechs Wege zur richtigen Schreibung.:
 
 ### Aufgabe proben-erklaeren
 
-- Aufgabe: Erkläre einem anderen Kind in zwei Sätzen, welche Probe bei „Hände“ hilft und warum.
+- Aufgabe: Tom schreibt dir (ausgedacht): „Ich habe bei **Walt**, **Beume** und bei ‚Ich sehe, **das** es regnet‘ immer die Artikelprobe gemacht. ‚der Walt‘ geht, also ist alles richtig, oder?“ Antworte Tom: Warum hilft die Artikelprobe hier nicht, und was nimmt er für jede der drei Stellen?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst das Ableiten und das verwandte Wort „Hand“. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
-  - P2 (Form) Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-- Musterantwort: „Hände“ schreibe ich mit ä, weil „Hand“ ein a hat. Das ist die Probe Ableiten.
+  - P1 (Inhalt) Die Artikelprobe zeigt nur, ob ein Wort groß wird, nicht welche Buchstaben darin stehen. Quelle: [/gross-klein/artikelprobe/#regel](../../../gross-klein/artikelprobe/#regel)
+  - P2 (Inhalt) „Wald“: Verlängern, die Wälder. Quelle: [/verlaengern-ableiten/verlaengern/#regel](../../../verlaengern-ableiten/verlaengern/#regel)
+  - P3 (Inhalt) „Bäume“: Ableiten, der Baum. Quelle: [/verlaengern-ableiten/ableiten/#regel](../../../verlaengern-ableiten/ableiten/#regel)
+  - P4 (Inhalt) „dass“: Ersatzprobe, weder „dieses“ noch „welches“ passt. Quelle: [/gross-klein/das-oder-dass/#regel](../../../gross-klein/das-oder-dass/#regel)
+- Musterantwort: „Die Artikelprobe sagt dir nur, ob du groß schreibst. Für **Walt** verlängerst du: die Wälder, also **Wald**. Für **Beume** suchst du ein Wort mit au: Baum, also **Bäume**. Bei **das** passt weder ‚dieses‘ noch ‚welches‘, also **dass**.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#proben-erklaeren](../?via=tutor#proben-erklaeren)

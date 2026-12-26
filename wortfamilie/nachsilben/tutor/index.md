@@ -43,32 +43,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus Stämmen mit Nachsilben Nomen und Adjektive bilden und richtig schreiben.
 
-### Groß oder klein?
+Vorsilben ändern, was ein Wort bedeutet. Nachsilben hinten können noch mehr: Sie entscheiden oft, ob du ein Wort groß oder klein schreibst. Das hilft dir, wenn du ein Plakat oder eine Einladung schreibst.
+
+### Zwei Wörter aus „frei“
+
+Aus „frei“ kann man **frei**heit und **frei**lich machen. Nur eines davon schreibt man groß.
 
 - Aufgabe `nach-erst` (unten)
 
-### Nachsilben und Wortarten
+### Die Nachsilbe verrät die Wortart
+
+„Freiheit“ ist groß, weil **-heit** aus dem Stamm ein Nomen macht. „freilich“ ist klein, weil **-lich** kein Nomen macht. Du musst also nicht raten: Schau hinten auf das Wort.
 
 Welche Wortart macht die Nachsilbe?:
 - Nachsilbe | Wortart | Beispiel
 - -heit, -keit, -ung | Nomen | Freiheit, Heiterkeit, Meinung
 - -schaft, -nis | Nomen | Freundschaft, Zeugnis
+- -chen | Nomen | Händchen
 - -lich, -ig, -isch | Adjektiv | freundlich, sonnig, kindisch
 - -bar, -los | Adjektiv | essbar, sorglos
-- -chen | Nomen | Händchen
-- -igen, -ieren, -eln | Verb | reinigen, halbieren, lächeln
+- Endung -en, auch -igen, -ieren, -eln | Verb | spielen, reinigen, halbieren, lächeln
 
-**Merke: Merke**
+Eine Nachsilbe zählt nur, wenn davor ein Stamm übrig bleibt: In „Fisch“ steckt keine Nachsilbe „-isch“. Am Satzanfang schreibst du natürlich auch ein Adjektiv groß.
 
-Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mit -lich, -ig, -isch, -bar, -los schreibst du **klein** (am Satzanfang aber groß).
-
-**Beispiel: So hilft die Nachsilbe**
-
-**Beispiel:** „die Sauberkeit“: sauber + keit, Nomen.
-
-**Gegenbeispiel:** „Der Fisch“ hat nicht die Nachsilbe „-isch“: Ohne „isch“ bleibt kein Stamm übrig.
-
-**Typischer Fehler:** „die freundschaft“ klein schreiben.
+**Merke: -heit, -keit, -ung, -schaft, -nis: groß. -lich, -ig, -isch, -bar, -los: klein.**
 
 ### Übung
 
@@ -79,6 +77,8 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 - Aufgabe `bauen` (unten)
 
 - Aufgabe `nach-gebaut` (unten)
+
+### Das Plakat für den Schulhof
 
 - Aufgabe `eigene-ableitungen` (unten)
 
@@ -96,14 +96,14 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 
 ### Aufgabe nachsilbe-finden
 
-- Aufgabe: Welche Nachsilbe steckt in „Freiheit“?
+- Aufgabe: Aus „Sorge“ soll ein Adjektiv werden. Welches Wort ist es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ frei – „frei“ ist der Stamm.
-  - ✓ heit – frei + heit: „-heit“ macht ein Nomen.
-  - ✗ keit – „-keit“ steht in „Heiterkeit“. Hier steht „heit“.
-- Lösung: heit
-- Erklärung: Die Nachsilbe steht hinter dem Stamm.
+  - ✗ sorgen – „sorgen“ sagt, was man tut: ein Verb.
+  - ✓ sorglos – Sorg + los: „-los“ macht ein Adjektiv.
+  - ✗ die Sorgfalt – Vor „Sorgfalt“ steht ein Artikel: ein Nomen.
+- Lösung: sorglos
+- Erklärung: Die Nachsilbe verrät die Wortart.
 - Link: [../?via=tutor#nachsilbe-finden](../?via=tutor#nachsilbe-finden)
 
 ### Aufgabe nachsilbe
@@ -119,7 +119,7 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
   - Nr. 1: Das Wort „ESSBAR“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: essbar, Essbar → Lösung: Adjektiv, essbar
   - Nr. 2: Das Wort „HEITERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: heiterkeit, Heiterkeit → Lösung: Nomen, Heiterkeit
   - Nr. 3: Das Wort „KRÄUSELN“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Kräuseln, kräuseln → Lösung: Verb, kräuseln
-  - Nr. 4: Das Wort „EREIGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: ereignis, Ereignis → Lösung: Nomen, Ereignis
+  - Nr. 4: Das Wort „FINSTERNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: finsternis, Finsternis → Lösung: Nomen, Finsternis
   - Nr. 5: Das Wort „FREIHEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Freiheit, freiheit → Lösung: Nomen, Freiheit
   - Nr. 6: Das Wort „ZEUGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Zeugnis, zeugnis → Lösung: Nomen, Zeugnis
   - Nr. 7: Das Wort „FREUNDLICH“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: freundlich, Freundlich → Lösung: Adjektiv, freundlich
@@ -158,7 +158,7 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
   - Nr. 40: Das Wort „ERFOLGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Erfolglos, erfolglos → Lösung: Adjektiv, erfolglos
   - Nr. 41: Das Wort „SORGLOS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sorglos, Sorglos → Lösung: Adjektiv, sorglos
   - Nr. 42: Das Wort „LUSTIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Lustig, lustig → Lösung: Adjektiv, lustig
-  - Nr. 43: Das Wort „EREIGNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Ereignis, ereignis → Lösung: Nomen, Ereignis
+  - Nr. 43: Das Wort „FINSTERNIS“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Finsternis, finsternis → Lösung: Nomen, Finsternis
   - Nr. 44: Das Wort „SAUBERKEIT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sauberkeit, Sauberkeit → Lösung: Nomen, Sauberkeit
   - Nr. 45: Das Wort „MANNSCHAFT“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: Mannschaft, mannschaft → Lösung: Nomen, Mannschaft
   - Nr. 46: Das Wort „SONNIG“ steht hier nur in Großbuchstaben. Welche Wortart ist es, und wie schreibst du es? Wortart: Nomen, Adjektiv, Verb. So schreibe ich es: sonnig, Sonnig → Lösung: Adjektiv, sonnig
@@ -261,12 +261,13 @@ Wörter mit -heit, -keit, -ung, -schaft, -nis schreibst du **groß**. Wörter mi
 
 ### Aufgabe eigene-ableitungen
 
-- Aufgabe: Wähl einen Stamm: „freund“, „sicher“ oder „glück“. Schreib ein Nomen, ein Adjektiv und ein Verb mit diesem Stamm auf und unterstreich die Vorsilben und Nachsilben. Schreib dann mit einem der Wörter einen Satz.
+- Aufgabe: Die Klasse plant ein Plakat (ausgedacht). Das steht im Entwurf: „**Für mehr sauberkeit auf dem Hof! Er soll wieder Freundlich aussehen. Jede meldung zählt. Sonnig wird es erst, wenn alle mitmachen.**“ Gib dem Team Rückmeldung: Schreib drei Wörter richtig und erkläre bei jedem, welche Nachsilbe entscheidet. Sag auch, ob „Sonnig“ am Satzanfang richtig ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Wort ist mit Vorsilbe oder Nachsilbe aus dem Stamm gebaut und es gibt es wirklich. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
-  - P2 (Inhalt) Das Nomen ist groß geschrieben, Adjektiv und Verb klein. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
-  - P3 (Form) Der Satz ist vollständig und beginnt groß.
-- Musterantwort: Zum Beispiel zu **freund**: die Freundschaft (Nachsilbe -schaft), unfreundlich (Vorsilbe un-, Nachsilbe -lich), sich befreunden (Vorsilbe be-, Endung -en). Satz: Die Freundschaft zwischen den beiden ist alt.
+  - P1 (Inhalt) „Sauberkeit“ schreibe ich groß, weil -keit ein Nomen macht. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
+  - P2 (Inhalt) „freundlich“ schreibe ich klein, weil -lich ein Adjektiv macht. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
+  - P3 (Inhalt) „Meldung“ schreibe ich groß, weil -ung ein Nomen macht. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
+  - P4 (Inhalt) „Sonnig“ ist richtig groß, weil es am Satzanfang steht, obwohl -ig ein Adjektiv macht. Quelle: [/wortfamilie/nachsilben/#regel](../../../wortfamilie/nachsilben/#regel)
+- Musterantwort: „Bitte ändert drei Wörter: **Sauberkeit** (Nachsilbe -keit, Nomen, groß), **freundlich** (-lich, Adjektiv, klein) und **Meldung** (-ung, Nomen, groß). ‚Sonnig‘ dürft ihr lassen: Am Satzanfang schreibt man auch ein Adjektiv groß.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-ableitungen](../?via=tutor#eigene-ableitungen)
