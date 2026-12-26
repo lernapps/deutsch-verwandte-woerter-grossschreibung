@@ -4,61 +4,75 @@ description: "Mit den Leitwörtern suchen und einen Wörterbucheintrag lesen."
 competencies: [im-woerterbuch-nachschlagen]
 scope: "Oben auf jeder Seite stehen Leitwörter: das erste und das letzte Stichwort. Ein Eintrag zeigt Schreibung, Silbentrennung, bei Nomen Artikel und Mehrzahl. Nachschlagen in der Grundform."
 blocks:
+  - type: text
+    text: "Du kennst die Reihenfolge und die Grundform. Jetzt kommt das Buch selbst: Wenn du im Text „Kappe“ oder
+      „Katze“ prüfen willst, musst du nicht jede Seite lesen. Oben auf jeder Seite steht, was auf ihr liegt."
   - type: section
     id: einstieg
     title: Die Seite finden
     blocks:
+      - type: text
+        text: "Ganz oben auf einer Wörterbuchseite stehen zwei Wörter: **Kamm** und **Kiste**."
       - type: single-choice
         id: leit
-        text: "Auf einer Seite stehen oben „Kamm“ und „Kiste“. Wo ist „Katze“?"
+        text: Wo ist „Katze“?
         options:
-          - text: "Auf dieser Seite"
+          - text: Auf dieser Seite
             correct: true
-            info: "Ka… nach Kam, weil t nach m kommt, und vor Ki."
-          - text: "Vor dieser Seite"
+            info: Ka… nach Kam, weil t nach m kommt, und vor Ki.
+          - text: Vor dieser Seite
             correct: false
-            info: "Ka-t kommt nach Ka-m, nicht davor."
-          - text: "Nach dieser Seite"
+            info: Ka-t kommt nach Ka-m, nicht davor.
+          - text: Nach dieser Seite
             correct: false
-            info: "Ka kommt vor Ki."
-        explanation: "Liegt das Wort zwischen den Leitwörtern, steht es auf der Seite."
+            info: Ka kommt vor Ki.
+        explanation: Liegt das Wort zwischen den Leitwörtern, steht es auf der Seite.
   - type: section
     id: regel
-    title: Ein Eintrag
+    title: Leitwörter und Einträge
     blocks:
+      - type: text
+        text: "„Kamm“ und „Kiste“ sind das erste und das letzte Wort dieser Seite. „Katze“ liegt dazwischen, also steht
+          sie hier. Diese Wörter heißen **Leitwörter**. Hast du die Seite, liest du den Eintrag: Er zeigt die Schreibung,
+          die Stellen zum Trennen (|), bei Nomen den Artikel und die Mehrzahl."
       - type: definition
         term: Leitwörter
         explanation: "Die Wörter ganz oben auf der Seite: das erste und das letzte Wort, das auf ihr steht."
       - type: table
         caption: Was verrät dir ein Eintrag?
-        header: [Teil des Eintrags, Bedeutung]
+        header:
+          - Teil des Eintrags
+          - Bedeutung
         rows:
-          - ["Baum, der; Bäu|me", "Schreibung, Artikel, Mehrzahl"]
-          - ["Trennstrich |", "Hier darfst du trennen"]
-          - ["ge|hen; du gehst, er ging", "Trennung und Formen"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Schau zuerst oben auf die **Leitwörter**. Dann such das Wort und lies **Schreibung, Artikel, Mehrzahl** und die Trennstellen."
-      - type: example
-        title: Beispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** Eintrag „Ap|fel, der; Äp|fel“: Du schreibst Apfel, der Artikel ist „der“, die Mehrzahl „Äpfel“.\n\n**Gegenbeispiel:** Die Mehrzahl ist nicht immer mit -e: „Kind, die Kinder“.\n\n**Typischer Fehler:** unter der falschen Form suchen (erst die Grundform bilden)."
+          - - Baum, der; die Bäu|me
+            - Schreibung, Artikel, Mehrzahl
+          - - Trennstrich |
+            - Hier darfst du trennen
+          - - ge|hen; du gehst, er ging
+            - Trennung und Formen
+      - type: text
+        text: |-
+          Die Mehrzahl endet nicht immer auf -e: „das Kind, die Kinder“.
+
+          **Merke: Erst die Leitwörter, dann der Eintrag.**
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: matching
+      - type: single-choice
         id: eintrag
-        text: "Eintrag: „Blu|me, die; -n“. Was sagt welcher Teil?"
-        pairs:
-          - { left: "das Zeichen |", right: Trennstelle }
-          - { left: "die", right: Artikel }
-          - { left: "-n", right: Mehrzahl (die Blumen) }
-          - { left: "Blume", right: Schreibung }
-        explanation: "So liest man einen Eintrag."
+        text: "Eintrag: „Blu|me, die; die Blu|men“. Was darfst du daraus schließen?"
+        options:
+          - text: Die Mehrzahl heißt „Blumen“, und du trennst „Blu-me“.
+            correct: true
+            info: Nach dem Strichpunkt steht die Mehrzahl, der Strich zeigt die Trennstelle.
+          - text: Die Mehrzahl heißt „Blumen“, und du trennst „Blum-e“.
+            correct: false
+            info: Der Strich steht zwischen „Blu“ und „me“.
+          - text: Die Einzahl heißt „der Blume“, und du trennst „Blu-me“.
+            correct: false
+            info: "Vor „die“ steht „Blu|me“: Der Artikel ist „die“."
+        explanation: Ein Eintrag nennt Schreibung, Trennung, Artikel und Mehrzahl.
       - type: single-choice
         id: trennen
         text: "Im Eintrag steht „Ka|ter, der“. Wie trennst du „Kater“?"
@@ -101,10 +115,25 @@ blocks:
           rejected:
             - answer: []
               seed: 1
+  - type: section
+    id: selbst
+    title: Eine Seite, drei Fragen
+    blocks:
       - type: open-task
         id: eigener-eintrag
-        task: "Erfinde einen Wörterbucheintrag für „Eule“: Schreibung mit Trennstrich, Artikel und Mehrzahl. Erkläre, unter welchen Leitwörtern du sie suchen würdest."
+        task: |-
+          Das ist eine nachgebaute Seite (ausgedacht). Leitwörter: **Kanne – Karte**.
+
+          - Kan|te, die; die Kan|ten
+          - Kap|pe, die; die Kap|pen
+
+          Dein Freund schreibt: „Ich brauche zwei davon, also ‚Kapen‘? Wo trenne ich das? Und steht ‚Kater‘ auch hier?“ Antworte auf alle drei Fragen.
         points:
-          - { text: "Trennstelle, Artikel und Mehrzahl stehen im Eintrag.", source: /nachschlagen/woerterbuch/#regel }
-          - { text: "„Eule“ liegt zwischen deinen beiden Leitwörtern.", source: /nachschlagen/woerterbuch/#regel }
-        solution: "Zum Beispiel: „Eu|le, die; die Eu|len“. Leitwörter „Etui“ und „Euter“."
+          - text: Er schreibt „Kappen“ mit pp, denn so steht es im Eintrag.
+            source: /nachschlagen/woerterbuch/#regel
+          - text: Er trennt „Kap-pen“, dort steht der Strich.
+            source: /nachschlagen/woerterbuch/#regel
+          - text: "„Kater“ steht nicht auf dieser Seite: Er kommt nach „Karte“, weil t nach r kommt."
+            source: /nachschlagen/woerterbuch/#regel
+        solution: "„Du schreibst **Kappen** mit zwei p, so steht es im Eintrag. Getrennt wird es **Kap-pen**. ‚Kater‘
+          findest du erst weiter hinten: Die Seite endet bei ‚Karte‘, und t kommt nach r.“"

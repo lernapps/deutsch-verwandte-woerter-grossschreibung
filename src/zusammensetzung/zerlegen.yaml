@@ -4,51 +4,51 @@ description: "Grundwort und Bestimmungswort finden und den richtigen Artikel wä
 competencies: [zusammensetzung]
 scope: "Eine Zusammensetzung besteht aus Bestimmungswort und Grundwort. Das Grundwort steht hinten, gibt den Artikel und sagt, was das Ding ist. Manchmal steht dazwischen ein Fugenzeichen (zum Beispiel -n-, -s-, -e-, -en-, -er-, -es-)."
 blocks:
+  - type: text
+    text: "Du hast aus Stämmen mit Vorsilben und Nachsilben neue Wörter gebaut. Es geht auch mit zwei ganzen Wörtern.
+      Dann hast du beim Schreiben eine Frage: Heißt es **der**, **die** oder **das** Hausschlüssel? Die Antwort steckt
+      im Wort selbst."
   - type: section
     id: einstieg
     title: Welcher Artikel?
     blocks:
+      - type: text
+        text: Du kennst **das Haus** und **die Tür**. Zusammen ergeben sie ein neues Wort.
       - type: single-choice
         id: art-erst
         text: "Wie heißt es richtig: ___ Haustür?"
         options:
           - text: die
             correct: true
-            info: "Die Tür bestimmt den Artikel. Es heißt die Tür, also die Haustür."
+            info: Die Tür bestimmt den Artikel. Es heißt die Tür, also die Haustür.
           - text: das
             correct: false
-            info: "„das“ gehört zu „Haus“. Haus steht aber vorn und gibt nicht den Artikel."
+            info: „das“ gehört zu „Haus“. Haus steht aber vorn und gibt nicht den Artikel.
           - text: der
             correct: false
-            info: "Weder „Haus“ noch „Tür“ haben „der“."
-        explanation: "Das letzte Wort bestimmt den Artikel."
+            info: Weder „Haus“ noch „Tür“ haben „der“.
+        explanation: Das letzte Wort bestimmt den Artikel.
   - type: section
     id: regel
-    title: Zwei Wörter, ein Wort
+    title: Das letzte Wort entscheidet
     blocks:
+      - type: text
+        text:
+          "Eine Haustür ist eine **Tür**, und zwar die am Haus. Darum hat sie den Artikel von „Tür“: **die** Haustür.
+          Das hintere Wort sagt, was das Ding ist, das vordere beschreibt es näher. So ein Wort heißt **Zusammensetzung**.
+          Manchmal stehen Buchstaben dazwischen, das Fugenzeichen: In „Sonne**n**blume“ und „Geburt**s**tag“ gehören
+          sie zum ersten Teil."
       - type: definition
         term: Grundwort
         explanation: "Das letzte Wort. Es sagt, was das Ding ist, und gibt den Artikel: Haus**tür** ist eine Tür."
       - type: definition
         term: Bestimmungswort
         explanation: "Das Wort davor. Es beschreibt das Grundwort näher: **Haus**tür ist eine Tür am Haus."
-      - type: table
-        caption: Wie setzen sich diese Wörter zusammen?
-        header: [Wort, Teile]
-        rows:
-          - ["die Sonnenblume", "die Sonne + n + die Blume"]
-          - ["der Geburtstag", "die Geburt + s + der Tag"]
-          - ["der Haustürschlüssel", "die Haustür + der Schlüssel"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "**Der Artikel kommt vom Grundwort.** Die Buchstaben dazwischen (Fugenzeichen) gehören zum ersten Teil: Sonne**n**blume."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** Taschenlampe = Tasche + n + Lampe: die Lampe, also die Taschenlampe.\n\n**Gegenbeispiel:** „Gardine“ sieht lang aus, ist aber kein zusammengesetztes Wort: „Gar“ und „Dine“ sind keine Teile davon.\n\n**Typischer Fehler:** den Artikel des ersten Wortes nehmen: *das* Haustür."
+      - type: text
+        text: |-
+          Lange Wörter liest du so von hinten: „der Haustürschlüssel“ ist ein Schlüssel, und zwar für die Haustür. Aber nicht jedes lange Wort ist zusammengesetzt. „Gardine“ kann man nicht in zwei Wörter teilen, „Dine“ gibt es nicht.
+
+          **Merke: Der Artikel kommt vom Grundwort, also vom letzten Wort.**
   - type: section
     id: uebung
     title: Übung
@@ -65,7 +65,7 @@ blocks:
             info: "„Garage“ lässt sich nicht in zwei Wörter teilen."
           - text: "Gärtner"
             correct: false
-            info: "„-ner“ ist kein Wort, sondern eine Nachsilbe."
+            info: "„Gärtn“ gibt es nicht allein, „-er“ ist eine Nachsilbe."
         explanation: "Beide Teile gibt es auch allein."
       - type: vue-component
         id: zerlegen
@@ -95,11 +95,25 @@ blocks:
             correct: false
             info: "Umgekehrt: Das letzte Wort ist das Grundwort."
         explanation: "Das Grundwort steht hinten."
+  - type: section
+    id: selbst
+    title: Streit am Küchentisch
+    blocks:
       - type: open-task
         id: eigene-zerlegung
-        task: "Such in deinem Zimmer zwei Dinge mit zusammengesetzten Namen. Zerlege jedes Wort, schreib die Artikel dazu und erkläre in einem Satz, woher der Artikel kommt."
+        task: |-
+          Ben und Ella streiten (ausgedacht):
+
+          Ben: „**Gartentor** und **Torgarten** sind dasselbe, es sind ja die gleichen Teile.“
+          Ella: „Und **Papagei** ist zusammengesetzt aus ‚Papa‘ und ‚Gei‘.“
+
+          Antworte beiden in drei bis fünf Sätzen. Sag, wer sich irrt, und zeig an den Wörtern, warum.
         points:
-          - { text: "Jedes Wort ist in zwei Wörter zerlegt.", source: /zusammensetzung/zerlegen/#regel }
-          - { text: "Der Artikel kommt vom letzten Wort.", source: /zusammensetzung/zerlegen/#regel }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: die Schreibtischlampe = der Schreibtisch + die Lampe. Der Artikel „die“ kommt vom Grundwort „Lampe“."
+          - text: "Ben irrt sich: Ein Gartentor ist ein Tor, ein Torgarten ist ein Garten."
+            source: /zusammensetzung/zerlegen/#regel
+          - text: "Der Artikel kommt vom letzten Wort: das Gartentor, der Torgarten."
+            source: /zusammensetzung/zerlegen/#regel
+          - text: "Ella irrt sich: „Papagei“ lässt sich nicht teilen, weil es „Gei“ nicht gibt."
+            source: /zusammensetzung/zerlegen/#regel
+        solution: "„Ben, das Grundwort steht hinten: **Das** Gartentor ist ein Tor am Garten, **der** Torgarten wäre ein
+          Garten am Tor. Ella, ‚Papagei‘ ist kein zusammengesetztes Wort, denn ‚Gei‘ ist kein Wort.“"

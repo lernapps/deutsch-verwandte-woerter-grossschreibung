@@ -4,45 +4,54 @@ description: "Die Grenzen der Rechtschreibprüfung am Bildschirm kennen und selb
 competencies: [im-woerterbuch-nachschlagen]
 scope: "Eine Rechtschreibhilfe findet Wörter, die es nicht gibt (Tippfehler). Echte Wörter, die an der Stelle falsch sind (das Rad statt der Rat, das statt dass, seid statt seit), übersieht sie oft. Deshalb liest man selbst nach."
 blocks:
+  - type: text
+    text: Du kannst jetzt selbst nachschlagen. Viele schreiben am Bildschirm und lassen das Programm prüfen. Gerade
+      wenn du eine Nachricht an die Familie schickst, willst du wissen, was diese Prüfung nicht sieht.
   - type: section
     id: einstieg
     title: Findet sie alles?
     blocks:
+      - type: text
+        text: "Jemand schreibt: „**Wir sind seid gestern hier.**“ Nichts ist rot unterstrichen."
       - type: single-choice
         id: alles
-        text: "Die Rechtschreibhilfe unterstreicht nichts. Heißt das, der Text ist richtig?"
+        text: Heißt das, der Satz ist richtig?
         options:
-          - text: "Ja, sie findet alle Fehler."
+          - text: Ja, sie findet alle Fehler.
             correct: false
-            info: "Sie kennt Wörter, aber nicht immer die Bedeutung im Satz."
-          - text: "Nein, echte Wörter an der falschen Stelle übersieht sie leicht."
+            info: Sie kennt Wörter, aber nicht immer die Bedeutung im Satz.
+          - text: Nein, echte Wörter an der falschen Stelle übersieht sie leicht.
             correct: true
-            info: "In „Wir sind seid gestern hier“ gibt es jedes Wort, aber „seid“ ist falsch."
-          - text: "Ja, wenn alle Nomen groß sind."
+            info: "„seid“ gibt es, ist hier aber falsch: Es heißt „seit“."
+          - text: Ja, wenn alle Nomen groß sind.
             correct: false
-            info: "Auch dann kann ein falsches, aber echtes Wort im Satz stehen."
-        explanation: "Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes."
+            info: Auch dann kann ein falsches, aber echtes Wort im Satz stehen.
+        explanation: Die Hilfe unterstreicht Unbekanntes, nicht Unpassendes.
   - type: section
     id: regel
-    title: Lies selbst nach
+    title: Was die Hilfe sieht
     blocks:
+      - type: text
+        text:
+          „seid“ ist ein richtiges Wort (ihr seid), nur nicht hier. Das Programm vergleicht vor allem mit den Wörtern,
+          die es kennt. Ein Tippfehler wie „Hnud“ fällt auf. Ein echtes Wort an der falschen Stelle rutscht oft durch.
       - type: table
         caption: Was findet die Hilfe, was nicht?
-        header: [Fehler, Findet die Hilfe ihn?]
+        header:
+          - Fehler
+          - Findet die Hilfe ihn?
         rows:
-          - ["Hunt (gibt es nicht)", "meist ja"]
-          - ["Rat statt Rad", "meist nein"]
-          - ["das das Sofa", "oft nein"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Die Hilfe ersetzt das Lesen nicht. Lies Satz für Satz und schlag nach, wenn du unsicher bist."
-      - type: example
-        title: Ein Beispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Ich habe das Rat verloren.“: „Rat“ gibt es, gemeint ist „Rad“.\n\n**Gegenbeispiel:** Ein unterstrichenes Wort muss nicht falsch sein: Namen kennt die Hilfe oft nicht.\n\n**Typischer Fehler:** der Hilfe blind vertrauen."
+          - - Hunt (gibt es nicht)
+            - meist ja
+          - - Rat statt Rad
+            - meist nein
+          - - das statt dass
+            - oft nein
+      - type: text
+        text: |-
+          Umgekehrt ist auch nicht jede rote Linie ein Fehler: Namen kennt die Hilfe oft nicht.
+
+          **Merke: Keine rote Linie heißt nicht: alles richtig. Lies selbst.**
   - type: section
     id: uebung
     title: Übung
@@ -80,11 +89,7 @@ blocks:
         text: "Welche Fehler kann eine Rechtschreibhilfe leicht übersehen?"
         options:
           - { text: "„seid“ statt „seit“", correct: true, info: "Beide Wörter gibt es." }
-          - {
-              text: "„Walt“ statt „Wald“ in einem Satz über Bäume",
-              correct: false,
-              info: "„Walt“ ist kein Wort für Wald. Die Hilfe unterstreicht es meist.",
-            }
+          - { text: "„Hnud“ statt „Hund“", correct: false, info: "„Hnud“ gibt es nicht. Die Hilfe unterstreicht es." }
           - { text: "„Mal“ statt „Mahl“", correct: true, info: "Beide Wörter gibt es." }
           - { text: "„das“ statt „dass“", correct: true, info: "Beides sind echte Wörter." }
         explanation: "Echte, aber unpassende Wörter rutschen durch."
@@ -102,14 +107,27 @@ blocks:
             correct: true
             info: "„wieder“ heißt noch einmal."
         explanation: "Nur das Lesen zeigt, ob das Wort passt."
+  - type: section
+    id: selbst
+    title: Die Mail an Oma
+    blocks:
       - type: open-task
         id: nachschlagen
-        task: "Schlag in einem Wörterbuch zwei Wörter nach, bei denen du unsicher bist (zum Beispiel „Rhythmus“ und „ziemlich“). Hast du kein Wörterbuch, nimm diesen Eintrag: „Kür|bis, der; die Kür|bis|se“, Leitwörter „Kur“ und „Kuss“, und erkläre, was er dir sagt. Schreib zu jedem die Leitwörter der Seite, die Schreibung und die Trennung auf."
+        task: |-
+          Bevor du die Mail abschickst, ist im Programm nur ein Wort rot unterstrichen: „Smilla“ (ausgedacht):
+
+          „Liebe Oma, ich hoffe, das es dir gut geht. Wir sind seid Montag am Mehr. Hier gibt es fiel Eis. Tante Smilla ist auch da.“
+
+          Welche Wörter sind wirklich falsch, und ist „Smilla“ ein Fehler? Schreib jeden Fehler richtig und wie du ihn prüfst.
         points:
-          - { text: "Du hast die Grundform gesucht.", source: /nachschlagen/grundform/#regel }
-          - { text: "Zu jedem Wort stehen Schreibung und Trennung.", source: /nachschlagen/woerterbuch/#regel }
-          - {
-              text: "Die Leitwörter liegen vor und nach deinem Wort im Alphabet.",
-              source: /nachschlagen/woerterbuch/#regel,
-            }
-        solution: "Zum Beispiel: „Rhyth|mus, der; die Rhythmen“. „ziem|lich“. Die Leitwörter hängen von deinem Wörterbuch ab, sie stehen oben auf der Seite."
+          - text: "„dass“: Weder „dieses“ noch „welches“ passt, Ersatzprobe."
+            source: /gross-klein/das-oder-dass/#regel
+          - text: "„seit“ (nicht „ihr seid“, es geht um die Zeit): nachschlagen."
+            source: /nachschlagen/rechtschreibhilfe/#regel
+          - text: "„Meer“ (nicht „mehr“) und „viel“ (nicht „fiel“): beide nachgeschlagen, es zählt die Bedeutung."
+            source: /nachschlagen/rechtschreibhilfe/#regel
+          - text: "„Smilla“ ist kein Fehler: Es ist ein Name, den das Programm nicht kennt."
+            source: /nachschlagen/rechtschreibhilfe/#regel
+        solution:
+          "„**dass** es dir gut geht (kein Ersatz möglich), **seit** Montag, am **Meer**, **viel** Eis (alle drei
+          nachgeschlagen). ‚Smilla‘ bleibt: Das ist ein Name, die rote Linie ist hier kein Fehler.“"

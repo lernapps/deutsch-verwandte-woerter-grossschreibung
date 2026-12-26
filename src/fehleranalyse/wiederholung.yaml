@@ -5,29 +5,79 @@ competencies: [rechtschreibfehler-analysieren]
 scope: "Wiederholung der Proben: Verlängern (Wortende), Ableiten (ä, äu), Artikelprobe (groß), Ersatzprobe (das, dass) und Nachschlagen."
 blocks:
   - type: text
-    text: "Kannst du das schon? Ich kann verlängern und ableiten. Ich kann mit der Artikelprobe Nomen erkennen. Ich kann mit der Ersatzprobe das und dass unterscheiden. Ich kann ein Wort nachschlagen."
-  - type: table
-    caption: Sechs Wege zur richtigen Schreibung.
-    header: [Frage, So prüfst du]
-    rows:
-      - ["b/p, d/t, g/k am Ende?", "Verlängern: Wald, die Wälder"]
-      - ["ä oder e, äu oder eu?", "Ableiten: die Bäume, der Baum"]
-      - ["groß oder klein?", "Artikelprobe: die Milch"]
-      - ["das oder dass?", "Ersatzprobe: dieses, welches"]
-      - ["langer oder kurzer Vokal?", "Deutlich sprechen"]
-      - ["keine Probe passt?", "Nachschlagen"]
-  - type: single-choice
-    id: probe-waehlen
-    text: "Wie prüfst du das g in „Zwerg“?"
-    options:
-      - { text: "Verlängern: die Zwerge", correct: true, info: "Du hörst das g." }
-      - { text: "Ableiten: ein Wort mit a suchen", correct: false, info: "Ableiten hilft bei ä und äu." }
-      - { text: "Ersatzprobe mit „dieses“", correct: false, info: "Die Ersatzprobe gehört zu das und dass." }
-    explanation: "Am Wortende hilft das Verlängern."
-  - type: open-task
-    id: proben-erklaeren
-    task: "Erkläre einem anderen Kind in zwei Sätzen, welche Probe bei „Hände“ hilft und warum."
-    points:
-      - { text: "Du nennst das Ableiten und das verwandte Wort „Hand“.", source: /verlaengern-ableiten/ableiten/#regel }
-      - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-    solution: "„Hände“ schreibe ich mit ä, weil „Hand“ ein a hat. Das ist die Probe Ableiten."
+    text: Du hast jetzt mehrere Proben und das Wörterbuch. Beim Verbessern eines Textes nützt dir das nur, wenn du
+      für jede Stelle die richtige nimmst. Jede Probe beantwortet genau eine Frage.
+  - type: section
+    id: einstieg
+    title: Welche Probe?
+    blocks:
+      - type: text
+        text: Im Text steht **Zwerk**. Du bist beim letzten Buchstaben unsicher.
+      - type: single-choice
+        id: probe-waehlen
+        text: Wie prüfst du ihn?
+        options:
+          - text: "Verlängern: die Zwerge"
+            correct: true
+            info: Du hörst das g.
+          - text: "Ableiten: ein Wort mit a suchen"
+            correct: false
+            info: Ableiten hilft bei ä und äu.
+          - text: Ersatzprobe mit „dieses“
+            correct: false
+            info: Die Ersatzprobe gehört zu das und dass.
+        explanation: Am Wortende hilft das Verlängern.
+  - type: section
+    id: regel
+    title: Jede Probe hat eine Frage
+    blocks:
+      - type: text
+        text: "Bei „Zwerg“ ging es um den **letzten Buchstaben**, also hilft das Verlängern. Eine andere Probe hätte
+          nichts gezeigt: Ein Artikel passt vor „Zwerk“ genauso wie vor „Zwerg“. Schau deshalb zuerst, **was** unsicher
+          ist."
+      - type: table
+        caption: Wege zur richtigen Schreibung.
+        header:
+          - Frage
+          - So prüfst du
+        rows:
+          - - b/p, d/t, g/k am Ende?
+            - "Verlängern: Wald, die Wälder"
+          - - ä oder e, äu oder eu?
+            - "Ableiten: die Bäume, der Baum"
+          - - groß oder klein?
+            - "Artikelprobe: die Milch"
+          - - das oder dass?
+            - "Ersatzprobe: dieses, welches"
+          - - s, ss oder ß?
+            - "Verlängern und hinhören: Gras, Gräser"
+          - - langer oder kurzer Vokal?
+            - "Hinhören, im Zweifel nachschlagen"
+          - - keine Probe passt?
+            - Nachschlagen
+      - type: text
+        text: "**Merke: Frag erst, was unsicher ist, dann wähl die Probe.**"
+  - type: section
+    id: selbst
+    title: Toms Zettel
+    blocks:
+      - type: open-task
+        id: proben-erklaeren
+        task: |-
+          Tom schreibt dir (ausgedacht):
+
+          „Ich habe bei **Walt**, **Beume** und bei ‚Ich sehe, **das** es regnet‘ immer die Artikelprobe gemacht. ‚der Walt‘ geht, also ist alles richtig, oder?“
+
+          Antworte Tom: Warum hilft die Artikelprobe hier nicht, und was nimmt er für jede der drei Stellen?
+        points:
+          - text: Die Artikelprobe zeigt nur, ob ein Wort groß wird, nicht welche Buchstaben darin stehen.
+            source: /gross-klein/artikelprobe/#regel
+          - text: "„Wald“: Verlängern, die Wälder."
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: "„Bäume“: Ableiten, der Baum."
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: "„dass“: Ersatzprobe, weder „dieses“ noch „welches“ passt."
+            source: /gross-klein/das-oder-dass/#regel
+        solution: "„Die Artikelprobe sagt dir nur, ob du groß schreibst. Für **Walt** verlängerst du: die Wälder, also
+          **Wald**. Für **Beume** suchst du ein Wort mit au: Baum, also **Bäume**. Bei **das** passt weder ‚dieses‘
+          noch ‚welches‘, also **dass**.“"

@@ -4,45 +4,60 @@ description: "Am Wortende die richtige Schreibung finden, indem du das Wort län
 competencies: [verlaengern-und-ableiten]
 scope: "Verlängern: Man macht das Wort länger (Mehrzahl, „wir …“, „ein …es“), dann hört man den Buchstaben am Wortende deutlich (b/p, d/t, g/k), auch vor einem t (liegt, liegen). Beispiele: Berg (Berge), Hund (Hunde), Korb (Körbe), gelb (gelbe)."
 blocks:
+  - type: text
+    text:
+      "Bei der Wortfamilie hast du gesehen: Verwandte schreibt man im Stamm möglichst gleich. Genau das hilft dir, wenn du ein
+      Wort am Ende nicht sicher hörst, zum Beispiel wenn du jemandem vom Hund deiner Nachbarn schreibst: „Hunt“ oder
+      „Hund“?"
   - type: section
     id: einstieg
-    title: Was hörst du?
+    title: Was hörst du am Ende?
     blocks:
+      - type: text
+        text: "Sprich laut: **der Berg**. Hör auf den letzten Laut."
       - type: single-choice
         id: hoeren
-        text: "„Berg“ klingt am Ende wie k. Wie prüfst du, was du schreibst?"
+        text: „Berg“ klingt am Ende wie k. Wie prüfst du, was du schreibst?
         options:
-          - text: "Ich suche ein Wort, das sich reimt."
+          - text: Ich suche ein Wort, das sich reimt.
             correct: false
-            info: "Ein Reimwort wie „Werk“ sagt nichts darüber, wie „Berg“ geschrieben wird."
-          - text: "Ich schreibe, was ich höre."
+            info: Ein Reimwort wie „Werk“ sagt nichts darüber, wie „Berg“ geschrieben wird.
+          - text: Ich schreibe, was ich höre.
             correct: false
-            info: "Dann stünde „Berk“. Am Wortende hört man oft nicht den richtigen Buchstaben."
-          - text: "Ich sage „die Berge“."
+            info: Dann stünde „Berk“. Am Wortende hört man oft nicht den richtigen Buchstaben.
+          - text: Ich sage „die Berge“.
             correct: true
-            info: "In „Berge“ hörst du das g deutlich."
-        explanation: "Verlängern macht den Buchstaben hörbar."
+            info: In „Berge“ hörst du das g deutlich.
+        explanation: Verlängern macht den Buchstaben hörbar.
   - type: section
     id: regel
-    title: So verlängerst du
+    title: Mach das Wort länger
     blocks:
+      - type: text
+        text: "In „Berge“ steht hinter dem g noch ein e. Jetzt steht der Laut nicht mehr am Ende, und du hörst das **g**
+          deutlich. Dasselbe gilt für b und p, d und t, g und k. Deshalb **verlängerst** du das Wort und schreibst im
+          kurzen Wort den Buchstaben, den du dann hörst. Das geht auch vor einem t: „liegt“ prüfst du mit „wir liegen“."
       - type: table
         caption: Wie machst du die Wörter länger?
-        header: [Wortart, So verlängerst du, Beispiel]
+        header:
+          - Wortart
+          - So verlängerst du
+          - Beispiel
         rows:
-          - ["Nomen", "Mehrzahl", "der Hund, die Hunde"]
-          - ["Adjektiv", "ein + Nomen", "gelb, ein gelbes Auto"]
-          - ["Verb", "wir …", "lobt, wir loben"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Ist am Wortende (oder vor einem t, wie in „liegt“) **b/p, d/t oder g/k** nicht sicher zu hören: **Mach das Wort länger** und schreib den Buchstaben, den du dann hörst."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Wal_“: die Wälder, also **d**: Wald.\n\n**Gegenbeispiel:** Bei „Stuhl“ gibt es nichts zu prüfen: Das l hörst du auch am Ende.\n\n**Typischer Fehler:** nach dem Klang schreiben: *der Hunt*."
+          - - Nomen
+            - Mehrzahl
+            - der Hund, die Hunde
+          - - Adjektiv
+            - ein + Nomen
+            - gelb, ein gelbes Auto
+          - - Verb
+            - wir …
+            - lobt, wir loben
+      - type: text
+        text: |-
+          Wichtig ist, dass du **dasselbe** Wort verlängerst. Bei „Rad“ hilft „die Räder“, aber nicht „die Ratte“. Und bei „Stuhl“ gibt es nichts zu prüfen, das l hörst du auch so.
+
+          **Merke: Hörst du den letzten Buchstaben nicht sicher, mach dasselbe Wort länger.**
   - type: section
     id: uebung
     title: Übung
@@ -89,16 +104,27 @@ blocks:
             correct: true
             info: "Du hörst deutlich ein b."
         explanation: "Verlängern geht nur mit demselben Wort. Frag immer, was das Wort bedeutet."
+  - type: section
+    id: selbst
+    title: Ein Zettel am Kühlschrank
+    blocks:
       - type: open-task
         id: eigene-proben
-        task: "Schreib drei Wörter auf, bei denen man den letzten Buchstaben nicht sicher hört. Schreib zu jedem die längere Form und entscheide dann."
+        task: |-
+          Deine kleine Schwester hat eine Geschichte begonnen (ausgedacht):
+
+          „Der **Zwerk** hält ein **Schilt** und einen **Stap**. Dann **hupt** er.“
+
+          Sie will wissen, was du änderst und warum. Schreib ihr die Sätze richtig und zu jedem geänderten Wort die längere Form. Eines der vier fett gedruckten Wörter ist schon richtig: Welches, und woran siehst du das?
         points:
-          - {
-              text: "Zu jedem Wort steht eine längere Form desselben Wortes da.",
-              source: /verlaengern-ableiten/verlaengern/#regel,
-            }
-          - {
-              text: "Der Buchstabe im kurzen Wort passt zur längeren Form.",
-              source: /verlaengern-ableiten/verlaengern/#regel,
-            }
-        solution: "Zum Beispiel: Das Sieb: die Siebe, also b. Der Mund: die Münder, also d. Er trägt: wir tragen, also g."
+          - text: „Zwerg“ mit g, denn die Zwerge.
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: „Schild“ mit d, denn die Schilder.
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: „Stab“ mit b, denn die Stäbe.
+            source: /verlaengern-ableiten/verlaengern/#regel
+          - text: „hupt“ ist schon richtig, denn wir hupen.
+            source: /verlaengern-ableiten/verlaengern/#regel
+        solution:
+          "„Der **Zwerg** hält ein **Schild** und einen **Stab**. Dann hupt er.“ Ich habe verlängert: die Zwerge,
+          die Schilder, die Stäbe. „hupt“ durfte bleiben, denn bei „wir hupen“ hört man das p."

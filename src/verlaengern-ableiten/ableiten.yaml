@@ -2,63 +2,80 @@
 title: Ableiten
 description: "Mit verwandten Wörtern entscheiden, ob du ä, äu oder e, eu schreibst."
 competencies: [verlaengern-und-ableiten]
-scope: "Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man e oder eu (Welt, Leute, heute). Ausnahmen lernt man als Merkwörter."
+scope: "Ableiten: Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu (Apfel, Äpfel; Haus, Häuser). Ohne verwandtes Wort mit a oder au schreibt man meistens e oder eu (Welt, Leute, heute); wenige Wörter wie Bär, Käse, Säule sind Merkwörter. Ausnahmen lernt man als Merkwörter."
 blocks:
+  - type: text
+    text: "Verlängern hilft am Wortende. Manchmal steht die Unsicherheit aber in der Mitte: **e** oder **ä**, **eu**
+      oder **äu**? Das hört man nicht, und auf einem Zettel oder in einer Nachricht fällt es gleich auf."
   - type: section
     id: einstieg
     title: ä oder e?
     blocks:
+      - type: text
+        text: "„Gläser“ und „Glas“: Lies beide laut."
       - type: single-choice
         id: ae-erst
-        text: "Warum schreibst du „Gläser“ mit ä?"
+        text: Warum schreibst du „Gläser“ mit ä?
         options:
-          - text: "Weil man ein e hört."
+          - text: Weil man ein e hört.
             correct: false
-            info: "Ein e-Klang sagt nicht, ob du e oder ä schreibst."
-          - text: "Weil es von „Glas“ kommt."
+            info: Ein e-Klang sagt nicht, ob du e oder ä schreibst.
+          - text: Weil es von „Glas“ kommt.
             correct: true
-            info: "„Glas“ hat ein a, im Plural wird daraus ä."
-          - text: "Weil es ein Nomen ist."
+            info: „Glas“ hat ein a, in der Mehrzahl wird daraus ä.
+          - text: Weil es ein Nomen ist.
             correct: false
-            info: "Ob ein Wort ein Nomen ist, ändert nicht den Vokal."
-        explanation: "Das verwandte Wort entscheidet."
+            info: Ob ein Wort ein Nomen ist, ändert nicht den Vokal.
+        explanation: Das verwandte Wort entscheidet.
   - type: section
     id: regel
-    title: So leitest du ab
+    title: Ein verwandtes Wort mit a oder au
     blocks:
+      - type: text
+        text: In „Glas“ hörst du das a deutlich. „Gläser“ gehört zur selben Familie, und darum schreibst du dort ein
+          ä, das wie e klingt. Du suchst also ein **verwandtes Wort mit a oder au**. Findest du eins, schreibst du **ä**
+          oder **äu**. Findest du keins, schreibst du meistens **e** oder **eu**. Das heißt **Ableiten**. (Eine **Ableitung** aus der Wortfamilie ist etwas anderes, nämlich ein neues Wort mit Vorsilbe oder Nachsilbe.)
       - type: table
         caption: Welches Wort hilft weiter?
-        header: [Wort, Verwandtes Wort, Also]
+        header:
+          - Wort
+          - Verwandtes Wort
+          - Also
         rows:
-          - ["Häuser", "Haus", "äu"]
-          - ["Äpfel", "Apfel", "Ä"]
-          - ["Leute", "keins mit au", "eu"]
-          - ["Welt", "keins mit a", "e"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Frag: **Gibt es ein verwandtes Wort mit a oder au?** Ja: ä oder äu. Nein: e oder eu. Verwandt heißt: gleicher Stamm und verwandte Bedeutung."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: "**Beispiel:** „Bäcker“ kommt von „backen“, also ä.\n\n**Gegenbeispiel:** „Eltern“ kommt von „alt“, wird aber mit e geschrieben. Solche Merkwörter musst du dir merken.\n\n**Typischer Fehler:** ein Wort nehmen, das nur ähnlich klingt: „Becken“ und „backen“."
+          - - Häuser
+            - Haus
+            - äu
+          - - Äpfel
+            - Apfel
+            - Ä
+          - - Leute
+            - keins mit au
+            - eu
+          - - Welt
+            - keins mit a
+            - e
+      - type: text
+        text: |-
+          Das Wort muss wirklich verwandt sein: „Becken“ sieht aus, als käme es von „backen“, hat damit aber nichts zu tun. Einige Wörter folgen der Regel nicht und bleiben Merkwörter: „Eltern“ kommt von „alt“ und wird trotzdem mit E geschrieben.
+
+          Und wenige Wörter haben ein ä oder äu, ohne dass du ein Wort mit a oder au findest, zum Beispiel „Bär“, „Käse“ und „Säule“.
+
+          **Merke: Such zuerst ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
         id: mit-ae
-        text: "Welche Wörter schreibst du mit ä, weil es ein verwandtes Wort mit a gibt?"
+        text: "In welche Lücken gehört ä oder Ä? Such zu jedem Wort ein verwandtes mit a."
         options:
-          - { text: "Gärten", correct: true, info: "Von „Garten“." }
-          - { text: "Bälle", correct: true, info: "Von „Ball“." }
-          - { text: "Fenster", correct: false, info: "Es gibt kein verwandtes Wort mit a. Du schreibst e." }
-          - { text: "Nächte", correct: true, info: "Von „Nacht“." }
-          - { text: "Zettel", correct: false, info: "Kein verwandtes Wort mit a, du schreibst e." }
+          - { text: "G_rten", correct: true, info: "Gärten: von „Garten“." }
+          - { text: "B_lle", correct: true, info: "Bälle: von „Ball“." }
+          - { text: "F_nster", correct: false, info: "Fenster: Es gibt kein verwandtes Wort mit a." }
+          - { text: "N_chte", correct: true, info: "Nächte: von „Nacht“." }
+          - { text: "Z_ttel", correct: false, info: "Zettel: kein verwandtes Wort mit a." }
           - {
-              text: "Eltern",
+              text: "_ltern",
               correct: false,
               info: "Eltern hängt zwar mit „alt“ zusammen, wird aber mit E geschrieben: ein Merkwort.",
             }
@@ -91,17 +108,27 @@ blocks:
             correct: true
             info: "Ohne verwandtes au-Wort schreibst du eu."
         explanation: "Ableiten hilft nur, wenn es wirklich ein verwandtes Wort gibt."
+  - type: section
+    id: selbst
+    title: Der Zettel aus dem Herbst
+    blocks:
       - type: open-task
         id: eigene-ableitung
-        task: "Schreib zwei Wörter mit ä oder äu auf und zu jedem das verwandte Wort mit a oder au. Erkläre in einem Satz, warum man „neu“ und „Feld“ nicht mit äu und ä schreibt."
+        task: |-
+          Ein Kind aus deiner Klasse hat geschrieben (ausgedacht):
+
+          „Die **Bletter** fallen von den **Beumen**. Die **Eltern** kehren sie mit dem **Besen** weg.“
+
+          Es sagt: „‚Eltern‘ schreibe ich mit Ä, weil die Eltern alt sind.“ Antworte ihm: Welche zwei Wörter änderst du, mit welchem verwandten Wort? Was ist mit „Eltern“, und was mit „Besen“?
         points:
-          - {
-              text: "Zu jedem Wort mit ä oder äu steht ein verwandtes mit a oder au.",
-              source: /verlaengern-ableiten/ableiten/#regel,
-            }
-          - {
-              text: "Du hast gesagt, dass es ohne verwandtes Wort bei e oder eu bleibt.",
-              source: /verlaengern-ableiten/ableiten/#regel,
-            }
-          - { text: "Jeder Satz beginnt groß und endet mit einem Satzzeichen.", kind: form }
-        solution: "Zum Beispiel: die Kälte – kalt, die Räume – der Raum. „neu“ und „Feld“ haben kein verwandtes Wort mit au oder a."
+          - text: „Blätter“ mit ä, denn das Blatt.
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: „Bäumen“ mit äu, denn der Baum.
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: "„Eltern“ bleibt mit E: Es ist ein Merkwort, auch wenn es mit „alt“ zusammenhängt."
+            source: /verlaengern-ableiten/ableiten/#regel
+          - text: „Besen“ bleibt mit e, denn es gibt kein verwandtes Wort mit a.
+            source: /verlaengern-ableiten/ableiten/#regel
+        solution: "„Schreib **Blätter** (das Blatt) und **Bäumen** (der Baum). ‚Eltern‘ bleibt so: Das Wort hängt zwar
+          mit ‚alt‘ zusammen, wird aber mit E geschrieben, das muss man sich merken. Bei ‚Besen‘ gibt es kein Wort mit
+          a, also e.“"

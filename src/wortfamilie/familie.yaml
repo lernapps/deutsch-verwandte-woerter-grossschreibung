@@ -4,54 +4,60 @@ description: "Wörter mit demselben Stamm finden und von Wörtern unterscheiden,
 competencies: [wortfamilie]
 scope: "Eine Wortfamilie sind alle Wörter mit demselben Wortstamm und verwandter Bedeutung. Der Stamm kann sich leicht ändern (a zu ä: fahren, Fähre). Beispiele: fahren, Fahrt, Fahrer, Fähre, Gefährt, abfahren. Nicht dazu gehören Wörter, die nur ähnlich klingen: Farbe, Fahne. Verwandte Wörter schreibt man im Stamm gleich."
 blocks:
+  - type: text
+    text: "Du kannst jetzt den Stamm aus einem Wort herausschneiden. Wozu? Wenn du weißt, welche Wörter zusammengehören,
+      weißt du auch, wie du sie schreibst: Ein Wort, bei dem du unsicher bist, fragst du einfach seine Verwandten."
   - type: section
     id: einstieg
     title: Verwandt oder nur ähnlich?
     blocks:
       - type: text
-        text: "Nach dieser Seite kannst du Wörter zu einer **Wortfamilie** ordnen. Dann weißt du auch, wie du sie schreibst. Probier zuerst selbst."
+        text: "Vier Wörter: **fahren**, **Fähre**, **Farbe**, **Fahne**. Alle fangen ähnlich an."
       - type: single-choice
         id: erster-versuch
-        text: "Welches Wort ist mit „fahren“ verwandt?"
+        text: Welches Wort ist mit „fahren“ verwandt?
         options:
           - text: Fahne
             correct: false
-            info: "„Fahne“ klingt ähnlich. Eine Fahne ist ein Tuch an einer Stange und hat mit dem Fahren nichts zu tun."
+            info: „Fahne“ klingt ähnlich. Eine Fahne ist ein Tuch an einer Stange und hat mit dem Fahren nichts zu tun.
           - text: Fähre
             correct: true
-            info: "Eine Fähre fährt über das Wasser. Sie hat den Stamm „fähr“, der aus „fahr“ gemacht ist."
+            info: Eine Fähre fährt über das Wasser. Sie hat den Stamm „fähr“, der aus „fahr“ gemacht ist.
           - text: Farbe
             correct: false
-            info: "„Farbe“ fängt ähnlich an. Ihr Stamm ist „farb“, und eine Farbe hat mit dem Fahren nichts zu tun."
-        explanation: "Verwandte Wörter haben denselben Stamm und eine verwandte Bedeutung. Der Klang allein reicht nicht."
+            info: „Farbe“ fängt ähnlich an. Ihr Stamm ist „farb“, und eine Farbe hat mit dem Fahren nichts zu tun.
+        explanation: Verwandte Wörter haben denselben Stamm und eine verwandte Bedeutung. Der Klang allein reicht nicht.
   - type: section
     id: regel
-    title: Stamm und Familie
+    title: Stamm und Bedeutung
     blocks:
-      - type: definition
-        term: Wortstamm
-        explanation: "Der Teil, der in verwandten Wörtern gleich bleibt: **fahr** in **fahr**en, **Fahr**t, ab**fahr**en."
+      - type: text
+        text: "„Fähre“ sieht anders aus als „fahren“, denn dort steht ein ä. Trotzdem gehört sie dazu: Eine Fähre fährt.
+          „Farbe“ sieht fast gleich aus, hat mit dem Fahren aber nichts zu tun. Es kommt also auf **zwei** Dinge an:
+          Steckt der Stamm darin, und passt die Bedeutung? Alle Wörter, bei denen beides stimmt, bilden eine **Wortfamilie**."
       - type: definition
         term: Wortfamilie
-        explanation: "Alle Wörter mit demselben Wortstamm: fahren, die Fahrt, die Fähre, das Gefährt."
+        explanation: "Alle Wörter mit demselben Wortstamm und verwandter Bedeutung: fahren, die Fahrt, die Fähre, das
+          Gefährt."
       - type: table
-        caption: Vier Wörter der Familie „fahr“, in Bausteine zerlegt (Vorsilbe, Stamm, Nachsilbe oder Endung).
-        header: [Wort, Bausteine]
+        caption: Wie hängen diese Wörter an „fahr“?
+        header:
+          - Wort
+          - Bausteine
         rows:
-          - ["fahren", "fahr + en"]
-          - ["abfahren", "ab + fahr + en"]
-          - ["Gefährt", "Ge + fähr + t"]
-          - ["Fähre", "fähr + e"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Der Stamm kann sich leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Es bleibt dieselbe Familie, und du schreibst den Stamm möglichst gleich: Fähre mit ä, weil sie von fahren kommt."
-      - type: example
-        title: So prüfst du ein Wort
-        blocks:
-          - type: text
-            text: "Frag immer zweimal: **Ist der Stamm da?** **Passt die Bedeutung?** Nur wenn beides stimmt, gehört das Wort dazu.\n\n**Beispiel:** „Fahrer“: Stamm „fahr“, ein Fahrer fährt. Ja.\n\n**Gegenbeispiel:** „Backe“ bei „backen“: Die Buchstaben „back“ sind da, aber die Backe ist die Wange. Nein.\n\n**Typischer Fehler:** Nur auf die Buchstaben schauen und die Bedeutung vergessen."
+          - - fahren
+            - fahr + en
+          - - abfahren
+            - ab + fahr + en
+          - - Gefährt
+            - Ge + fähr + t
+          - - Fähre
+            - fähr + e
+      - type: text
+        text: |-
+          Der Stamm kann sich dabei leicht ändern: **a** wird zu **ä** (fahren, Fähre), **au** zu **äu** (laufen, Läufer). Deshalb schreibst du „Fähre“ mit ä und nicht mit e. Manchmal wechselt der Vokal ganz: fahren, ich fuhr, die Fuhre. Bei „Backe“ und „backen“ ist es umgekehrt: Die Buchstaben „back“ stehen in beiden, aber die Backe ist die Wange. Sie gehört nicht zur Familie.
+
+          **Merke: Zur Familie gehört ein Wort nur, wenn Stamm und Bedeutung passen.**
   - type: section
     id: uebung
     title: Übung
@@ -91,7 +97,7 @@ blocks:
         options:
           - text: "Weil man ein langes ä hört."
             correct: false
-            info: "Ein langes a oder e hört man in vielen Wörtern. Der Klang verrät den Buchstaben nicht."
+            info: "Ob du ä oder e schreibst, hörst du nicht sicher."
           - text: "Weil Wörter auf -er immer ein ä haben."
             correct: false
             info: "Das stimmt nicht: „Lehrer“ und „Fahrer“ enden auf -er und haben kein ä."
@@ -112,16 +118,32 @@ blocks:
           - { text: Gemälde, correct: true, info: "Ge-mäl-de: Ein gemaltes Bild. Der Stamm „mal“ steht hier mit ä." }
           - { text: Malz, correct: false, info: "Malz ist gekeimtes Getreide. Es hat nichts mit dem Malen zu tun." }
           - { text: anmalen, correct: true, info: "an-mal-en: mit Farbe bemalen." }
-          - { text: Mahlzeit, correct: false, info: "Eine Mahlzeit ist ein Essen. Stamm „mahl“ mit h." }
-        explanation: "Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen gleich, haben aber einen anderen Stamm."
+          - {
+              text: Mahlzeit,
+              correct: false,
+              info: "Eine Mahlzeit ist ein Essen. Sie gehört zu „das Mahl“, nicht zu „malen“.",
+            }
+        explanation: "Zur Familie von „malen“ gehören Maler, Gemälde und anmalen. „mahlen“ und „Mahlzeit“ klingen ähnlich, gehören aber nicht zu „malen“."
+  - type: section
+    id: selbst
+    title: Die Wandzeitung
+    blocks:
       - type: open-task
         id: eigene-familie
-        task: "Wähl den Stamm „spiel“ oder „lauf“. Schreib mindestens vier Wörter der Familie auf, darunter ein Nomen und ein Verb. Schreib bei jedem Wort den Stamm dazu."
+        task: |-
+          Deine Klasse sammelt für eine Wandzeitung die Familie von **fahren**. Mira hat diesen Entwurf gemacht (ausgedacht):
+
+          „Familie **fahren**: Fahrrad, Vorfahrt, Fahne, Farbe, Fähre. Nicht dabei: Fuhre, weil kein a drinsteht.“
+
+          Schreib Mira in vier bis fünf Sätzen: Was streichst du, was bleibt, und hat sie mit „Fuhre“ recht? Eine Fuhre ist eine Ladung, die man wegfährt.
         points:
-          - { text: "Jedes Wort hat den Stamm, auch mit ä oder äu.", source: /wortfamilie/familie/#regel }
-          - {
-              text: "Jedes Wort hat in der Bedeutung etwas mit „spielen“ oder „laufen“ zu tun.",
-              source: /wortfamilie/familie/#regel,
-            }
-          - { text: "Nomen schreibst du groß.", kind: form }
-        solution: "Zum Beispiel zu **spiel**: spielen (Verb, Stamm spiel), verspielt (spiel), der Spieler (spiel), das Spielzeug (spiel).\n\nZu **lauf**: laufen (Verb, Stamm lauf), der Läufer (läuf), der Verlauf (lauf), weglaufen (lauf)."
+          - text: "„Fahne“ und „Farbe“ streiche ich: Sie klingen ähnlich, haben aber mit dem Fahren nichts zu tun."
+            source: /wortfamilie/familie/#regel
+          - text: "„Fahrrad“, „Vorfahrt“ und „Fähre“ bleiben: In allen steckt „fahr“ oder „fähr“, und sie haben mit dem
+              Fahren zu tun."
+            source: /wortfamilie/familie/#regel
+          - text: "„Fuhre“ gehört doch dazu: Der Stamm ändert seinen Vokal, und die Bedeutung passt."
+            source: /wortfamilie/familie/#regel
+        solution: "„Liebe Mira, streich ‚Fahne‘ und ‚Farbe‘. Sie klingen nur ähnlich, mit dem Fahren haben sie nichts
+          zu tun. ‚Fahrrad‘, ‚Vorfahrt‘ und ‚Fähre‘ bleiben, denn alle haben mit dem Fahren zu tun. ‚Fuhre‘ gehört auch
+          dazu: Aus ‚fahr‘ wird hier ‚fuhr‘, so wie bei ‚ich fuhr‘, und eine Fuhre wird gefahren.“"

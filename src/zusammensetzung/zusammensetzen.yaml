@@ -4,51 +4,62 @@ description: "Aus zwei oder drei Wörtern Zusammensetzungen bilden, mit Fugenzei
 competencies: [zusammensetzung]
 scope: "Zusammensetzungen bildet man, indem das Bestimmungswort vor das Grundwort kommt. Die Reihenfolge ändert die Bedeutung (Kaktuskissen, Kissenkaktus). Fugenzeichen: zum Beispiel -n-, -s-, -e-, -en-, -er-, -es- oder keins. Man schreibt alles in einem Wort."
 blocks:
+  - type: text
+    text: "Du kannst jetzt Zusammensetzungen zerlegen. Selbst bauen brauchst du sie, wenn du etwas genau benennen
+      willst, zum Beispiel auf einem Einkaufszettel. Dort zählt die Reihenfolge: Sonst bringt jemand das Falsche mit."
   - type: section
     id: einstieg
     title: Kaktus und Kissen
     blocks:
       - type: single-choice
         id: kaktus
-        text: "Du willst ein weiches Kissen haben, das wie ein Kaktus aussieht. Wie heißt es?"
+        text: Du willst ein weiches Kissen haben, das wie ein Kaktus aussieht. Wie heißt es?
         options:
           - text: Kissenkaktus
             correct: false
-            info: "Ein Kissenkaktus ist ein Kaktus. Er sticht! Das Grundwort steht hinten."
+            info: Ein Kissenkaktus ist ein Kaktus. Er sticht! Das Grundwort steht hinten.
           - text: Kaktuskissen
             correct: true
-            info: "Das Grundwort „Kissen“ steht hinten. Es ist ein Kissen."
+            info: Das Grundwort „Kissen“ steht hinten. Es ist ein Kissen.
           - text: Kaktus Kissen
             correct: false
-            info: "Eine Zusammensetzung schreibst du in einem Wort, ohne Abstand."
-        explanation: "Die Reihenfolge entscheidet, was das Ding ist."
+            info: Eine Zusammensetzung schreibst du in einem Wort, ohne Abstand.
+        explanation: Die Reihenfolge entscheidet, was das Ding ist.
   - type: section
     id: regel
-    title: So baust du
+    title: Erst fragen, dann bauen
     blocks:
       - type: text
-        text: "Frag zuerst: **Was ist das Ding?** Das ist das Grundwort und kommt nach hinten. Dann: **Was beschreibt es?** Das ist das Bestimmungswort und kommt nach vorn."
+        text:
+          "„Kaktuskissen“ und „Kissenkaktus“ haben dieselben Teile, aber nur beim ersten kannst du den Kopf drauflegen.
+          Frag deshalb zuerst: **Was ist das Ding?** Das ist das Grundwort und kommt nach hinten. Dann: **Was beschreibt
+          es?** Das kommt nach vorn. Und das Ganze wird **ein** Wort, ohne Abstand. Auch drei Wörter gehen so: die Haustür
+          + der Schlüssel = der Haustürschlüssel."
       - type: table
-        caption: Welche Fugenzeichen gibt es?
-        header: [Fugenzeichen, Beispiel]
+        caption: Welche Buchstaben stehen manchmal dazwischen?
+        header:
+          - Fugenzeichen
+          - Beispiel
         rows:
-          - ["keins", "der Apfelbaum"]
-          - ["-n-", "die Taschenlampe"]
-          - ["-s-", "das Lieblingsessen"]
-          - ["-e-", "die Hundehütte"]
-          - ["-en-", "die Bärenhöhle"]
-          - ["-er-", "das Kinderzimmer"]
-          - ["-es-", "der Jahresanfang"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Sprich das neue Wort laut. Klingt es richtig? Für viele Fugenzeichen gibt es keine Regel. Schlag im Zweifel im Wörterbuch nach."
-      - type: example
-        title: Drei Wörter
-        blocks:
-          - type: text
-            text: "**Beispiel:** die Haustür + der Schlüssel = der Haustürschlüssel: drei Wörter, ein Grundwort (Schlüssel).\n\n**Gegenbeispiel:** „das große Haus“ sind zwei Wörter: „groß“ beschreibt nur, es wird nicht Teil eines neuen Wortes.\n\n**Typischer Fehler:** getrennt schreiben: *Haus Tür*."
+          - - keins
+            - der Apfelbaum
+          - - -n-
+            - die Taschenlampe
+          - - -s-
+            - das Lieblingsessen
+          - - -e-
+            - die Hundehütte
+          - - -en-
+            - die Bärenhöhle
+          - - -er-
+            - das Kinderzimmer
+          - - -es-
+            - der Jahresanfang
+      - type: text
+        text: |-
+          Für viele Fugenzeichen gibt es keine Regel. Sprich das Wort laut, und schlag im Zweifel im Wörterbuch nach. „das große Haus“ bleibt übrigens zwei Wörter: „große“ hat eine Endung, die sich ändert (ein großes Haus). In „Hochhaus“ ist „hoch“ fest eingebaut.
+
+          **Merke: Was das Ding ist, steht hinten, und alles wird ein Wort.**
   - type: section
     id: uebung
     title: Übung
@@ -109,14 +120,27 @@ blocks:
             correct: false
             info: "Das letzte Wort ist „Zimmer“: Es wäre ein Zimmer."
         explanation: "Beim Aufbau zählt das Ende: Das Grundwort sagt, was es ist."
+  - type: section
+    id: selbst
+    title: Der Zettel für den Kuchenbasar
+    blocks:
       - type: open-task
         id: erfinden
-        task: "Erfinde drei Zusammensetzungen aus Tieren und Dingen, zum Beispiel ein „Giraffenkissen“. Schreib Artikel und Teile dazu und erkläre in einem Satz, was eines deiner Wörter ist."
+        task: |-
+          Für den Basar hat jemand diesen Zettel geschrieben (ausgedacht):
+
+          „Bitte mitbringen: drei **Kuchen Teller**, einen **Kuchenapfel** (gemeint ist ein Kuchen mit Äpfeln), **eine** Getränke**kasten** und eine **Geburtstagkerze**.“
+
+          Verbessere den Zettel. Schreib jedes falsche Wort richtig, mit Artikel, und erkläre in je einem Satz, was falsch war.
         points:
-          - { text: "Jedes Wort ist in einem Wort und groß geschrieben.", source: /zusammensetzung/zerlegen/#regel }
-          - { text: "Der Artikel passt zum Grundwort.", source: /zusammensetzung/zerlegen/#regel }
-          - {
-              text: "Deine Erklärung sagt, was das Grundwort ist und was das Bestimmungswort dazu sagt.",
-              source: /zusammensetzung/zusammensetzen/#regel,
-            }
-        solution: "Zum Beispiel: **das Giraffenkissen** (die Giraffe + n + das Kissen): ein Kissen für eine Giraffe, oder ein Kissen, das so lang ist wie ein Giraffenhals.\n\n**der Löffelfisch** (der Löffel + der Fisch): ein Fisch mit einem Maul wie ein Löffel.\n\n**die Froschbrille** (der Frosch + die Brille): eine Brille für Frösche."
+          - text: "„Kuchenteller“: ein Wort, denn die beiden Teile benennen zusammen ein Ding."
+            source: /zusammensetzung/zusammensetzen/#regel
+          - text: "„Apfelkuchen“: Die Reihenfolge war falsch. Das Ding ist ein Kuchen, also steht „Kuchen“ hinten."
+            source: /zusammensetzung/zusammensetzen/#regel
+          - text: "„einen Getränkekasten“: Der Artikel kommt vom Grundwort „Kasten“ (der Kasten)."
+            source: /zusammensetzung/zusammensetzen/#regel
+          - text: "„Geburtstagskerze“: Zwischen „Geburtstag“ und „Kerze“ fehlte das Fugen-s."
+            source: /zusammensetzung/zusammensetzen/#regel
+        solution: "„drei **Kuchenteller** (der Kuchenteller): in einem Wort. Einen **Apfelkuchen** (der Apfelkuchen):
+          Kuchen steht hinten, weil es ein Kuchen ist. **Einen** Getränkekasten (der Kasten). Eine **Geburtstagskerze**
+          (die Kerze): Hier gehört ein s in die Fuge.“"
