@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wortfamilie/bausteine/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/silben-und-wortbausteine"
+    },
+    {
+      "path": "wortfamilie/stamm/",
+      "title": "Den Wortstamm finden",
+      "competencies": [
+        "wortfamilie"
+      ]
+    },
+    {
+      "path": "wortfamilie/familie/",
+      "title": "Die Wortfamilie",
+      "competencies": [
+        "wortfamilie"
+      ]
+    },
+    {
+      "path": "wortfamilie/vorsilben/",
+      "title": "Vorsilben ändern die Bedeutung",
+      "competencies": [
+        "ableitung"
+      ]
+    },
+    {
+      "path": "wortfamilie/nachsilben/",
+      "title": "Nachsilben bestimmen die Wortart",
+      "competencies": [
+        "ableitung"
+      ]
+    },
+    {
+      "path": "zusammensetzung/nomen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nomen-und-artikel"
+    },
+    {
+      "path": "zusammensetzung/zerlegen/",
+      "title": "Zusammensetzungen zerlegen",
+      "competencies": [
+        "zusammensetzung"
+      ]
+    },
+    {
+      "path": "zusammensetzung/zusammensetzen/",
+      "title": "Wörter zusammensetzen",
+      "competencies": [
+        "zusammensetzung"
+      ]
+    },
+    {
+      "path": "verlaengern-ableiten/verlaengern/",
+      "title": "Verlängern",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
+    },
+    {
+      "path": "verlaengern-ableiten/ableiten/",
+      "title": "Ableiten",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
+    },
+    {
+      "path": "verlaengern-ableiten/lueckensaetze/",
+      "title": "Beide Proben gemischt",
+      "competencies": [
+        "verlaengern-und-ableiten"
+      ]
+    },
+    {
+      "path": "gross-klein/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nomen-und-artikel",
+        "deutsch/pronomen",
+        "deutsch/konjunktionen"
+      ]
+    },
+    {
+      "path": "gross-klein/grossschreiben/",
+      "title": "Was schreibst du groß?",
+      "competencies": [
+        "grossschreibung"
+      ]
+    },
+    {
+      "path": "gross-klein/artikelprobe/",
+      "title": "Die Artikelprobe",
+      "competencies": [
+        "grossschreibung"
+      ]
+    },
+    {
+      "path": "gross-klein/das-oder-dass/",
+      "title": "das oder dass?",
+      "competencies": [
+        "das-und-dass"
+      ]
+    },
+    {
+      "path": "nachschlagen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "nachschlagen/alphabet/",
+      "title": "Nach dem Alphabet ordnen",
+      "competencies": [
+        "alphabet-und-grundform"
+      ]
+    },
+    {
+      "path": "nachschlagen/grundform/",
+      "title": "Die Grundform finden",
+      "competencies": [
+        "alphabet-und-grundform"
+      ]
+    },
+    {
+      "path": "nachschlagen/woerterbuch/",
+      "title": "Im Wörterbuch nachschlagen",
+      "competencies": [
+        "im-woerterbuch-nachschlagen"
+      ]
+    },
+    {
+      "path": "nachschlagen/rechtschreibhilfe/",
+      "title": "Was die Rechtschreibhilfe nicht sieht",
+      "competencies": [
+        "im-woerterbuch-nachschlagen"
+      ]
+    },
+    {
+      "path": "fehleranalyse/wiederholung/",
+      "title": "Alle Proben auf einen Blick",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
+    },
+    {
+      "path": "fehleranalyse/fehler-finden/",
+      "title": "Fehler finden und berichtigen",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
+    },
+    {
+      "path": "fehleranalyse/kartei/",
+      "title": "Deine Fehlerkartei",
+      "competencies": [
+        "rechtschreibfehler-analysieren"
+      ]
+    }
+  ]
+}
